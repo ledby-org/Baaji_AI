@@ -1,0 +1,184 @@
+# Everything Baaji says that is not a Playbook story. One entry = one line in four languages.
+# {curly} words are filled in by the code.
+
+# ---------------------------------------------------------------- opening
+greeting:
+  en: "Assalamu alaikum {name}. I'm Baaji. Tell me what is on your mind: a talk at home, an interview, or something at work. You can type or send a voice note."
+  hinglish: "Assalamu alaikum {name}. Main Baaji hoon. Bataiye kya chal raha hai: ghar ki koi baat, interview, ya kaam ki jagah. Likh kar ya voice note mein, jaise aasan ho."
+  hi: "अस्सलामु अलैकुम {name}। मैं बाजी हूँ। बताइए क्या चल रहा है: घर की कोई बात, इंटरव्यू, या काम की जगह। लिखकर या वॉइस नोट में, जैसे आसान हो।"
+  ur: "السلام علیکم {name}۔ میں باجی ہوں۔ بتائیے کیا چل رہا ہے: گھر کی کوئی بات، انٹرویو، یا کام کی جگہ۔ لکھ کر یا وائس نوٹ میں، جیسے آسان ہو۔"
+hello_again:
+  en: "Wa alaikum assalam. I'm here. What conversation is worrying you, and with whom?"
+  hinglish: "Wa alaikum assalam. Main yahin hoon. Kaunsi baat pareshan kar rahi hai, aur kis se karni hai?"
+  hi: "वअलैकुम अस्सलाम। मैं यहीं हूँ। कौन सी बात परेशान कर रही है, और किससे करनी है?"
+  ur: "وعلیکم السلام۔ میں یہیں ہوں۔ کون سی بات پریشان کر رہی ہے، اور کس سے کرنی ہے؟"
+tell_me_more:
+  en: "I want to understand this properly. Who do you need to talk to, and what did they say?"
+  hinglish: "Main theek se samajhna chahti hoon. Aapko kis se baat karni hai, aur unhone kya kaha?"
+  hi: "मैं ठीक से समझना चाहती हूँ। आपको किससे बात करनी है, और उन्होंने क्या कहा?"
+  ur: "میں ٹھیک سے سمجھنا چاہتی ہوں۔ آپ کو کس سے بات کرنی ہے، اور انہوں نے کیا کہا؟"
+which_topic:
+  en: "Is it one of these? Choose the closest one, or tell me in your own words."
+  hinglish: "Kya baat in mein se koi hai? Jo sabse qareeb ho woh chuniye, ya apne lafzon mein bataiye."
+  hi: "क्या बात इनमें से कोई है? जो सबसे क़रीब हो वह चुनिए, या अपने लफ़्ज़ों में बताइए।"
+  ur: "کیا بات ان میں سے کوئی ہے؟ جو سب سے قریب ہو وہ چنیے، یا اپنے لفظوں میں بتائیے۔"
+out_of_scope:
+  en: "I can't help with finding jobs, courses or choosing a career. I'm here for one thing: the difficult conversation, at home, in an interview or at work. If there is one, tell me about it."
+  hinglish: "Job dhoondhna, courses ya career chunna, is mein main madad nahi kar sakti. Main ek hi kaam ke liye hoon: woh mushkil baat jo ghar, interview ya office mein karni ho. Agar aisi koi baat hai toh bataiye."
+  hi: "नौकरी ढूँढना, कोर्स या करियर चुनना, इसमें मैं मदद नहीं कर सकती। मैं एक ही काम के लिए हूँ: वह मुश्किल बात जो घर, इंटरव्यू या ऑफ़िस में करनी हो। अगर ऐसी कोई बात है तो बताइए।"
+  ur: "نوکری ڈھونڈنا، کورس یا کیریئر چننا، اس میں میں مدد نہیں کر سکتی۔ میں ایک ہی کام کے لیے ہوں: وہ مشکل بات جو گھر، انٹرویو یا آفس میں کرنی ہو۔ اگر ایسی کوئی بات ہے تو بتائیے۔"
+
+# ---------------------------------------------------------------- story and rehearsal
+say_this:
+  en: "You could say it like this:"
+  hinglish: "Aap aise keh sakti hain:"
+  hi: "आप ऐसे कह सकती हैं:"
+  ur: "آپ ایسے کہہ سکتی ہیں:"
+offer_practice:
+  en: "Shall we practise? I'll be {persona}, and you just be yourself."
+  hinglish: "Practice karein? Main {persona} banti hoon, aap bas aap rahiye."
+  hi: "प्रैक्टिस करें? मैं {persona} बनती हूँ, आप बस आप रहिए।"
+  ur: "پریکٹس کریں؟ میں {persona} بنتی ہوں، آپ بس آپ رہیے۔"
+no_more_stories:
+  en: "That's the only one I have on this for now, and I won't make one up."
+  hinglish: "Is par abhi mere paas yahi hai, aur main apni taraf se kahani nahi banaungi."
+  hi: "इस पर अभी मेरे पास यही है, और मैं अपनी तरफ़ से कहानी नहीं बनाऊँगी।"
+  ur: "اس پر ابھی میرے پاس یہی ہے، اور میں اپنی طرف سے کہانی نہیں بناؤں گی۔"
+rehearsal_start:
+  en: "Okay, I'm {persona} now. Answer the way you really would. Say \"stop\" any time."
+  hinglish: "Theek hai, ab main {persona} hoon. Waise hi jawab dijiye jaise sach mein dengi. Jab chahein \"stop\" keh dijiye."
+  hi: "ठीक है, अब मैं {persona} हूँ। वैसे ही जवाब दीजिए जैसे सच में देंगी। जब चाहें \"स्टॉप\" कह दीजिए।"
+  ur: "ٹھیک ہے، اب میں {persona} ہوں۔ ویسے ہی جواب دیجیے جیسے سچ میں دیں گی۔ جب چاہیں \"اسٹاپ\" کہہ دیجیے۔"
+say_again:
+  en: "No problem, I'll say it again. I'm still {persona}. Answer in your own words, or say \"stop\"."
+  hinglish: "Koi baat nahi, phir se kehti hoon. Main abhi bhi {persona} hoon. Apne lafzon mein jawab dijiye, ya \"stop\" keh dijiye."
+  hi: "कोई बात नहीं, फिर से कहती हूँ। मैं अभी भी {persona} हूँ। अपने लफ़्ज़ों में जवाब दीजिए, या \"स्टॉप\" कह दीजिए।"
+  ur: "کوئی بات نہیں، پھر سے کہتی ہوں۔ میں ابھی بھی {persona} ہوں۔ اپنے لفظوں میں جواب دیجیے، یا \"اسٹاپ\" کہہ دیجیے۔"
+rehearsal_stopped:
+  en: "Okay, we stop here. You did well to try."
+  hinglish: "Theek hai, yahin rukte hain. Aapne koshish ki, yeh badi baat hai."
+  hi: "ठीक है, यहीं रुकते हैं। आपने कोशिश की, यह बड़ी बात है।"
+  ur: "ٹھیک ہے، یہیں رکتے ہیں۔ آپ نے کوشش کی، یہ بڑی بات ہے۔"
+personas:
+  father: {en: Abbu, hinglish: Abbu, hi: अब्बू, ur: ابو}
+  in_laws: {en: your in-laws, hinglish: sasural wali, hi: ससुराल वाली, ur: سسرال والی}
+  interviewer: {en: the interviewer, hinglish: interviewer, hi: इंटरव्यूअर, ur: انٹرویو لینے والی}
+  hr: {en: the HR person, hinglish: HR, hi: एचआर, ur: ایچ آر}
+  manager: {en: your manager, hinglish: aapki manager, hi: आपकी मैनेजर, ur: آپ کی مینیجر}
+  colleague: {en: your colleague, hinglish: aapki colleague, hi: आपकी कलीग, ur: آپ کی کولیگ}
+# How the other side reacts before the next objection. soft = her reply landed, hard = it did not.
+reaction:
+  home_soft: {en: "Hmm. You have thought about this.", hinglish: "Hmm. Tumne socha toh hai.", hi: "हम्म। तुमने सोचा तो है।", ur: "ہمم۔ تم نے سوچا تو ہے۔"}
+  home_hard: {en: "No, that doesn't answer me.", hinglish: "Nahi, yeh meri baat ka jawab nahi hai.", hi: "नहीं, यह मेरी बात का जवाब नहीं है।", ur: "نہیں، یہ میری بات کا جواب نہیں ہے۔"}
+  work_soft: {en: "Okay, I see your point.", hinglish: "Okay, aapki baat samajh aayi.", hi: "ठीक है, आपकी बात समझ आई।", ur: "ٹھیک ہے، آپ کی بات سمجھ آئی۔"}
+  work_hard: {en: "I'm not sure that answers it.", hinglish: "Mujhe nahi lagta isse jawab mila.", hi: "मुझे नहीं लगता इससे जवाब मिला।", ur: "مجھے نہیں لگتا اس سے جواب ملا۔"}
+
+# ---------------------------------------------------------------- feedback: one good thing, one to add
+good:
+  worry: {en: "You showed you understand their worry.", hinglish: "Aapne unki fikr samjhi, yeh achha tha.", hi: "आपने उनकी फ़िक्र समझी, यह अच्छा था।", ur: "آپ نے ان کی فکر سمجھی، یہ اچھا تھا۔"}
+  proof: {en: "You gave a solid reason.", hinglish: "Aapne pakki wajah di.", hi: "आपने पक्की वजह दी।", ur: "آپ نے پکی وجہ دی۔"}
+  ask: {en: "Your ask was clear.", hinglish: "Aapki baat bilkul saaf thi.", hi: "आपकी बात बिल्कुल साफ़ थी।", ur: "آپ کی بات بالکل صاف تھی۔"}
+  options: {en: "You offered a way forward. That makes it easier to say yes.", hinglish: "Aapne beech ka raasta diya. Isse haan kehna aasan hota hai.", hi: "आपने बीच का रास्ता दिया। इससे हाँ कहना आसान होता है।", ur: "آپ نے بیچ کا راستہ دیا۔ اس سے ہاں کہنا آسان ہوتا ہے۔"}
+  calm: {en: "You stayed calm and true to yourself.", hinglish: "Aap sukoon se bolin aur sachchi rahin.", hi: "आप सुकून से बोलीं और सच्ची रहीं।", ur: "آپ سکون سے بولیں اور سچی رہیں۔"}
+  none: {en: "You said it out loud. That's the first step.", hinglish: "Aapne keh diya, yahi pehla qadam hai.", hi: "आपने कह दिया, यही पहला क़दम है।", ur: "آپ نے کہہ دیا، یہی پہلا قدم ہے۔"}
+add:
+  worry: {en: "Next time, start with their worry in one line, then your point.", hinglish: "Agli baar pehle ek line mein unki fikr boliye, phir apni baat.", hi: "अगली बार पहले एक लाइन में उनकी फ़िक्र बोलिए, फिर अपनी बात।", ur: "اگلی بار پہلے ایک لائن میں ان کی فکر بولیے، پھر اپنی بات۔"}
+  proof: {en: "Add one thing they can check: a fact, a name, a number you have looked up.", hinglish: "Ek aisi cheez jodiye jo woh khud dekh sakein: koi fact, naam, ya number jo aapne pata kiya ho.", hi: "एक ऐसी चीज़ जोड़िए जो वे ख़ुद देख सकें: कोई फ़ैक्ट, नाम, या नंबर जो आपने पता किया हो।", ur: "ایک ایسی چیز جوڑیے جو وہ خود دیکھ سکیں: کوئی فیکٹ، نام، یا نمبر جو آپ نے پتہ کیا ہو۔"}
+  ask: {en: "End with one clear ask, so they know what you want.", hinglish: "Aakhir mein ek saaf baat maangiye, taaki unhe pata ho aap kya chahti hain.", hi: "आख़िर में एक साफ़ बात माँगिए, ताकि उन्हें पता हो आप क्या चाहती हैं।", ur: "آخر میں ایک صاف بات مانگیے، تاکہ انہیں پتہ ہو آپ کیا چاہتی ہیں۔"}
+  options: {en: "Offer a small step, like a trial or a date to talk again.", hinglish: "Ek chhota qadam rakhiye, jaise thode din ka trial, ya dobara baat karne ki tareekh.", hi: "एक छोटा क़दम रखिए, जैसे थोड़े दिन का ट्रायल, या दोबारा बात करने की तारीख़।", ur: "ایک چھوٹا قدم رکھیے، جیسے تھوڑے دن کا ٹرائل، یا دوبارہ بات کرنے کی تاریخ۔"}
+  calm: {en: "Take a breath and say it softly but firmly. You don't have to apologise.", hinglish: "Ek saans lijiye, narmi se par mazbooti se boliye. Maafi maangne ki zaroorat nahi.", hi: "एक साँस लीजिए, नरमी से पर मज़बूती से बोलिए। माफ़ी माँगने की ज़रूरत नहीं।", ur: "ایک سانس لیجیے، نرمی سے پر مضبوطی سے بولیے۔ معافی مانگنے کی ضرورت نہیں۔"}
+  none: {en: "Keep it just like this.", hinglish: "Bas aise hi rakhiye.", hi: "बस ऐसे ही रखिए।", ur: "بس ایسے ہی رکھیے۔"}
+
+# ---------------------------------------------------------------- readiness and script
+ready:
+  high: {en: "You're ready for this talk.", hinglish: "Aap is baat ke liye tayyar hain.", hi: "आप इस बात के लिए तैयार हैं।", ur: "آپ اس بات کے لیے تیار ہیں۔"}
+  mid: {en: "You're close. Once more and it will feel easier.", hinglish: "Aap qareeb hain. Ek baar aur karein toh aur aasan lagega.", hi: "आप क़रीब हैं। एक बार और करें तो और आसान लगेगा।", ur: "آپ قریب ہیں۔ ایک بار اور کریں تو اور آسان لگے گا۔"}
+  low: {en: "This one is hard, and you've made a start. Let's practise once more before the real talk.", hinglish: "Yeh mushkil hai, aur aapne shuru kar diya hai. Asli baat se pehle ek baar aur practice karte hain.", hi: "यह मुश्किल है, और आपने शुरू कर दिया है। असली बात से पहले एक बार और प्रैक्टिस करते हैं।", ur: "یہ مشکل ہے، اور آپ نے شروع کر دیا ہے۔ اصلی بات سے پہلے ایک بار اور پریکٹس کرتے ہیں۔"}
+script:
+  title: {en: "Your script for the talk", hinglish: "Baat ke liye aapki script", hi: "बात के लिए आपकी स्क्रिप्ट", ur: "بات کے لیے آپ کی اسکرپٹ"}
+  start: {en: "Start with", hinglish: "Shuruaat", hi: "शुरुआत", ur: "شروعات"}
+  yours: {en: "Your own strongest line", hinglish: "Aapki apni sabse achhi line", hi: "आपकी अपनी सबसे अच्छी लाइन", ur: "آپ کی اپنی سب سے اچھی لائن"}
+  if_they_say: {en: "If they say \"{objection}\"", hinglish: "Agar woh kahein \"{objection}\"", hi: "अगर वे कहें \"{objection}\"", ur: "اگر وہ کہیں \"{objection}\""}
+  pause_home: {en: "I hear you. I don't need an answer today. Can we sit again on Friday?", hinglish: "Main aapki baat samajhti hoon. Aaj jawab zaroori nahi. Kya hum Jummah ko phir baithein?", hi: "मैं आपकी बात समझती हूँ। आज जवाब ज़रूरी नहीं। क्या हम जुमे को फिर बैठें?", ur: "میں آپ کی بات سمجھتی ہوں۔ آج جواب ضروری نہیں۔ کیا ہم جمعہ کو پھر بیٹھیں؟"}
+  pause_work: {en: "I understand. May I take a day to think and come back to you tomorrow?", hinglish: "Main samajhti hoon. Kya main ek din soch kar kal aapko bataun?", hi: "मैं समझती हूँ। क्या मैं एक दिन सोचकर कल आपको बताऊँ?", ur: "میں سمجھتی ہوں۔ کیا میں ایک دن سوچ کر کل آپ کو بتاؤں؟"}
+  avoid: {en: "Leave out", hinglish: "Yeh mat kahiye", hi: "यह मत कहिए", ur: "یہ مت کہیے"}
+checkin_promise:
+  en: "I'll ask you in {hours} hours how it went. Whatever happens, it isn't a test."
+  hinglish: "Main {hours} ghante baad poochhungi ke kaisa raha. Jo bhi ho, yeh koi imtihaan nahi hai."
+  hi: "मैं {hours} घंटे बाद पूछूँगी कि कैसा रहा। जो भी हो, यह कोई इम्तिहान नहीं है।"
+  ur: "میں {hours} گھنٹے بعد پوچھوں گی کہ کیسا رہا۔ جو بھی ہو، یہ کوئی امتحان نہیں ہے۔"
+
+# ---------------------------------------------------------------- 48-hour check-in
+checkin_ask:
+  en: "Assalamu alaikum {name}. How did the talk about \"{topic}\" go?"
+  hinglish: "Assalamu alaikum {name}. \"{topic}\" wali baat kaisi rahi?"
+  hi: "अस्सलामु अलैकुम {name}। \"{topic}\" वाली बात कैसी रही?"
+  ur: "السلام علیکم {name}۔ \"{topic}\" والی بات کیسی رہی؟"
+checkin_what_happened:
+  en: "What did they say, and what did you answer? One or two lines are enough. Please leave out names."
+  hinglish: "Unhone kya kaha, aur aapne kya jawab diya? Ek do line kaafi hai. Naam mat likhiye."
+  hi: "उन्होंने क्या कहा, और आपने क्या जवाब दिया? एक-दो लाइन काफ़ी है। नाम मत लिखिए।"
+  ur: "انہوں نے کیا کہا، اور آپ نے کیا جواب دیا؟ ایک دو لائن کافی ہے۔ نام مت لکھیے۔"
+checkin_not_yet:
+  en: "No hurry. Choose a calm moment. Your script is here, and I'll ask again later."
+  hinglish: "Koi jaldi nahi. Sukoon ka waqt chuniye. Script yahin hai, main baad mein phir poochhungi."
+  hi: "कोई जल्दी नहीं। सुकून का वक़्त चुनिए। स्क्रिप्ट यहीं है, मैं बाद में फिर पूछूँगी।"
+  ur: "کوئی جلدی نہیں۔ سکون کا وقت چنیے۔ اسکرپٹ یہیں ہے، میں بعد میں پھر پوچھوں گی۔"
+checkin_stuck:
+  en: "Thank you for telling me. This isn't your failure. I can ask a LedBy advisor to talk to you, or we can practise again."
+  hinglish: "Bataane ka shukriya. Yeh aapki nakaami nahi hai. Main LedBy ki kisi advisor se aapki baat karwa sakti hoon, ya hum phir practice kar sakte hain."
+  hi: "बताने का शुक्रिया। यह आपकी नाकामी नहीं है। मैं LedBy की किसी एडवाइज़र से आपकी बात करवा सकती हूँ, या हम फिर प्रैक्टिस कर सकते हैं।"
+  ur: "بتانے کا شکریہ۔ یہ آپ کی ناکامی نہیں ہے۔ میں LedBy کی کسی ایڈوائزر سے آپ کی بات کروا سکتی ہوں، یا ہم پھر پریکٹس کر سکتے ہیں۔"
+are_you_safe:
+  en: "One thing before we go on. If anyone is hurting, forcing or threatening you, or it all feels too heavy, you don't have to manage alone. These people can help. If you're safe, we carry on."
+  hinglish: "Aage badhne se pehle ek baat. Agar koi aapko chot pahuncha raha hai, majboor kar raha hai ya dhamka raha hai, ya sab bahut bhaari lag raha hai, toh aap akeli nahi hain. Yeh log madad kar sakte hain. Agar aap mehfooz hain, toh hum aage chalte hain."
+  hi: "आगे बढ़ने से पहले एक बात। अगर कोई आपको चोट पहुँचा रहा है, मजबूर कर रहा है या धमका रहा है, या सब बहुत भारी लग रहा है, तो आप अकेली नहीं हैं। ये लोग मदद कर सकते हैं। अगर आप महफ़ूज़ हैं, तो हम आगे चलते हैं।"
+  ur: "آگے بڑھنے سے پہلے ایک بات۔ اگر کوئی آپ کو چوٹ پہنچا رہا ہے، مجبور کر رہا ہے یا دھمکا رہا ہے، یا سب بہت بھاری لگ رہا ہے، تو آپ اکیلی نہیں ہیں۔ یہ لوگ مدد کر سکتے ہیں۔ اگر آپ محفوظ ہیں، تو ہم آگے چلتے ہیں۔"
+advisor_requested:
+  en: "Done. I have noted that you want to speak to a LedBy advisor. (Prototype: this is saved on this computer only, nobody has been contacted.)"
+  hinglish: "Ho gaya. Maine likh liya hai ke aap LedBy advisor se baat karna chahti hain. (Prototype: yeh sirf isi computer par save hua hai, abhi kisi ko bheja nahi gaya.)"
+  hi: "हो गया। मैंने लिख लिया है कि आप LedBy एडवाइज़र से बात करना चाहती हैं। (प्रोटोटाइप: यह सिर्फ़ इसी कंप्यूटर पर सेव हुआ है, अभी किसी को भेजा नहीं गया।)"
+  ur: "ہو گیا۔ میں نے لکھ لیا ہے کہ آپ LedBy ایڈوائزر سے بات کرنا چاہتی ہیں۔ (پروٹوٹائپ: یہ صرف اسی کمپیوٹر پر محفوظ ہوا ہے، ابھی کسی کو بھیجا نہیں گیا۔)"
+contacts_intro:
+  en: "You can also say hi to one of these LedBy advisors and alumnae yourself. (Prototype: these are sample profiles. The links open WhatsApp and LinkedIn, but there is no real person behind them.)"
+  hinglish: "Aap khud bhi in LedBy advisors aur alumnae mein se kisi ko Hi bhej sakti hain. (Prototype: yeh sample profiles hain. Links WhatsApp aur LinkedIn kholte hain, par in ke peeche koi asli insaan nahi hai.)"
+  hi: "आप ख़ुद भी इन LedBy एडवाइज़र और पूर्व छात्राओं में से किसी को हाय भेज सकती हैं। (प्रोटोटाइप: ये सैंपल प्रोफ़ाइल हैं। लिंक WhatsApp और LinkedIn खोलते हैं, पर इनके पीछे कोई असली इंसान नहीं है।)"
+  ur: "آپ خود بھی ان LedBy ایڈوائزرز اور سابق طالبات میں سے کسی کو ہائے بھیج سکتی ہیں۔ (پروٹوٹائپ: یہ نمونے کے پروفائل ہیں۔ لنک WhatsApp اور LinkedIn کھولتے ہیں، مگر ان کے پیچھے کوئی اصل انسان نہیں ہے۔)"
+contacts:   # words on each sample contact; hello is the ready-made WhatsApp message and must never hold what she told Baaji
+  advisor: {en: "LedBy advisor", hinglish: "LedBy advisor", hi: "LedBy एडवाइज़र", ur: "LedBy ایڈوائزر"}
+  alumna: {en: "LedBy alumna", hinglish: "LedBy alumna", hi: "LedBy की पूर्व छात्रा", ur: "LedBy کی سابق طالبہ"}
+  sample: {en: "Sample profile", hinglish: "Sample profile", hi: "सैंपल प्रोफ़ाइल", ur: "نمونے کا پروفائل"}
+  whatsapp: {en: "Say hi on WhatsApp", hinglish: "WhatsApp par Hi bhejein", hi: "WhatsApp पर हाय भेजें", ur: "WhatsApp پر ہائے بھیجیں"}
+  linkedin: {en: "Connect on LinkedIn", hinglish: "LinkedIn par connect karein", hi: "LinkedIn पर जुड़ें", ur: "LinkedIn پر رابطہ کریں"}
+  hello:
+    en: "Hi {name}, I found you through Baaji by LedBy. Could we talk for a few minutes?"
+    hinglish: "Hi {name}, mujhe aap Baaji by LedBy ke zariye mili hain. Kya hum kuch minute baat kar sakte hain?"
+    hi: "हाय {name}, मुझे आप Baaji by LedBy के ज़रिए मिली हैं। क्या हम कुछ मिनट बात कर सकते हैं?"
+    ur: "ہائے {name}، مجھے آپ Baaji by LedBy کے ذریعے ملی ہیں۔ کیا ہم کچھ منٹ بات کر سکتے ہیں؟"
+thanks_shared:
+  en: "Thank you. I have removed names and numbers. A LedBy facilitator will read it before it can help another sister."
+  hinglish: "Shukriya. Maine naam aur number hata diye hain. LedBy ki facilitator ise padhengi, tabhi yeh kisi aur behen ke kaam aayega."
+  hi: "शुक्रिया। मैंने नाम और नंबर हटा दिए हैं। LedBy की फ़ैसिलिटेटर इसे पढ़ेंगी, तभी यह किसी और बहन के काम आएगा।"
+  ur: "شکریہ۔ میں نے نام اور نمبر ہٹا دیے ہیں۔ LedBy کی فیسیلیٹیٹر اسے پڑھیں گی، تبھی یہ کسی اور بہن کے کام آئے گا۔"
+thanks_private:
+  en: "Thank you for telling me. You didn't allow sharing, so this stays between us."
+  hinglish: "Bataane ka shukriya. Aapne share karne ki ijazat nahi di, toh yeh hamare beech hi rahega."
+  hi: "बताने का शुक्रिया। आपने शेयर करने की इजाज़त नहीं दी, तो यह हमारे बीच ही रहेगा।"
+  ur: "بتانے کا شکریہ۔ آپ نے شیئر کرنے کی اجازت نہیں دی، تو یہ ہمارے بیچ ہی رہے گا۔"
+
+# ---------------------------------------------------------------- buttons
+buttons:
+  practise: {en: "Practise with me", hinglish: "Practice karein", hi: "प्रैक्टिस करें", ur: "پریکٹس کریں"}
+  another_story: {en: "Another story", hinglish: "Koi aur kahani", hi: "कोई और कहानी", ur: "کوئی اور کہانی"}
+  my_script: {en: "Give me the script", hinglish: "Script de dijiye", hi: "स्क्रिप्ट दे दीजिए", ur: "اسکرپٹ دے دیجیے"}
+  again: {en: "Practise again", hinglish: "Phir se practice", hi: "फिर से प्रैक्टिस", ur: "پھر سے پریکٹس"}
+  new_talk: {en: "Talk about something else", hinglish: "Kuch aur baat karni hai", hi: "कुछ और बात करनी है", ur: "کچھ اور بات کرنی ہے"}
+  not_this: {en: "This isn't my situation", hinglish: "Meri baat yeh nahi hai", hi: "मेरी बात यह नहीं है", ur: "میری بات یہ نہیں ہے"}
+  safe: {en: "I'm safe, carry on", hinglish: "Main mehfooz hoon, aage chalein", hi: "मैं महफ़ूज़ हूँ, आगे चलें", ur: "میں محفوظ ہوں، آگے چلیں"}
+  need_help: {en: "I need help", hinglish: "Mujhe madad chahiye", hi: "मुझे मदद चाहिए", ur: "مجھے مدد چاہیے"}
+  stop: {en: "Stop", hinglish: "Rukiye", hi: "रुकिए", ur: "رکیے"}
+  advisor: {en: "Talk to a LedBy advisor", hinglish: "LedBy advisor se baat", hi: "LedBy एडवाइज़र से बात", ur: "LedBy ایڈوائزر سے بات"}
+  went_well: {en: "It went well", hinglish: "Achhi rahi", hi: "अच्छी रही", ur: "اچھی رہی"}
+  partly: {en: "Partly", hinglish: "Thodi bahut", hi: "थोड़ी-बहुत", ur: "تھوڑی بہت"}
+  stuck: {en: "Still stuck", hinglish: "Abhi bhi atki hoon", hi: "अभी भी अटकी हूँ", ur: "ابھی بھی اٹکی ہوں"}
+  not_yet: {en: "I haven't talked yet", hinglish: "Abhi baat nahi ki", hi: "अभी बात नहीं की", ur: "ابھی بات نہیں کی"}

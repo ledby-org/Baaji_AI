@@ -1,0 +1,56 @@
+[project]
+name = "baaji-ai"
+version = "0.1.0"
+description = "Baaji by LedBy: a local AI big sister who helps women practise hard talks about work, in English, Hinglish, Hindi and Urdu."
+authors = [
+    {name = "Tanweerul Haque",email = "tan.haque@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "python-multipart>=0.0.9",      # voice notes are uploaded as form files
+    "pydantic>=2.7",
+    "httpx>=0.27",
+    "pyyaml>=6.0",
+    "numpy>=1.26",
+    "torch>=2.6",
+    "transformers>=4.56",           # Whisper; the first version with from_pretrained(dtype=...)
+    "sentence-transformers>=5.0",   # multilingual-e5-small
+    "huggingface-hub>=0.34,<2",     # `make models`; 2.x is not tested
+]
+
+[project.optional-dependencies]
+# Tests and linting.
+dev = ["pytest>=8", "ruff>=0.6"]
+# scripts/build_index.py reads LedBy's Excel sheets.
+index = ["openpyxl>=3.1"]
+
+[project.scripts]
+baaji = "baaji.__main__:main"
+
+[tool.poetry]
+packages = [{ include = "baaji" }]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 160
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501", "E731"]
+
+[tool.ruff.lint.per-file-ignores]
+"evals/run_asr.py" = ["F821"]       # `del asr` at the end of run_model confuses the check
+
+[tool.ruff.lint.isort]
+known-first-party = ["baaji"]
+known-local-folder = ["common", "run_rubric", "run_scorer"]

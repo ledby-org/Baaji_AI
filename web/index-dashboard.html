@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Index (prototype)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23f2a93b'/%3E%3Cpath d='M9 12h14v9H15l-4 4v-4H9z' fill='%234a1d45'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<style>
+  body{display:block;height:auto}
+  main{max-width:1080px;margin:0 auto;padding:32px 20px 60px}
+  h1{font-size:clamp(28px,4vw,40px);line-height:1.15;letter-spacing:-.02em;color:var(--plum);margin:0 0 8px;max-width:24ch}
+  .lead{max-width:65ch;margin:0 0 28px}
+  .headline{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px 40px;padding:20px 0;border-block:1px solid var(--line);margin-bottom:12px}
+  .headline b{display:block;font-size:38px;line-height:1.1;color:var(--ink)}
+  .headline span{display:block;line-height:1.35}
+  .charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:36px 56px}
+  .charts h2{font-size:20px;margin:28px 0 2px}
+  .charts p{margin:0 0 12px}
+  .row{display:grid;grid-template-columns:minmax(120px,42%) 1fr;gap:12px;align-items:center;padding:4px 0;position:relative}
+  .row:hover,.row:focus{background:#f0e5eb;outline:0}
+  .row>span{text-align:end;font-size:15px;line-height:1.25}
+  .plot{display:flex;align-items:center;gap:8px;border-inline-start:1px solid #b9a3b0;font-size:15px}
+  .plot i{height:16px;background:#96406f;border-radius:0 4px 4px 0;flex:none}
+  .tip{position:absolute;inset:auto auto 100% 42%;background:var(--ink);color:#fff;border-radius:8px;padding:6px 10px;font-size:14px;z-index:2;display:none;max-width:280px}
+  .row:hover .tip,.row:focus .tip{display:block}
+  details{margin-top:10px;font-size:14px}
+  table{border-collapse:collapse;margin-top:6px} td,th{padding:3px 16px 3px 0;text-align:start}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="mark" aria-hidden="true">باجی</div>
+  <div class="who"><b>The Index</b><small>Read-only. Shows numbers, changes nothing.</small></div>
+  <nav><a class="quiet" href="/">Back to the chat</a></nav>
+</header>
+<main>
+  <h1>Where Muslim women get stuck on the way to work</h1>
+  <p class="lead">Anonymous counts from LedBy's own interviews, surveys and hiring study. Groups smaller than <span id="k"></span> women are hidden, so nobody can be recognised.</p>
+  <div class="headline" id="headline"></div>
+  <div class="charts" id="charts"></div>
+</main>
+<script type="module">
+const data = await fetch("/api/index").then((r) => r.json());
+const el = (tag, props = {}, ...children) => { const n = Object.assign(document.createElement(tag), props); n.append(...children); return n; };
+const text = (tag, textContent, className = "") => el(tag, { textContent, className });
+document.getElementById("k").textContent = data.k_anonymity;
+document.getElementById("headline").append(...data.headline.map((h) => el("div", {}, text("b", h.value), text("span", h.label), text("span", h.note, "small"))));
+
+const SHOWN = 10;   // long lists keep their tail in the table
+document.getElementById("charts").append(...data.sections.map((s) => {
+  const value = (r) => r.percent ?? r.n, suffix = s.unit === "%" ? "%" : "";
+  const detail = (r) => (r.of ? `${r.n} of ${r.of} women` : `${r.n.toLocaleString("en-IN")} women`);
+  const most = Math.max(...s.rows.map(value));
+  const bars = s.rows.slice(0, SHOWN).map((r) => el("div", { className: "row", tabIndex: 0 }, text("span", r.label),
+    el("div", { className: "plot" }, el("i", { style: `width:${(value(r) / most) * 78}%` }), text("b", value(r).toLocaleString("en-IN") + suffix)),
+    text("div", `${r.label}: ${detail(r)}`, "tip")));
+  const hidden = s.hidden ? ` ${s.hidden} smaller groups are hidden.` : "";
+  const table = el("details", {}, text("summary", `Table${s.rows.length > SHOWN ? ` (all ${s.rows.length})` : ""}`),
+    el("table", {}, ...s.rows.map((r) => el("tr", {}, text("td", r.label), text("td", detail(r)), text("td", r.percent ? `${r.percent}%` : "")))));
+  return el("section", {}, text("h2", s.title), text("p", s.note + hidden, "small"), ...bars, table);
+}));
+</script>
+</body>
+</html>

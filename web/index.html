@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Baaji by LedBy (prototype)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23f2a93b'/%3E%3Cpath d='M9 12h14v9H15l-4 4v-4H9z' fill='%234a1d45'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <button id="menu" class="quiet" aria-label="Show or hide your chats" aria-expanded="false" aria-controls="chats" hidden>☰</button>
+  <div class="mark" aria-hidden="true">باجی</div>
+  <div class="who"><b>Baaji by LedBy</b><small>AI big sister. Not a person, not a lawyer.</small></div>
+  <nav>
+    <label class="toggle" id="english-toggle" hidden><input type="checkbox" id="show-english"> Show English</label>
+    <label class="toggle"><input type="checkbox" id="read-aloud"> Read aloud</label>
+    <button id="details-button" class="quiet" aria-expanded="false" hidden>How Baaji decided</button>
+    <a class="quiet" href="/index">The Index</a>
+    <button id="forget" class="quiet" hidden>Delete my data</button>
+  </nav>
+</header>
+
+<main id="welcome">
+  <form id="start">
+    <h1>The night before a hard talk, call Baaji.</h1>
+    <p>She tells you what another woman said in the same place, lets you practise, and gives you a script. In Hinglish, Hindi, Urdu or English, typed or spoken.</p>
+    <div class="fields">
+      <label>Your name <input id="name" required maxlength="40" autocomplete="off"></label>
+      <label>Language
+        <select id="language">
+          <option value="">Follow how I write</option>
+          <option value="hinglish">Hinglish</option><option value="hi">हिन्दी</option>
+          <option value="ur">اردو</option><option value="en">English</option>
+        </select>
+      </label>
+    </div>
+    <fieldset>
+      <legend>Your consent. Each one is separate.</legend>
+      <label><input type="checkbox" id="use_coach" required> <span>I agree to use the Baaji coach. <em>Needed to start.</em></span></label>
+      <label><input type="checkbox" id="share_playbook"> <span>My story may help another woman, without my name, after a LedBy facilitator reads it.</span></label>
+      <label><input type="checkbox" id="share_research"> <span>My answers may be counted in anonymous research.</span></label>
+    </fieldset>
+    <button class="primary">Start</button>
+    <p id="shared-notice" hidden><b>Test version. Please use made-up examples, not your real story or real names.</b> What you write travels over the internet through Cloudflare to a laptop run by the Baaji team, and is kept there until you delete it. Baaji can miss danger. In India, call 112 in an emergency or 181 for the women's helpline.</p>
+    <p class="small" id="local-notice" hidden>Prototype. Everything runs and stays on this computer. Voice recordings are not saved. You can delete everything at any time.</p>
+  </form>
+</main>
+
+<main id="chat" hidden>
+  <aside id="chats" aria-label="Your chats">
+    <button id="new-chat" class="primary">+ New chat</button>
+    <ul id="chat-list"></ul>
+  </aside>
+  <section class="talk" aria-label="Chat with Baaji">
+    <div id="log" aria-live="polite"></div>
+    <div id="choices"></div>
+    <form id="composer">
+      <button type="button" id="mic" aria-label="Record a voice note"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V22h2v-3.1A7 7 0 0 0 19 12h-2Z"/></svg></button>
+      <textarea id="text" rows="1" maxlength="4000" dir="auto" placeholder="Write or record…" aria-label="Your message"></textarea>
+      <button class="primary" id="send">Send</button>
+    </form>
+    <p id="status" class="small" role="status"></p>
+  </section>
+  <aside id="details" hidden aria-label="How Baaji decided"></aside>
+</main>
+
+<dialog id="confirm-forget">
+  <h2></h2>
+  <p></p>
+  <form method="dialog"><button value="cancel">Keep</button> <button value="delete" class="primary">Delete</button></form>
+</dialog>
+
+<template id="starters">
+  <button>Mujhe Pune mein job mili hai par Abbu mana kar rahe hain</button>
+  <button>Interview mein HR ne kaha hijab utaarna padega</button>
+  <button>मैनेजर से नमाज़ के लिए वक़्त कैसे माँगूँ?</button>
+  <button>HR says the salary is fixed. How do I ask for more?</button>
+</template>
+<script src="app.js" type="module"></script>
+</body>
+</html>

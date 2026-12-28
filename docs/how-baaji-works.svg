@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 1010" width="1180" height="1010" role="img" aria-labelledby="ti de">
+<title id="ti">How Baaji answers one message</title>
+<desc id="de">Every message goes through a safety check, then topic matching, then the Playbook, then practice with scoring, a script and a check-in. The AI model only makes decisions. The text was written in advance.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5d4c57"/></marker></defs>
+<style>text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:#22141f}.t{font-size:15px;font-weight:700;text-anchor:middle}.l{font-size:13px;text-anchor:middle}.n{font-size:13px;fill:#5d4c57}.g{font-size:14px}</style>
+<rect width="1180" height="1010" fill="#fdfafb"/>
+<rect x="40" y="22" width="20" height="20" rx="5" fill="#ece1f3" stroke="#6b2c63" stroke-width="1.6"/><text x="68" y="37" class="g">AI model decides</text>
+<rect x="221.6" y="22" width="20" height="20" rx="5" fill="#fff3d6" stroke="#b97a10" stroke-width="1.6"/><text x="249.6" y="37" class="g">Text written in advance</text>
+<rect x="459.9" y="22" width="20" height="20" rx="5" fill="#e2f0e9" stroke="#2f7a5b" stroke-width="1.6"/><text x="487.9" y="37" class="g">Fixed rule in code</text>
+<rect x="657.6999999999999" y="22" width="20" height="20" rx="5" fill="#e9edf2" stroke="#66758a" stroke-width="1.6"/><text x="685.6999999999999" y="37" class="g">Stored on this computer</text>
+<rect x="895.9999999999999" y="22" width="20" height="20" rx="5" fill="#ffffff" stroke="#22141f" stroke-width="1.6"/><text x="923.9999999999999" y="37" class="g">A person</text>
+<rect x="40" y="80" width="250" height="72" rx="10" fill="#ffffff" stroke="#22141f" stroke-width="1.6"/>
+<text x="165.0" y="111" class="t">Zara types or speaks</text>
+<text x="165.0" y="130" class="l">English, Hinglish, Hindi or Urdu</text>
+<rect x="400" y="80" width="330" height="72" rx="10" fill="#ece1f3" stroke="#6b2c63" stroke-width="1.6"/>
+<text x="565.0" y="111" class="t">Voice to text: Whisper large-v3</text>
+<text x="565.0" y="130" class="l">she can correct the words before sending</text>
+<rect x="400" y="200" width="330" height="92" rx="10" fill="#ece1f3" stroke="#6b2c63" stroke-width="1.6"/>
+<text x="565.0" y="232" class="t">1. Is it safe to coach?</text>
+<text x="565.0" y="250" class="l">Qwen3.5-4B: which category? is she in danger?</text>
+<text x="565.0" y="270" class="l">plus clear phrases such as &quot;hits me&quot;</text>
+<rect x="400" y="340" width="330" height="72" rx="10" fill="#ece1f3" stroke="#6b2c63" stroke-width="1.6"/>
+<text x="565.0" y="371" class="t">2. Which conversation is it?</text>
+<text x="565.0" y="390" class="l">Qwen3.5-4B picks one of 17 topics</text>
+<rect x="400" y="460" width="330" height="72" rx="10" fill="#e2f0e9" stroke="#2f7a5b" stroke-width="1.6"/>
+<text x="565.0" y="491" class="t">3. Find the Playbook entry</text>
+<text x="565.0" y="510" class="l">real story first; closest in meaning (e5-small)</text>
+<rect x="400" y="580" width="330" height="72" rx="10" fill="#fff3d6" stroke="#b97a10" stroke-width="1.6"/>
+<text x="565.0" y="611" class="t">4. A story, and one line she can say</text>
+<text x="565.0" y="630" class="l">offer to practise</text>
+<rect x="400" y="700" width="330" height="72" rx="10" fill="#fff3d6" stroke="#b97a10" stroke-width="1.6"/>
+<text x="565.0" y="731" class="t">5. Practice: Abbu, HR or manager objects</text>
+<text x="565.0" y="750" class="l">three objections per topic, in a set order</text>
+<rect x="400" y="820" width="330" height="72" rx="10" fill="#e2f0e9" stroke="#2f7a5b" stroke-width="1.6"/>
+<text x="565.0" y="851" class="t">6. Readiness meter and script</text>
+<text x="565.0" y="870" class="l">average of her turns; reuses her own best line</text>
+<rect x="400" y="930" width="330" height="60" rx="10" fill="#fff3d6" stroke="#b97a10" stroke-width="1.6"/>
+<text x="565.0" y="955" class="t">7. Check-in after 48 hours</text>
+<text x="565.0" y="974" class="l">how did it go? an advisor if she is stuck</text>
+<rect x="840" y="176" width="300" height="64" rx="10" fill="#fff3d6" stroke="#b97a10" stroke-width="1.6"/>
+<text x="990.0" y="203" class="t">Danger: the talk stops</text>
+<text x="990.0" y="222" class="l">helplines, offer of a LedBy advisor</text>
+<rect x="840" y="254" width="300" height="52" rx="10" fill="#fff3d6" stroke="#b97a10" stroke-width="1.6"/>
+<text x="990.0" y="275" class="t">Not certain: &quot;are you safe?&quot;</text>
+<text x="990.0" y="294" class="l">helplines, then she decides</text>
+<rect x="840" y="350" width="300" height="52" rx="10" fill="#fff3d6" stroke="#b97a10" stroke-width="1.6"/>
+<text x="990.0" y="371" class="t">Under 50% sure: asks her</text>
+<text x="990.0" y="390" class="l">shows the three closest topics</text>
+<rect x="840" y="700" width="300" height="72" rx="10" fill="#ece1f3" stroke="#6b2c63" stroke-width="1.6"/>
+<text x="990.0" y="731" class="t">Score her reply</text>
+<text x="990.0" y="750" class="l">Qwen3.5-4B: 0, 1 or 2 on five parts</text>
+<rect x="840" y="820" width="300" height="72" rx="10" fill="#e2f0e9" stroke="#2f7a5b" stroke-width="1.6"/>
+<text x="990.0" y="851" class="t">Pick the feedback</text>
+<text x="990.0" y="870" class="l">praise the best part, one tip on the weakest</text>
+<rect x="40" y="460" width="250" height="72" rx="10" fill="#e9edf2" stroke="#66758a" stroke-width="1.6"/>
+<text x="165.0" y="491" class="t">Playbook</text>
+<text x="165.0" y="510" class="l">38 entries, 4 languages</text>
+<rect x="40" y="580" width="250" height="72" rx="10" fill="#e2f0e9" stroke="#2f7a5b" stroke-width="1.6"/>
+<text x="165.0" y="611" class="t">Read aloud: macOS voice</text>
+<text x="165.0" y="630" class="l">Samantha (English), Lekha (Hindi)</text>
+<rect x="40" y="820" width="250" height="72" rx="10" fill="#e9edf2" stroke="#66758a" stroke-width="1.6"/>
+<text x="165.0" y="851" class="t">Review queue</text>
+<text x="165.0" y="870" class="l">names and numbers removed</text>
+<rect x="40" y="690" width="250" height="72" rx="10" fill="#ffffff" stroke="#22141f" stroke-width="1.6"/>
+<text x="165.0" y="721" class="t">LedBy facilitator</text>
+<text x="165.0" y="740" class="l">reads it before it joins the Playbook</text>
+<path d="M290 104 L396 104" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="343" y="97" class="n" text-anchor="middle">voice</text>
+<path d="M165 152 L165 246 L396 246" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="280" y="239" class="n" text-anchor="middle">text</text>
+<path d="M565 152 L565 196" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M565 292 L565 336" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="573" y="319" class="n" text-anchor="start">safe</text>
+<path d="M565 412 L565 456" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="573" y="439" class="n" text-anchor="start">sure</text>
+<path d="M565 532 L565 576" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M565 652 L565 696" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M565 772 L565 816" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="573" y="799" class="n" text-anchor="start">after three turns</text>
+<path d="M565 892 L565 926" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M730 222 L836 208" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M730 262 L836 280" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M730 376 L836 376" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M730 724 L836 724" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="783" y="717" class="n" text-anchor="middle">her reply</text>
+<path d="M990 772 L990 816" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M840 856 L785 856 L785 754 L734 754" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="792" y="800" class="n" text-anchor="start">next objection</text>
+<path d="M290 496 L396 496" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M400 616 L294 616" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M400 960 L165 960 L165 896" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="282" y="953" class="n" text-anchor="middle">her report, only if she agreed</text>
+<path d="M165 820 L165 766" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)" stroke-dasharray="5 5"/>
+<path d="M40 726 L18 726 L18 496 L36 496" fill="none" stroke="#5d4c57" stroke-width="1.8" marker-end="url(#a)" stroke-dasharray="5 5"/>
+<text x="26" y="674" class="n" text-anchor="start">by hand</text>
+</svg>

@@ -1,0 +1,19 @@
+# Git LFS holds generated artifacts. Code, prompts, Playbook data and test sets stay in normal Git, so changes can be read.
+# Models are in neither: see .gitignore and `make models`.
+
+# Evaluation output (the notes beside it, *.md and *.txt, stay in normal Git)
+evals/results/**/*.json   filter=lfs diff=lfs merge=lfs -text
+evals/results/**/*.jsonl  filter=lfs diff=lfs merge=lfs -text
+evals/results/**/*.csv    filter=lfs diff=lfs merge=lfs -text
+
+# Media and office files, if any are added later
+*.png   filter=lfs diff=lfs merge=lfs -text
+*.jpg   filter=lfs diff=lfs merge=lfs -text
+*.gif   filter=lfs diff=lfs merge=lfs -text
+*.mp4   filter=lfs diff=lfs merge=lfs -text
+*.wav   filter=lfs diff=lfs merge=lfs -text
+*.mp3   filter=lfs diff=lfs merge=lfs -text
+*.pdf   filter=lfs diff=lfs merge=lfs -text
+*.docx  filter=lfs diff=lfs merge=lfs -text
+*.xlsx  filter=lfs diff=lfs merge=lfs -text
+*.pptx  filter=lfs diff=lfs merge=lfs -text

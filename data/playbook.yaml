@@ -1,0 +1,1018 @@
+# The Playbook: what was objected to, what she answered, what happened afterwards.
+#
+# kind: story      one woman's real account (or a LedBy case study), paraphrased, no names or employers
+#       theme      a pattern across several of LedBy's interviews (count >= 5); never one woman's story
+#       technique  LedBy has no story for this yet; a negotiation method, and Baaji says so openly
+# tell: what Baaji says, word for word. say: one line she can use. (en, hinglish, hi, ur)
+#       Every story opens with a made-up name ("name changed") and says how LedBy knows it.
+# coach_note: written by the prototype team, NOT by the woman. Everything else comes from the source.
+# review: every entry is "pending" until a LedBy facilitator signs it off.
+
+# ---------------------------------------------------------------- GHAR (home)
+- id: PB-GHAR-01
+  kind: story
+  topic: career_change
+  who: {en: A young doctor, hinglish: Ek young doctor, hi: एक युवा डॉक्टर, ur: ایک نوجوان ڈاکٹر}
+  context: {stage: working, city_tier: unknown, hijab: unknown}
+  situation: She wanted to leave clinical medicine for public health work in an NGO and was talking to her parents.
+  who_objected: parents
+  what_was_said: ["Medicine is stable.", "You have worked so hard to become a doctor."]
+  real_worry: Her career security and prestige.
+  she_answered: She still wanted to care for people, which is why she became a doctor, but at a larger scale.
+  tactics: [name_the_worry, connect_to_their_values, bring_an_ally]
+  outcome: {status: accepted, detail: Her brothers stepped in and explained that the new work was still prestigious. Her parents were convinced.}
+  coach_note: Think about who your parents already listen to, and speak to that person first.
+  avoid: Telling them prestige does not matter.
+  tell:
+    en: "Let me tell you about Ayesha (name changed), a young doctor who shared her story with LedBy. She wanted to move from the clinic to public health. Her parents said medicine is stable and she had worked so hard for it. She told them she still wanted to care for people, only at a larger scale. Then her brothers explained why this work is respected too, and her parents came round."
+    hinglish: "Aapko Ayesha (naam badla hua hai) ki baat batati hoon, ek young doctor jisne LedBy ko apni kahani batayi. Woh clinic chhod kar public health mein jaana chahti thi. Ammi Abbu ne kaha medicine stable hai, itni mehnat ki hai. Usne kaha ke main ab bhi logon ki khidmat karna chahti hoon, bas bade scale par. Phir uske bhaiyon ne samjhaya ke is kaam mein bhi izzat hai, aur Ammi Abbu maan gaye."
+    hi: "आपको आयशा (नाम बदला हुआ है) की बात बताती हूँ, एक युवा डॉक्टर जिसने LedBy को अपनी कहानी बताई। वह क्लिनिक छोड़कर पब्लिक हेल्थ में जाना चाहती थी। अम्मी अब्बू ने कहा मेडिसिन स्टेबल है, इतनी मेहनत की है। उसने कहा कि मैं अब भी लोगों की ख़िदमत करना चाहती हूँ, बस बड़े पैमाने पर। फिर उसके भाइयों ने समझाया कि इस काम में भी इज़्ज़त है, और अम्मी अब्बू मान गए।"
+    ur: "آپ کو عائشہ (نام بدلا ہوا ہے) کی بات بتاتی ہوں، ایک نوجوان ڈاکٹر جس نے LedBy کو اپنی کہانی بتائی۔ وہ کلینک چھوڑ کر پبلک ہیلتھ میں جانا چاہتی تھی۔ امی ابو نے کہا میڈیسن مستحکم ہے، اتنی محنت کی ہے۔ اس نے کہا کہ میں اب بھی لوگوں کی خدمت کرنا چاہتی ہوں، بس بڑے پیمانے پر۔ پھر اس کے بھائیوں نے سمجھایا کہ اس کام میں بھی عزت ہے، اور امی ابو مان گئے۔"
+  say:
+    en: "Abbu, I am not throwing my hard work away. I want to use it to help more people. Can I show you what this work looks like?"
+    hinglish: "Abbu, main apni mehnat zaya nahi kar rahi. Isi se zyada logon ki madad karna chahti hoon. Kya main aapko dikhaun yeh kaam kaisa hota hai?"
+    hi: "अब्बू, मैं अपनी मेहनत ज़ाया नहीं कर रही। इसी से ज़्यादा लोगों की मदद करना चाहती हूँ। क्या मैं आपको दिखाऊँ यह काम कैसा होता है?"
+    ur: "ابو، میں اپنی محنت ضائع نہیں کر رہی۔ اسی سے زیادہ لوگوں کی مدد کرنا چاہتی ہوں۔ کیا میں آپ کو دکھاؤں یہ کام کیسا ہوتا ہے؟"
+  source: {type: first_person, ref: personal_q_interview_questions/1.txt}
+
+- id: PB-GHAR-02
+  kind: story
+  topic: study_abroad
+  who: {en: "A young woman from Patna, 25-30", hinglish: "Patna ki ek ladki, 25-30 saal", hi: "पटना की एक लड़की, 25-30 साल", ur: "پٹنہ کی ایک لڑکی، 25-30 سال"}
+  context: {stage: working, city_tier: tier_2, hijab: yes}
+  situation: She got a fellowship at a university in the USA in 2024. Her parents were supportive; other people were not.
+  who_objected: relatives
+  what_was_said: ["Why send your daughters to the USA?", "How did you convince your parents?"]
+  real_worry: Not stated. People saw a daughter going abroad alone as unusual.
+  she_answered: At home they had only ever talked about education, so going was treated as normal. She went.
+  tactics: [connect_to_their_values, use_a_precedent]
+  outcome: {status: accepted, detail: She became the first woman in her family to go abroad alone for education. Another followed soon after.}
+  coach_note: Keep the talk on what you will study. If your family worries about being first, say that someone has to be.
+  avoid: Letting relatives' questions replace the conversation with your parents.
+  tell:
+    en: "Let me tell you about Mehreen (name changed), a young woman from Patna who shared her story with LedBy. She got a fellowship in the USA. Her parents stood by her, but others kept asking why anyone would send a daughter so far. At home the talk stayed on education. She went, the first woman in her family to go abroad alone, and soon another one followed."
+    hinglish: "Aapko Mehreen (naam badla hua hai) ki baat batati hoon, Patna ki ek ladki jisne LedBy ko apni kahani batayi. Use USA mein fellowship mili. Ammi Abbu saath the, par log poochte rahe ke beti ko itni door kyun bhej rahe ho. Ghar mein baat sirf taleem ki hoti thi. Woh gayi, khandaan ki pehli ladki jo akeli bahar padhne gayi, aur jaldi hi ek aur ladki bhi gayi."
+    hi: "आपको मेहरीन (नाम बदला हुआ है) की बात बताती हूँ, पटना की एक लड़की जिसने LedBy को अपनी कहानी बताई। उसे अमेरिका में फ़ेलोशिप मिली। अम्मी अब्बू साथ थे, पर लोग पूछते रहे कि बेटी को इतनी दूर क्यों भेज रहे हो। घर में बात सिर्फ़ तालीम की होती थी। वह गई, ख़ानदान की पहली लड़की जो अकेली बाहर पढ़ने गई, और जल्दी ही एक और लड़की भी गई।"
+    ur: "آپ کو مہرین (نام بدلا ہوا ہے) کی بات بتاتی ہوں، پٹنہ کی ایک لڑکی جس نے LedBy کو اپنی کہانی بتائی۔ اسے امریکہ میں فیلوشپ ملی۔ امی ابو ساتھ تھے، پر لوگ پوچھتے رہے کہ بیٹی کو اتنی دور کیوں بھیج رہے ہو۔ گھر میں بات صرف تعلیم کی ہوتی تھی۔ وہ گئی، خاندان کی پہلی لڑکی جو اکیلی باہر پڑھنے گئی، اور جلد ہی ایک اور لڑکی بھی گئی۔"
+  say:
+    en: "Ammi, Abbu, you always told us education comes first. Can we sit together and look at what I will study there, and how I will stay in touch every day?"
+    hinglish: "Ammi, Abbu, aapne hamesha kaha taleem sabse pehle hai. Kya hum saath baith kar dekhein ke main wahan kya padhungi, aur roz aapse baat kaise hogi?"
+    hi: "अम्मी, अब्बू, आपने हमेशा कहा तालीम सबसे पहले है। क्या हम साथ बैठकर देखें कि मैं वहाँ क्या पढ़ूँगी, और रोज़ आपसे बात कैसे होगी?"
+    ur: "امی، ابو، آپ نے ہمیشہ کہا تعلیم سب سے پہلے ہے۔ کیا ہم ساتھ بیٹھ کر دیکھیں کہ میں وہاں کیا پڑھوں گی، اور روز آپ سے بات کیسے ہوگی؟"
+  source: {type: first_person, ref: personal_q_interview_questions/3.txt (story 2)}
+
+- id: PB-GHAR-03
+  kind: story
+  topic: marriage_vs_career
+  who: {en: "A PhD applicant, 25", hinglish: "Ek PhD applicant, 25 saal", hi: "एक पीएचडी आवेदक, 25 साल", ur: "ایک پی ایچ ڈی امیدوار، 25 سال"}
+  context: {stage: working, city_tier: unknown, hijab: unknown}
+  situation: She has a PhD offer abroad and is applying for the scholarship. Her retired father, once supportive, now wants his daughters married.
+  who_objected: father
+  what_was_said: ["Take a job for now, it will be easier to get married.", "A PhD is a four-year commitment. How will you get married?"]
+  real_worry: That a long commitment abroad will make marriage difficult.
+  she_answered: She told him she wants to continue, and that she will marry at the age her elder sister marries.
+  her_advice: Tell them what you need. If you are sure, stay with your decision, and ask for a fixed time, one or two years, before you talk again.
+  tactics: [time_bound_ask, stay_calm, keep_the_door_open]
+  outcome: {status: ongoing, detail: The conversation is still going on. She has not got a final yes.}
+  coach_note: A time limit lets him keep his hope and lets you keep your plan.
+  avoid: Saying marriage does not matter at all.
+  tell:
+    en: "Let me tell you about Sadaf (name changed). She is 25, she shared her story with LedBy, and she is in this very conversation right now. She has a PhD offer abroad. Her father used to support her, but now worries that four years away will make marriage hard. It isn't settled yet. Her advice to a younger sister: say clearly what you need, and ask for one or two years before you talk about it again."
+    hinglish: "Aapko Sadaf (naam badla hua hai) ki baat batati hoon. Woh 25 saal ki hai, usne LedBy ko apni kahani batayi, aur abhi isi baat se guzar rahi hai. Use bahar se PhD ka offer mila hai. Abbu pehle saath the, ab fikr hai ke chaar saal mein shaadi ka kya hoga. Baat abhi khatam nahi hui. Chhoti behen ke liye uska mashwara: saaf batao ke tumhe kya chahiye, aur ek do saal ka waqt maang lo."
+    hi: "आपको सदफ़ (नाम बदला हुआ है) की बात बताती हूँ। वह 25 साल की है, उसने LedBy को अपनी कहानी बताई, और अभी इसी बात से गुज़र रही है। उसे बाहर से पीएचडी का ऑफ़र मिला है। अब्बू पहले साथ थे, अब फ़िक्र है कि चार साल में शादी का क्या होगा। बात अभी ख़त्म नहीं हुई। छोटी बहन के लिए उसका मशवरा: साफ़ बताओ कि तुम्हें क्या चाहिए, और एक-दो साल का वक़्त माँग लो।"
+    ur: "آپ کو صدف (نام بدلا ہوا ہے) کی بات بتاتی ہوں۔ وہ 25 سال کی ہے، اس نے LedBy کو اپنی کہانی بتائی، اور ابھی اسی بات سے گزر رہی ہے۔ اسے باہر سے پی ایچ ڈی کی آفر ملی ہے۔ ابو پہلے ساتھ تھے، اب فکر ہے کہ چار سال میں شادی کا کیا ہوگا۔ بات ابھی ختم نہیں ہوئی۔ چھوٹی بہن کے لیے اس کا مشورہ: صاف بتاؤ کہ تمہیں کیا چاہیے، اور ایک دو سال کا وقت مانگ لو۔"
+  say:
+    en: "Abbu, I know you want to see me settled. Please give me one year for this. After that we will sit together and talk about marriage again."
+    hinglish: "Abbu, main jaanti hoon aap mujhe settled dekhna chahte hain. Mujhe is ke liye ek saal dijiye. Uske baad hum saath baith kar shaadi ki baat phir karenge."
+    hi: "अब्बू, मैं जानती हूँ आप मुझे सेटल देखना चाहते हैं। मुझे इसके लिए एक साल दीजिए। उसके बाद हम साथ बैठकर शादी की बात फिर करेंगे।"
+    ur: "ابو، میں جانتی ہوں آپ مجھے سیٹل دیکھنا چاہتے ہیں۔ مجھے اس کے لیے ایک سال دیجیے۔ اس کے بعد ہم ساتھ بیٹھ کر شادی کی بات پھر کریں گے۔"
+  source: {type: first_person, ref: personal_q_interview_questions/5 WhatsApp Audio 2026-12-24 at 22.10.30.opus.txt}
+
+- id: PB-GHAR-04
+  kind: story
+  topic: job_other_city
+  who: {en: "An eldest daughter in Delhi, first job", hinglish: "Delhi ki ek badi beti, pehli job", hi: "दिल्ली की एक बड़ी बेटी, पहली नौकरी", ur: "دہلی کی ایک بڑی بیٹی، پہلی نوکری"}
+  context: {stage: first_job, city_tier: metro, hijab: unknown}
+  situation: Her father will not let her go out for work or for a training, because of her safety. She works from home.
+  who_objected: father
+  what_was_said: ["My daughter will not leave this house for work.", "You already have everything you need."]
+  real_worry: Her safety, what the community would say, and how she would deal with men at work.
+  she_answered: She and a woman colleague sat down with both parents and listened to their worries. Weeks later she asked for one small thing, a weekly office meeting of a few hours with an all-women team.
+  tactics: [name_the_worry, bring_an_ally, start_small]
+  outcome: {status: partly, detail: "Her father agreed with conditions - no interaction with men and about three hours at a time. Many restrictions remain, but two months earlier she could not have earned her own money."}
+  coach_note: The first yes can be small. Pick a step he can check for himself.
+  avoid: Sending relatives to pressure him. She worried he would feel cornered and clamp down.
+  tell:
+    en: "Let me tell you about Hiba (name changed), a young woman in Delhi from one of LedBy's case stories. She had a job, but her father wouldn't let her leave the house for it. She brought a woman colleague home, and together they listened to his worries about safety and what people would say. Weeks later she asked for just one thing: to go in for one office meeting a week, for a few hours. He agreed, with conditions. It was a small yes, but a real one."
+    hinglish: "Aapko Hiba (naam badla hua hai) ki baat batati hoon, Delhi ki ek ladki, LedBy ki ek case story se. Uski job lag gayi thi, par Abbu ghar se nikalne nahi dete the. Woh apni ek female colleague ko ghar laayi, aur dono ne Abbu ki fikr suni: safety, aur log kya kahenge. Kuch hafte baad usne sirf ek cheez maangi: hafte mein ek baar office ki meeting ke liye jaana, bas kuch ghante. Abbu kuch sharton ke saath maan gaye. Chhoti si haan thi, par sachchi thi."
+    hi: "आपको हिबा (नाम बदला हुआ है) की बात बताती हूँ, दिल्ली की एक लड़की, LedBy की एक केस स्टोरी से। उसकी नौकरी लग गई थी, पर अब्बू घर से निकलने नहीं देते थे। वह अपनी एक महिला सहकर्मी को घर लाई, और दोनों ने अब्बू की फ़िक्र सुनी: सुरक्षा, और लोग क्या कहेंगे। कुछ हफ़्ते बाद उसने सिर्फ़ एक चीज़ माँगी: हफ़्ते में एक बार ऑफ़िस की मीटिंग के लिए जाना, बस कुछ घंटे। अब्बू कुछ शर्तों के साथ मान गए। छोटी सी हाँ थी, पर सच्ची थी।"
+    ur: "آپ کو ہبہ (نام بدلا ہوا ہے) کی بات بتاتی ہوں، دہلی کی ایک لڑکی، LedBy کی ایک کیس اسٹوری سے۔ اس کی نوکری لگ گئی تھی، پر ابو گھر سے نکلنے نہیں دیتے تھے۔ وہ اپنی ایک خاتون ساتھی کو گھر لائی، اور دونوں نے ابو کی فکر سنی: حفاظت، اور لوگ کیا کہیں گے۔ کچھ ہفتے بعد اس نے صرف ایک چیز مانگی: ہفتے میں ایک بار آفس کی میٹنگ کے لیے جانا، بس کچھ گھنٹے۔ ابو کچھ شرطوں کے ساتھ مان گئے۔ چھوٹی سی ہاں تھی، پر سچی تھی۔"
+  say:
+    en: "Abbu, I understand you worry about my safety. Can we start with one small step, and you see for yourself how it goes?"
+    hinglish: "Abbu, main samajhti hoon aapko meri safety ki fikr hai. Kya hum ek chhote qadam se shuru karein, aur aap khud dekh lein kaisa rehta hai?"
+    hi: "अब्बू, मैं समझती हूँ आपको मेरी सुरक्षा की फ़िक्र है। क्या हम एक छोटे क़दम से शुरू करें, और आप ख़ुद देख लें कैसा रहता है?"
+    ur: "ابو، میں سمجھتی ہوں آپ کو میری حفاظت کی فکر ہے۔ کیا ہم ایک چھوٹے قدم سے شروع کریں، اور آپ خود دیکھ لیں کیسا رہتا ہے؟"
+  source: {type: ledby_caselet, ref: Irum LedBy Caselet.docx}
+
+- id: PB-GHAR-05
+  kind: story
+  topic: marriage_vs_career
+  who: {en: A final-year student, hinglish: Final year ki ek student, hi: फ़ाइनल ईयर की एक छात्रा, ur: فائنل ایئر کی ایک طالبہ}
+  context: {stage: student, city_tier: unknown, hijab: unknown}
+  situation: She wanted to sit for campus placements. Her father had said she would marry after her course, and no woman in the family had worked.
+  who_objected: father
+  what_was_said: ["You will get married once your course is over.", "Nobody wants a daughter-in-law who has no time for the house."]
+  real_worry: Marriage prospects and going against how things have always been done.
+  she_answered: Over months she raised financial security in ordinary talk, introduced her parents to a professor they respected, and invited a working friend and her husband home. She never argued, and said she would not refuse marriage.
+  tactics: [bring_an_ally, use_a_precedent, start_small, stay_calm]
+  outcome: {status: accepted_with_conditions, detail: Her father let her sit for placements on the condition that she marries once a match is found.}
+  coach_note: This took months. Plan several small conversations, not one big one.
+  avoid: One big confrontation.
+  tell:
+    en: "This one is from a LedBy teaching case. We'll call her Zoya, a final-year student who was told she would marry, not work. She didn't argue. Over a few months she introduced her parents to a professor they respected, and invited a friend who works alongside her marriage, with her husband. Her father finally said yes to campus placements, on the condition that she marries when a match is found."
+    hinglish: "Yeh LedBy ke ek teaching case se hai. Hum use Zoya kahenge, final year ki ek student. Use kaha gaya tha ke padhai ke baad shaadi hogi, job nahi. Usne behas nahi ki. Kuch mahinon mein Ammi Abbu ko apne professor se milwaya, aur ek saheli ko shohar ke saath ghar bulaya jo shaadi ke saath job bhi karti hai. Aakhir Abbu ne placement ki ijazat de di, is shart par ke rishta milte hi shaadi hogi."
+    hi: "यह LedBy के एक टीचिंग केस से है। हम उसे ज़ोया कहेंगे, फ़ाइनल ईयर की एक छात्रा। उसे कहा गया था कि पढ़ाई के बाद शादी होगी, नौकरी नहीं। उसने बहस नहीं की। कुछ महीनों में अम्मी अब्बू को अपने प्रोफ़ेसर से मिलवाया, और एक सहेली को शौहर के साथ घर बुलाया जो शादी के साथ नौकरी भी करती है। आख़िर अब्बू ने प्लेसमेंट की इजाज़त दे दी, इस शर्त पर कि रिश्ता मिलते ही शादी होगी।"
+    ur: "یہ LedBy کے ایک ٹیچنگ کیس سے ہے۔ ہم اسے زویا کہیں گے، فائنل ایئر کی ایک طالبہ۔ اسے کہا گیا تھا کہ پڑھائی کے بعد شادی ہوگی، نوکری نہیں۔ اس نے بحث نہیں کی۔ کچھ مہینوں میں امی ابو کو اپنے پروفیسر سے ملوایا، اور ایک سہیلی کو شوہر کے ساتھ گھر بلایا جو شادی کے ساتھ نوکری بھی کرتی ہے۔ آخر ابو نے پلیسمنٹ کی اجازت دے دی، اس شرط پر کہ رشتہ ملتے ہی شادی ہوگی۔"
+  say:
+    en: "Abbu, I am not saying no to marriage. I only want to sit for the placements. Will you meet my professor once and hear what he says?"
+    hinglish: "Abbu, main shaadi se inkaar nahi kar rahi. Bas placement mein baithna chahti hoon. Kya aap ek baar mere professor se mil kar unki baat sunenge?"
+    hi: "अब्बू, मैं शादी से इनकार नहीं कर रही। बस प्लेसमेंट में बैठना चाहती हूँ। क्या आप एक बार मेरे प्रोफ़ेसर से मिलकर उनकी बात सुनेंगे?"
+    ur: "ابو، میں شادی سے انکار نہیں کر رہی۔ بس پلیسمنٹ میں بیٹھنا چاہتی ہوں۔ کیا آپ ایک بار میرے پروفیسر سے مل کر ان کی بات سنیں گے؟"
+  source: {type: ledby_case_study, ref: Career over Marriage Case study.docx, note: Teaching case written by LedBy; it may be a composite rather than one real woman.}
+
+- id: PB-GHAR-06
+  kind: story
+  topic: career_change
+  who: {en: A LedBy graduate, hinglish: LedBy ki ek graduate, hi: LedBy की एक ग्रेजुएट, ur: LedBy کی ایک گریجویٹ}
+  context: {stage: working, city_tier: unknown, hijab: unknown}
+  situation: She wants an unusual career in museums and digital design and had to win her family's support.
+  who_objected: family
+  what_was_said: []
+  real_worry: Not stated.
+  she_answered: She showed her family what other Muslim women from her LedBy cohort had achieved.
+  tactics: [use_a_precedent]
+  outcome: {status: partly, detail: She says it makes it easier to convince her family and encourages them to support her ambitions.}
+  coach_note: Choose one woman whose background looks like yours, not the most famous one.
+  avoid: Comparing your family with other families.
+  tell:
+    en: "Let me tell you about Amina (name changed), a graduate of LedBy's programme. She wanted a career her family had never heard of. She told them about other Muslim women in her cohort and what they had achieved. She says that seeing those examples makes it easier for her family to support her."
+    hinglish: "Aapko Amina (naam badla hua hai) ki baat batati hoon, LedBy ke programme ki ek graduate. Woh aisa career chahti thi jiske baare mein ghar walon ne kabhi suna nahi tha. Usne unhe apne cohort ki doosri Muslim ladkiyon ke baare mein bataya ke unhone kya kiya hai. Woh kehti hai ke aisi misaalein dekh kar ghar walon ke liye saath dena aasan ho jaata hai."
+    hi: "आपको अमीना (नाम बदला हुआ है) की बात बताती हूँ, LedBy के प्रोग्राम की एक ग्रेजुएट। वह ऐसा करियर चाहती थी जिसके बारे में घर वालों ने कभी सुना नहीं था। उसने उन्हें अपने कोहोर्ट की दूसरी मुस्लिम लड़कियों के बारे में बताया कि उन्होंने क्या किया है। वह कहती है कि ऐसी मिसालें देखकर घर वालों के लिए साथ देना आसान हो जाता है।"
+    ur: "آپ کو آمنہ (نام بدلا ہوا ہے) کی بات بتاتی ہوں، LedBy کے پروگرام کی ایک گریجویٹ۔ وہ ایسا کیریئر چاہتی تھی جس کے بارے میں گھر والوں نے کبھی سنا نہیں تھا۔ اس نے انہیں اپنے کوہورٹ کی دوسری مسلم لڑکیوں کے بارے میں بتایا کہ انہوں نے کیا کیا ہے۔ وہ کہتی ہے کہ ایسی مثالیں دیکھ کر گھر والوں کے لیے ساتھ دینا آسان ہو جاتا ہے۔"
+  say:
+    en: "Ammi, can I tell you about a woman from a family like ours who does this work? I would like you to see what it is really like."
+    hinglish: "Ammi, kya main aapko hamare jaise ghar ki ek ladki ke baare mein bataun jo yahi kaam karti hai? Main chahti hoon aap dekhein yeh asal mein kaisa hai."
+    hi: "अम्मी, क्या मैं आपको हमारे जैसे घर की एक लड़की के बारे में बताऊँ जो यही काम करती है? मैं चाहती हूँ आप देखें यह असल में कैसा है।"
+    ur: "امی، کیا میں آپ کو ہمارے جیسے گھر کی ایک لڑکی کے بارے میں بتاؤں جو یہی کام کرتی ہے؟ میں چاہتی ہوں آپ دیکھیں یہ اصل میں کیسا ہے۔"
+  source: {type: end_of_program_reflection, ref: "EOPR C14-C15, row 59"}
+
+- id: PB-GHAR-07
+  kind: theme
+  topic: work_after_marriage
+  count: 7
+  who: {en: Several women LedBy interviewed, hinglish: LedBy ne jin auraton se baat ki, hi: LedBy ने जिन औरतों से बात की, ur: LedBy نے جن عورتوں سے بات کی}
+  context: {stage: working, city_tier: mixed, hijab: mixed}
+  situation: Husband or in-laws were against her working, or she needed their approval to continue.
+  who_objected: in_laws
+  what_was_said: ["There is no need for you to work.", "Who will manage the house?"]
+  real_worry: Usually the house, and how it looks when a daughter-in-law earns.
+  she_answered: Some kept working and managed both. In at least one home it changed when the husband spoke up for her.
+  tactics: [bring_an_ally, name_the_worry, offer_a_plan]
+  outcome: {status: mixed, detail: "Reports are mixed. Some continued with little support, others were still waiting for approval."}
+  coach_note: Speak to your husband alone first, so that you go to the family together.
+  avoid: Raising it for the first time in front of everyone.
+  tell:
+    en: "At least seven women LedBy interviewed described this: a husband or in-laws who didn't see why she should work. The outcomes were mixed, and I won't pretend it's easy. What helped was having someone inside the family, often the husband, speak for her."
+    hinglish: "LedBy ke interviews mein kam se kam saat auraton ne yahi bataya: shohar ya sasural walon ko samajh nahi aata tha ke woh kaam kyun kare. Nateeje mile jule rahe, main yeh nahi kahungi ke aasan hai. Jahan baat bani, wahan aksar ghar ka koi apna, jaise shohar, unke haq mein bola."
+    hi: "LedBy के इंटरव्यू में कम से कम सात औरतों ने यही बताया: शौहर या ससुराल वालों को समझ नहीं आता था कि वह काम क्यों करे। नतीजे मिले-जुले रहे, मैं यह नहीं कहूँगी कि आसान है। जहाँ बात बनी, वहाँ अक्सर घर का कोई अपना, जैसे शौहर, उनके हक़ में बोला।"
+    ur: "LedBy کے انٹرویوز میں کم سے کم سات عورتوں نے یہی بتایا: شوہر یا سسرال والوں کو سمجھ نہیں آتا تھا کہ وہ کام کیوں کرے۔ نتیجے ملے جلے رہے، میں یہ نہیں کہوں گی کہ آسان ہے۔ جہاں بات بنی، وہاں اکثر گھر کا کوئی اپنا، جیسے شوہر، ان کے حق میں بولا۔"
+  say:
+    en: "I care about this home too. Here is how I plan to manage the mornings and evenings. Can we try it for three months and then see?"
+    hinglish: "Mujhe bhi is ghar ki fikr hai. Maine socha hai subah aur shaam kaise sambhalungi. Kya hum teen mahine try karke phir dekhein?"
+    hi: "मुझे भी इस घर की फ़िक्र है। मैंने सोचा है सुबह और शाम कैसे सँभालूँगी। क्या हम तीन महीने कोशिश करके फिर देखें?"
+    ur: "مجھے بھی اس گھر کی فکر ہے۔ میں نے سوچا ہے صبح اور شام کیسے سنبھالوں گی۔ کیا ہم تین مہینے کوشش کر کے پھر دیکھیں؟"
+  source: {type: interview_theme, ref: Deliverables-Grid view.xlsx, note: De-identified theme. Row numbers in data/theme_coding.yaml.}
+
+- id: PB-GHAR-08
+  kind: theme
+  topic: study_abroad
+  count: 12
+  who: {en: Several women LedBy interviewed, hinglish: LedBy ne jin auraton se baat ki, hi: LedBy ने जिन औरतों से बात की, ur: LedBy نے جن عورتوں سے بات کی}
+  context: {stage: mixed, city_tier: mixed, hijab: mixed}
+  situation: Family would not agree to her studying, working or travelling far from home.
+  who_objected: parents
+  what_was_said: ["You are a girl, you should not travel alone.", "Find a job in this city instead."]
+  real_worry: Safety when she is alone, and what people will say.
+  she_answered: Mostly not recorded. Many described the refusal, few described how the talk went.
+  tactics: [name_the_worry, give_proof, start_small]
+  outcome: {status: unknown, detail: "The interviews record the barrier, not the ending."}
+  coach_note: Bring facts he can check himself - address, a phone number, a named person.
+  avoid: Saying all girls go nowadays.
+  tell:
+    en: "You're not alone in this. At least twelve women LedBy interviewed said their family wouldn't agree to them going far, and the worry was mostly about being alone. Those interviews don't tell us how each talk ended, so I won't promise you a result. What we can do is prepare proof for each worry."
+    hinglish: "Is mein aap akeli nahi hain. LedBy ke interviews mein kam se kam baarah auraton ne kaha ke ghar wale door bhejne ko tayyar nahi the, aur zyada fikr akele rehne ki thi. Un interviews mein yeh nahi likha ke baat kaise khatam hui, isliye main koi wada nahi karungi. Par hum har fikr ka saboot tayyar kar sakte hain."
+    hi: "इसमें आप अकेली नहीं हैं। LedBy के इंटरव्यू में कम से कम बारह औरतों ने कहा कि घर वाले दूर भेजने को तैयार नहीं थे, और ज़्यादा फ़िक्र अकेले रहने की थी। उन इंटरव्यू में यह नहीं लिखा कि बात कैसे ख़त्म हुई, इसलिए मैं कोई वादा नहीं करूँगी। पर हम हर फ़िक्र का सबूत तैयार कर सकते हैं।"
+    ur: "اس میں آپ اکیلی نہیں ہیں۔ LedBy کے انٹرویوز میں کم سے کم بارہ عورتوں نے کہا کہ گھر والے دور بھیجنے کو تیار نہیں تھے، اور زیادہ فکر اکیلے رہنے کی تھی۔ ان انٹرویوز میں یہ نہیں لکھا کہ بات کیسے ختم ہوئی، اس لیے میں کوئی وعدہ نہیں کروں گی۔ پر ہم ہر فکر کا ثبوت تیار کر سکتے ہیں۔"
+  say:
+    en: "Abbu, your worry is right. Here is where I will stay, who is in charge there, and their number. Will you speak to them yourself?"
+    hinglish: "Abbu, aapki fikr sahi hai. Yeh dekhiye main kahan rahungi, wahan zimmedar kaun hai, aur unka number. Kya aap khud unse baat karenge?"
+    hi: "अब्बू, आपकी फ़िक्र सही है। यह देखिए मैं कहाँ रहूँगी, वहाँ ज़िम्मेदार कौन है, और उनका नंबर। क्या आप ख़ुद उनसे बात करेंगे?"
+    ur: "ابو، آپ کی فکر صحیح ہے۔ یہ دیکھیے میں کہاں رہوں گی، وہاں ذمہ دار کون ہے، اور ان کا نمبر۔ کیا آپ خود ان سے بات کریں گے؟"
+  source: {type: interview_theme, ref: Deliverables-Grid view.xlsx, note: De-identified theme. Row numbers in data/theme_coding.yaml.}
+
+- id: PB-GHAR-09
+  kind: technique
+  topic: job_other_city
+  who: {en: A method that helps, hinglish: Ek tareeqa jo kaam aata hai, hi: एक तरीक़ा जो काम आता है, ur: ایک طریقہ جو کام آتا ہے}
+  context: {stage: mixed, city_tier: mixed, hijab: mixed}
+  situation: She has a job offer in another city and wants to move there; the family worries about living away, hostel or PG, and marriage.
+  who_objected: father
+  what_was_said: ["How will you live so far alone?", "What will people say?"]
+  she_answered: Name the worry, give proof he can check, invite him to see the place, and offer a review date.
+  tactics: [name_the_worry, give_proof, invite_them_in, time_bound_ask]
+  outcome: {status: not_applicable, detail: A method. The stories about moving are PB-GHAR-10 to 12.}
+  coach_note: From the family case in the Baaji product plan.
+  avoid: An ultimatum, or saying all girls go nowadays.
+  tell:
+    en: "This is a method, not one woman's story. Start with his worry, not your job. Then give proof he can check himself: where you will stay, who is there, how you will travel. Invite him to see the place, and offer to review it together after a fixed time."
+    hinglish: "Yeh ek tareeqa hai, kisi ek aurat ki kahani nahi. Pehle unki fikr ki baat kijiye, job ki nahi. Phir aisa saboot dijiye jo woh khud dekh sakein: kahan rahengi, wahan kaun hai, aana jaana kaise hoga. Unhe jagah dikhane le jaiye, aur ek tay waqt baad saath baith kar dobara dekhne ki baat rakhiye."
+    hi: "यह एक तरीक़ा है, किसी एक औरत की कहानी नहीं। पहले उनकी फ़िक्र की बात कीजिए, नौकरी की नहीं। फिर ऐसा सबूत दीजिए जो वे ख़ुद देख सकें: कहाँ रहेंगी, वहाँ कौन है, आना-जाना कैसे होगा। उन्हें जगह दिखाने ले जाइए, और एक तय वक़्त बाद साथ बैठकर दोबारा देखने की बात रखिए।"
+    ur: "یہ ایک طریقہ ہے، کسی ایک عورت کی کہانی نہیں۔ پہلے ان کی فکر کی بات کیجیے، نوکری کی نہیں۔ پھر ایسا ثبوت دیجیے جو وہ خود دیکھ سکیں: کہاں رہیں گی، وہاں کون ہے، آنا جانا کیسے ہوگا۔ انہیں جگہ دکھانے لے جائیے، اور ایک طے وقت بعد ساتھ بیٹھ کر دوبارہ دیکھنے کی بات رکھیے۔"
+  say:
+    en: "Abbu, I know you worry about me living alone. Will you come with me to see the hostel and the office? Let us try it for six months and then decide together."
+    hinglish: "Abbu, main jaanti hoon aapko mere akele rehne ki fikr hai. Kya aap mere saath hostel aur office dekhne chalenge? Chhe mahine dekhte hain, phir saath faisla karenge."
+    hi: "अब्बू, मैं जानती हूँ आपको मेरे अकेले रहने की फ़िक्र है। क्या आप मेरे साथ हॉस्टल और ऑफ़िस देखने चलेंगे? छह महीने देखते हैं, फिर साथ फ़ैसला करेंगे।"
+    ur: "ابو، میں جانتی ہوں آپ کو میرے اکیلے رہنے کی فکر ہے۔ کیا آپ میرے ساتھ ہاسٹل اور آفس دیکھنے چلیں گے؟ چھ مہینے دیکھتے ہیں، پھر ساتھ فیصلہ کریں گے۔"
+  source: {type: product_plan, ref: Baaji_PragatiAI_Fixed.docx (Case 1)}
+
+- id: PB-GHAR-10
+  kind: story
+  topic: job_other_city
+  who: {en: A LedBy graduate who moved to Delhi, hinglish: LedBy ki ek graduate jo Delhi gayi, hi: LedBy की एक ग्रेजुएट जो दिल्ली गई, ur: LedBy کی ایک گریجویٹ جو دہلی گئی}
+  context: {stage: first_job, city_tier: metro, hijab: unknown}
+  situation: She has a job in another city, or wants one, and moving there feels impossible.
+  who_objected: nobody named
+  what_was_said: []
+  real_worry: Her own doubt that she could manage it.
+  she_answered: She relocated and found a job, and credits the support system she had been missing.
+  tactics: [bring_an_ally, build_support]
+  outcome: {status: moved, detail: "She moved to Delhi and found a job there. She does not say what her family thought."}
+  coach_note: People who can be named and phoned calm a family more than promises do.
+  avoid: Claiming her family agreed. She does not say.
+  tell:
+    en: "Let me tell you about Tarannum (name changed), a graduate of LedBy's programme. When she joined she felt lost, in her work and in her life. Moving to Delhi and finding a job there looked impossible to her. With a group of women supporting her, she did both. She doesn't tell us what her family said. What she says helped was having a support system around her."
+    hinglish: "Aapko Tarannum (naam badla hua hai) ki baat batati hoon, jo LedBy ke programme ki graduate hai. Jab woh aayi thi, kaam aur zindagi dono mein khoyi hui mehsoos karti thi. Delhi jaana aur wahan job dhoondhna use namumkin lagta tha. Auraton ke ek group ka saath mila, aur usne dono kar liye. Ghar walon ne kya kaha, yeh usne nahi bataya. Woh kehti hai ke saath dene wale log hone se madad mili."
+    hi: "आपको तरन्नुम (नाम बदला हुआ है) की बात बताती हूँ, जो LedBy के प्रोग्राम की ग्रेजुएट है। जब वह आई थी, काम और ज़िंदगी दोनों में खोई हुई महसूस करती थी। दिल्ली जाना और वहाँ नौकरी ढूँढना उसे नामुमकिन लगता था। औरतों के एक ग्रुप का साथ मिला, और उसने दोनों कर लिए। घर वालों ने क्या कहा, यह उसने नहीं बताया। वह कहती है कि साथ देने वाले लोग होने से मदद मिली।"
+    ur: "آپ کو ترنم (نام بدلا ہوا ہے) کی بات بتاتی ہوں، جو LedBy کے پروگرام کی گریجویٹ ہے۔ جب وہ آئی تھی، کام اور زندگی دونوں میں کھوئی ہوئی محسوس کرتی تھی۔ دہلی جانا اور وہاں نوکری ڈھونڈنا اسے ناممکن لگتا تھا۔ عورتوں کے ایک گروپ کا ساتھ ملا، اور اس نے دونوں کر لیے۔ گھر والوں نے کیا کہا، یہ اس نے نہیں بتایا۔ وہ کہتی ہے کہ ساتھ دینے والے لوگ ہونے سے مدد ملی۔"
+  say:
+    en: "Abbu, I won't be on my own there. These are the women I will be in touch with, and their numbers. Will you talk to one of them?"
+    hinglish: "Abbu, main wahan akeli nahi hoongi. Yeh un auraton ke naam aur number hain jinse main raabte mein rahungi. Kya aap un mein se kisi se baat karenge?"
+    hi: "अब्बू, मैं वहाँ अकेली नहीं होऊँगी। ये उन औरतों के नाम और नंबर हैं जिनसे मैं संपर्क में रहूँगी। क्या आप उनमें से किसी से बात करेंगे?"
+    ur: "ابو، میں وہاں اکیلی نہیں ہوں گی۔ یہ ان عورتوں کے نام اور نمبر ہیں جن سے میں رابطے میں رہوں گی۔ کیا آپ ان میں سے کسی سے بات کریں گے؟"
+  source: {type: end_of_program_reflection, ref: "EOPR C11-C13, row 190"}
+
+- id: PB-GHAR-11
+  kind: story
+  topic: job_other_city
+  who: {en: A LedBy participant moving to another country, hinglish: LedBy ki ek participant jo doosre mulk ja rahi thi, hi: LedBy की एक प्रतिभागी जो दूसरे देश जा रही थी, ur: LedBy کی ایک شریک جو دوسرے ملک جا رہی تھی}
+  context: {stage: working, city_tier: unknown, hijab: unknown}
+  situation: She wants to work abroad, in another country, and is afraid to take the step or to tell her family.
+  who_objected: nobody named
+  what_was_said: []
+  real_worry: Whether she could trust herself to do it.
+  she_answered: She says the change was learning to trust herself and take a chance on her dream.
+  tactics: [show_a_plan, stay_calm]
+  outcome: {status: getting_ready, detail: "She wrote that she was finally relocating. She does not describe the talk at home."}
+  coach_note: A plan that is clearly thought through reads as maturity, not rebellion.
+  avoid: Claiming her family agreed. She does not say.
+  tell:
+    en: "Let me tell you about Arfa (name changed), who took part in LedBy's programme. For a long time she wanted a job abroad, and for years she could not bring herself to go. What changed, she says, was learning to trust herself. When she wrote to LedBy, she was finally getting ready to move. She doesn't tell us about the talk at home. But a plan you believe in yourself is easier for a family to believe in too."
+    hinglish: "Aapko Arfa (naam badla hua hai) ki baat batati hoon, jo LedBy ke programme mein thi. Uska hamesha se khwab tha ke doosre mulk mein kaam kare, par saalon tak woh kadam nahi utha payi. Woh kehti hai ke farq tab aaya jab usne khud par bharosa karna seekha. Jab usne LedBy ko likha, woh aakhirkar jaane ki tayyari kar rahi thi. Ghar ki baat-cheet ke baare mein usne nahi bataya. Par jis plan par aapko khud yaqeen ho, us par ghar walon ka yaqeen karna bhi aasan hota hai."
+    hi: "आपको अर्फ़ा (नाम बदला हुआ है) की बात बताती हूँ, जो LedBy के प्रोग्राम में थी। उसका हमेशा से ख़्वाब था कि दूसरे देश में काम करे, पर सालों तक वह क़दम नहीं उठा पाई। वह कहती है कि फ़र्क़ तब आया जब उसने ख़ुद पर भरोसा करना सीखा। जब उसने LedBy को लिखा, वह आख़िरकार जाने की तैयारी कर रही थी। घर की बातचीत के बारे में उसने नहीं बताया। पर जिस प्लान पर आपको ख़ुद यक़ीन हो, उस पर घर वालों का यक़ीन करना भी आसान होता है।"
+    ur: "آپ کو عرفہ (نام بدلا ہوا ہے) کی بات بتاتی ہوں، جو LedBy کے پروگرام میں تھی۔ اس کا ہمیشہ سے خواب تھا کہ دوسرے ملک میں کام کرے، پر سالوں تک وہ قدم نہیں اٹھا پائی۔ وہ کہتی ہے کہ فرق تب آیا جب اس نے خود پر بھروسہ کرنا سیکھا۔ جب اس نے LedBy کو لکھا، وہ آخرکار جانے کی تیاری کر رہی تھی۔ گھر کی بات چیت کے بارے میں اس نے نہیں بتایا۔ پر جس پلان پر آپ کو خود یقین ہو، اس پر گھر والوں کا یقین کرنا بھی آسان ہوتا ہے۔"
+  say:
+    en: "Abbu, this is not a sudden decision. I have thought about it for a long time. Can I show you my plan, step by step?"
+    hinglish: "Abbu, yeh achanak ka faisla nahi hai. Maine is par bahut waqt socha hai. Kya main aapko apna plan ek ek karke dikhaun?"
+    hi: "अब्बू, यह अचानक का फ़ैसला नहीं है। मैंने इस पर बहुत वक़्त सोचा है। क्या मैं आपको अपना प्लान एक-एक करके दिखाऊँ?"
+    ur: "ابو، یہ اچانک کا فیصلہ نہیں ہے۔ میں نے اس پر بہت وقت سوچا ہے۔ کیا میں آپ کو اپنا پلان ایک ایک کر کے دکھاؤں؟"
+  source: {type: end_of_program_reflection, ref: "EOPR Accelerator 2026, row 158"}
+
+- id: PB-GHAR-12
+  kind: story
+  topic: job_other_city
+  who: {en: A LedBy participant who left home to study, hinglish: LedBy ki ek participant jo padhne ke liye ghar se door gayi, hi: LedBy की एक प्रतिभागी जो पढ़ने के लिए घर से दूर गई, ur: LedBy کی ایک شریک جو پڑھنے کے لیے گھر سے دور گئی}
+  context: {stage: studying, city_tier: unknown, hijab: unknown}
+  situation: In her community girls rarely go to a different city, and she wanted to go.
+  who_objected: community custom
+  what_was_said: []
+  real_worry: Being the first girl to do it.
+  she_answered: She went, through her own determination and the support of her family.
+  tactics: [bring_family_along, connect_to_their_values]
+  outcome: {status: moved, detail: "She went to another city for higher education with her family's support. It was to study, not for a job."}
+  coach_note: Ask the family to stand with her, not only to allow her.
+  avoid: Telling it as a job story. She went to study.
+  tell:
+    en: "Let me tell you about Mubeena (name changed), who took part in LedBy's programme. Where she comes from, girls rarely go to another city. She went, through her own determination and with her family's support. It was to study, not for a job, but the first worry at home is often the same. Now she wants other girls from her community to step ahead too."
+    hinglish: "Aapko Mubeena (naam badla hua hai) ki baat batati hoon, jo LedBy ke programme mein thi. Jahan se woh aati hai, wahan ladkiyan doosre sheher kam hi jaati hain. Woh gayi, apni lagan se aur ghar walon ke saath se. Woh padhne gayi thi, naukri ke liye nahi, par ghar ki pehli fikr aksar wahi hoti hai. Ab woh chahti hai ke uske yahan ki aur ladkiyan bhi aage badhein."
+    hi: "आपको मुबीना (नाम बदला हुआ है) की बात बताती हूँ, जो LedBy के प्रोग्राम में थी। जहाँ से वह आती है, वहाँ लड़कियाँ दूसरे शहर कम ही जाती हैं। वह गई, अपनी लगन से और घर वालों के साथ से। वह पढ़ने गई थी, नौकरी के लिए नहीं, पर घर की पहली फ़िक्र अक्सर वही होती है। अब वह चाहती है कि उसके यहाँ की और लड़कियाँ भी आगे बढ़ें।"
+    ur: "آپ کو مبینہ (نام بدلا ہوا ہے) کی بات بتاتی ہوں، جو LedBy کے پروگرام میں تھی۔ جہاں سے وہ آتی ہے، وہاں لڑکیاں دوسرے شہر کم ہی جاتی ہیں۔ وہ گئی، اپنی لگن سے اور گھر والوں کے ساتھ سے۔ وہ پڑھنے گئی تھی، نوکری کے لیے نہیں، پر گھر کی پہلی فکر اکثر وہی ہوتی ہے۔ اب وہ چاہتی ہے کہ اس کے یہاں کی اور لڑکیاں بھی آگے بڑھیں۔"
+  say:
+    en: "Ammi, Abbu, someone has to be the first. I can do this well if you are with me. Will you stand with me?"
+    hinglish: "Ammi, Abbu, kisi ko toh pehli banna hoga. Aap saath hon toh main yeh achhe se kar sakti hoon. Kya aap mera saath denge?"
+    hi: "अम्मी, अब्बू, किसी को तो पहली बनना होगा। आप साथ हों तो मैं यह अच्छे से कर सकती हूँ। क्या आप मेरा साथ देंगे?"
+    ur: "امی، ابو، کسی کو تو پہلی بننا ہوگا۔ آپ ساتھ ہوں تو میں یہ اچھے سے کر سکتی ہوں۔ کیا آپ میرا ساتھ دیں گے؟"
+  source: {type: end_of_program_reflection, ref: "EOPR C11-C13, row 153"}
+
+- id: PB-GHAR-13
+  kind: theme
+  topic: job_other_city
+  coding: city_yes
+  count: 5
+  who: {en: Women LedBy interviewed whose families came round, hinglish: Woh auratein jinke ghar wale maan gaye, hi: वे औरतें जिनके घर वाले मान गए, ur: وہ عورتیں جن کے گھر والے مان گئے}
+  context: {stage: studying, city_tier: mixed, hijab: mixed}
+  situation: Her parents did not want to send her to another city, and she had to convince them.
+  who_objected: parents
+  what_was_said: ["Study somewhere nearby instead.", "None of the girls in our family has gone."]
+  real_worry: Sending a daughter out of the city for the first time.
+  she_answered: Patient, respectful talks, and standing by what they wanted.
+  tactics: [stay_calm, state_your_line, ask_again]
+  outcome: {status: worked_out, detail: "All five went. For all of them it was to study, not for a job."}
+  coach_note: A first no is rarely the last word. Agree on when to talk again.
+  avoid: Promising that every family comes round.
+  tell:
+    en: "Minds can change. At least five women LedBy interviewed had families who didn't want them to go to another city, and in the end they went. For them it was to study, not for a job. None of them calls it easy. They talk about courage, respectful conversations, and standing by what they wanted. So if the first answer is no, ask when you can talk again."
+    hinglish: "Soch badal sakti hai. LedBy ke interviews mein kam se kam paanch auraton ke ghar wale unhe doosre sheher nahi bhejna chahte the, aur aakhir mein woh gayin. Unke liye baat padhai ki thi, naukri ki nahi. Koi nahi kehti ke aasan tha. Woh himmat, adab se ki gayi baaton, aur apni baat par rehne ka zikr karti hain. Toh agar pehla jawab na ho, toh poochhiye ke dobara baat kab kar sakte hain."
+    hi: "सोच बदल सकती है। LedBy के इंटरव्यू में कम से कम पाँच औरतों के घर वाले उन्हें दूसरे शहर नहीं भेजना चाहते थे, और आख़िर में वे गईं। उनके लिए बात पढ़ाई की थी, नौकरी की नहीं। कोई नहीं कहती कि आसान था। वे हिम्मत, अदब से की गई बातों, और अपनी बात पर रहने का ज़िक्र करती हैं। तो अगर पहला जवाब ना हो, तो पूछिए कि दोबारा बात कब कर सकते हैं।"
+    ur: "سوچ بدل سکتی ہے۔ LedBy کے انٹرویوز میں کم سے کم پانچ عورتوں کے گھر والے انہیں دوسرے شہر نہیں بھیجنا چاہتے تھے، اور آخر میں وہ گئیں۔ ان کے لیے بات پڑھائی کی تھی، نوکری کی نہیں۔ کوئی نہیں کہتی کہ آسان تھا۔ وہ ہمت، ادب سے کی گئی باتوں، اور اپنی بات پر رہنے کا ذکر کرتی ہیں۔ تو اگر پہلا جواب نہ ہو، تو پوچھیے کہ دوبارہ بات کب کر سکتے ہیں۔"
+  say:
+    en: "Abbu, I respect your worry, and I still want this. Please look at these details first. Can we talk about it again on Sunday?"
+    hinglish: "Abbu, main aapki fikr ki qadr karti hoon, aur main ab bhi yeh karna chahti hoon. Pehle aap yeh details dekh lijiye. Kya hum itwaar ko phir baat karein?"
+    hi: "अब्बू, मैं आपकी फ़िक्र की क़द्र करती हूँ, और मैं अब भी यह करना चाहती हूँ। पहले आप ये डिटेल्स देख लीजिए। क्या हम इतवार को फिर बात करें?"
+    ur: "ابو، میں آپ کی فکر کی قدر کرتی ہوں، اور میں اب بھی یہ کرنا چاہتی ہوں۔ پہلے آپ یہ تفصیلات دیکھ لیجیے۔ کیا ہم اتوار کو پھر بات کریں؟"
+  source: {type: interview_theme, ref: Deliverables-Grid view.xlsx, note: De-identified theme. Row numbers in data/theme_coding.yaml.}
+
+- id: PB-GHAR-14
+  kind: theme
+  topic: job_other_city
+  coding: city_no
+  count: 6
+  who: {en: Women LedBy interviewed whose families hesitate, hinglish: Woh auratein jinke ghar wale jhijhakte hain, hi: वे औरतें जिनके घर वाले झिझकते हैं, ur: وہ عورتیں جن کے گھر والے جھجکتے ہیں}
+  context: {stage: first_job, city_tier: mixed, hijab: mixed}
+  situation: She has a job in another city or country, or wants one, and her family wants her to find work near home.
+  who_objected: parents
+  what_was_said: ["Look for another job instead.", "How will you live there alone?"]
+  real_worry: Living or travelling alone, and marriage.
+  she_answered: Mostly not recorded.
+  tactics: [name_the_worry, ask_why, give_proof]
+  outcome: {status: unknown, detail: "The interviews record the worry, not the ending."}
+  coach_note: Find out which worry is the real one before answering all of them.
+  avoid: Answering a worry he has not raised.
+  tell:
+    en: "You're not alone in this. At least six women told LedBy that their family was against a job in another city or country, or wouldn't easily agree to one. The worries were living or travelling alone, and marriage. Those interviews don't tell us how the talks ended, so I won't promise you a result. Start by asking which worry is the biggest, and answer that one first."
+    hinglish: "Is mein aap akeli nahi hain. Kam se kam chhe auraton ne LedBy ko bataya ke ghar wale doosre sheher ya mulk ki naukri ke khilaf the, ya aasani se nahi maante. Fikr thi akele rehne ya safar karne ki, aur shaadi ki. Un interviews mein yeh nahi likha ke baat kaise khatam hui, isliye main koi wada nahi karungi. Pehle poochhiye ke sab se badi fikr kaunsi hai, aur usi ka jawab pehle dijiye."
+    hi: "इसमें आप अकेली नहीं हैं। कम से कम छह औरतों ने LedBy को बताया कि घर वाले दूसरे शहर या देश की नौकरी के ख़िलाफ़ थे, या आसानी से नहीं मानते। फ़िक्र थी अकेले रहने या सफ़र करने की, और शादी की। उन इंटरव्यू में यह नहीं लिखा कि बात कैसे ख़त्म हुई, इसलिए मैं कोई वादा नहीं करूँगी। पहले पूछिए कि सबसे बड़ी फ़िक्र कौन सी है, और उसी का जवाब पहले दीजिए।"
+    ur: "اس میں آپ اکیلی نہیں ہیں۔ کم سے کم چھ عورتوں نے LedBy کو بتایا کہ گھر والے دوسرے شہر یا ملک کی نوکری کے خلاف تھے، یا آسانی سے نہیں مانتے۔ فکر تھی اکیلے رہنے یا سفر کرنے کی، اور شادی کی۔ ان انٹرویوز میں یہ نہیں لکھا کہ بات کیسے ختم ہوئی، اس لیے میں کوئی وعدہ نہیں کروں گی۔ پہلے پوچھیے کہ سب سے بڑی فکر کون سی ہے، اور اسی کا جواب پہلے دیجیے۔"
+  say:
+    en: "Abbu, what worries you most about this: where I will live, or what people will say? Tell me, and I will answer that one first."
+    hinglish: "Abbu, aapko sab se zyada fikr kis baat ki hai: main kahan rahungi, ya log kya kahenge? Bataiye, main pehle usi ka jawab laungi."
+    hi: "अब्बू, आपको सबसे ज़्यादा फ़िक्र किस बात की है: मैं कहाँ रहूँगी, या लोग क्या कहेंगे? बताइए, मैं पहले उसी का जवाब लाऊँगी।"
+    ur: "ابو، آپ کو سب سے زیادہ فکر کس بات کی ہے: میں کہاں رہوں گی، یا لوگ کیا کہیں گے؟ بتائیے، میں پہلے اسی کا جواب لاؤں گی۔"
+  source: {type: interview_theme, ref: Deliverables-Grid view.xlsx, note: De-identified theme. Row numbers in data/theme_coding.yaml.}
+
+- id: PB-GHAR-15
+  kind: theme
+  topic: job_other_city
+  coding: city_living_away
+  count: 7
+  who: {en: Women LedBy interviewed who live and work away from home, hinglish: Woh auratein jo ghar se door reh kar kaam karti hain, hi: वे औरतें जो घर से दूर रहकर काम करती हैं, ur: وہ عورتیں جو گھر سے دور رہ کر کام کرتی ہیں}
+  context: {stage: working, city_tier: mixed, hijab: mixed}
+  situation: She wants to live on her own and work in another city or country, and wonders if women like her do this.
+  who_objected: relatives and neighbours
+  what_was_said: ["You live alone and work in another city?"]
+  real_worry: That it is unusual for a girl from their family.
+  she_answered: They went, and now live and work away from home.
+  tactics: [show_an_example, bring_an_ally]
+  outcome: {status: worked_out, detail: "They have lived and worked away from home. Most do not say how the family agreed."}
+  coach_note: A real woman the family can talk to is stronger than an argument.
+  avoid: Saying it is easy, or that everyone does it now.
+  tell:
+    en: "Women like you are doing this. At least seven women LedBy interviewed have lived and worked away from home, in another city or another country. For some it is the thing they are proudest of. Most of them don't tell us how they convinced their families. But hearing it from a woman who has done it can help yours."
+    hinglish: "Aap jaisi auratein yeh kar rahi hain. LedBy ke interviews mein kam se kam saat auraton ne ghar se door, doosre sheher ya doosre mulk mein reh kar kaam kiya hai. Kuch ke liye yeh sab se fakhr ki baat hai. Zyadatar ne yeh nahi bataya ke ghar walon ko kaise manaya. Par jo aurat yeh kar chuki hai, us se sun kar aapke ghar walon ko madad mil sakti hai."
+    hi: "आप जैसी औरतें यह कर रही हैं। LedBy के इंटरव्यू में कम से कम सात औरतों ने घर से दूर, दूसरे शहर या दूसरे देश में रहकर काम किया है। कुछ के लिए यह सबसे फ़ख़्र की बात है। ज़्यादातर ने यह नहीं बताया कि घर वालों को कैसे मनाया। पर जो औरत यह कर चुकी है, उससे सुनकर आपके घर वालों को मदद मिल सकती है।"
+    ur: "آپ جیسی عورتیں یہ کر رہی ہیں۔ LedBy کے انٹرویوز میں کم سے کم سات عورتوں نے گھر سے دور، دوسرے شہر یا دوسرے ملک میں رہ کر کام کیا ہے۔ کچھ کے لیے یہ سب سے فخر کی بات ہے۔ زیادہ تر نے یہ نہیں بتایا کہ گھر والوں کو کیسے منایا۔ پر جو عورت یہ کر چکی ہے، اس سے سن کر آپ کے گھر والوں کو مدد مل سکتی ہے۔"
+  say:
+    en: "Abbu, other women from families like ours live and work away from home. If I find one who can talk to you, will you and Ammi ask her everything you want to know?"
+    hinglish: "Abbu, hamare jaise gharon ki aur auratein bhi ghar se door reh kar kaam karti hain. Agar main kisi se aapki baat karwaun, toh kya aap aur Ammi us se sab kuch poochh lenge?"
+    hi: "अब्बू, हमारे जैसे घरों की और औरतें भी घर से दूर रहकर काम करती हैं। अगर मैं किसी से आपकी बात करवाऊँ, तो क्या आप और अम्मी उससे सब कुछ पूछ लेंगे?"
+    ur: "ابو، ہمارے جیسے گھروں کی اور عورتیں بھی گھر سے دور رہ کر کام کرتی ہیں۔ اگر میں کسی سے آپ کی بات کرواؤں، تو کیا آپ اور امی اس سے سب کچھ پوچھ لیں گے؟"
+  source: {type: interview_theme, ref: Deliverables-Grid view.xlsx, note: De-identified theme. Row numbers in data/theme_coding.yaml.}
+
+- id: PB-GHAR-16
+  kind: theme
+  topic: job_other_city
+  coding: city_room
+  count: 8
+  who: {en: Women LedBy interviewed who looked for a room, hinglish: Woh auratein jinhone kamra dhoondha, hi: वे औरतें जिन्होंने कमरा ढूँढा, ur: وہ عورتیں جنہوں نے کمرہ ڈھونڈا}
+  context: {stage: mixed, city_tier: metro, hijab: mixed}
+  situation: She needs a safe place to stay in the new city, a PG, hostel or flat, and her family asks where she will live.
+  who_objected: landlords and brokers
+  what_was_said: ["We do not rent to Muslims.", "It is difficult for a single woman."]
+  real_worry: Where she will live and whether it is safe.
+  she_answered: They kept looking. Some found a PG or a hostel in the end.
+  tactics: [give_proof, prepare_first]
+  outcome: {status: mixed, detail: "Hard for all of them. Some found a PG or a hostel after being refused elsewhere."}
+  coach_note: Settle the room before the big talk at home, so she has something to show.
+  avoid: Hiding from the family that it can be hard.
+  tell:
+    en: "One practical thing before you talk to your family. At least eight women told LedBy that finding a room in a new city was hard because they are Muslim or wear hijab. Some were turned away again and again, and then found a PG or a hostel. So look for the room first. An address and a phone number your father can call will calm him more than a promise."
+    hinglish: "Ghar par baat karne se pehle ek kaam ki baat. Kam se kam aath auraton ne LedBy ko bataya ke naye sheher mein kamra dhoondhna mushkil tha, kyunki woh Muslim hain ya hijab pehnti hain. Kuch ko baar baar mana kiya gaya, phir PG ya hostel mila. Toh kamra pehle dhoondhiye. Ek pata aur ek phone number jis par Abbu khud baat kar sakein, wade se zyada tasalli dega."
+    hi: "घर पर बात करने से पहले एक काम की बात। कम से कम आठ औरतों ने LedBy को बताया कि नए शहर में कमरा ढूँढना मुश्किल था, क्योंकि वे मुस्लिम हैं या हिजाब पहनती हैं। कुछ को बार-बार मना किया गया, फिर पीजी या हॉस्टल मिला। तो कमरा पहले ढूँढिए। एक पता और एक फ़ोन नंबर जिस पर अब्बू ख़ुद बात कर सकें, वादे से ज़्यादा तसल्ली देगा।"
+    ur: "گھر پر بات کرنے سے پہلے ایک کام کی بات۔ کم سے کم آٹھ عورتوں نے LedBy کو بتایا کہ نئے شہر میں کمرہ ڈھونڈنا مشکل تھا، کیونکہ وہ مسلمان ہیں یا حجاب پہنتی ہیں۔ کچھ کو بار بار منع کیا گیا، پھر پی جی یا ہاسٹل ملا۔ تو کمرہ پہلے ڈھونڈیے۔ ایک پتہ اور ایک فون نمبر جس پر ابو خود بات کر سکیں، وعدے سے زیادہ تسلی دے گا۔"
+  say:
+    en: "Abbu, I have found a women's hostel. This is the address, and this is the warden's number. Will you call her, or come and see it with me?"
+    hinglish: "Abbu, maine ek women's hostel dekha hai. Yeh pata hai, aur yeh warden ka number. Kya aap unse baat karenge, ya mere saath dekhne chalenge?"
+    hi: "अब्बू, मैंने एक महिला हॉस्टल देखा है। यह पता है, और यह वॉर्डन का नंबर। क्या आप उनसे बात करेंगे, या मेरे साथ देखने चलेंगे?"
+    ur: "ابو، میں نے ایک خواتین کا ہاسٹل دیکھا ہے۔ یہ پتہ ہے، اور یہ وارڈن کا نمبر۔ کیا آپ ان سے بات کریں گے، یا میرے ساتھ دیکھنے چلیں گے؟"
+  source: {type: interview_theme, ref: Deliverables-Grid view.xlsx, note: De-identified theme. Row numbers in data/theme_coding.yaml.}
+
+# ---------------------------------------------------------------- HIRING
+- id: PB-HIRING-01
+  kind: story
+  topic: hijab_interview
+  who: {en: "A teacher in Patna, 25-30", hinglish: "Patna ki ek teacher, 25-30 saal", hi: "पटना की एक टीचर, 25-30 साल", ur: "پٹنہ کی ایک ٹیچر، 25-30 سال"}
+  context: {stage: working, city_tier: tier_2, hijab: yes}
+  situation: A school interview went very well. She wore an abaya and was asked if she would wear it to school. She said no and was selected. On day one she came in a saree with a headscarf.
+  who_objected: school administration
+  what_was_said: ["Will you wear this to school?", "Students will be scared of someone who wears a hijab."]
+  real_worry: How students and the school would see her.
+  she_answered: "\"No, that I will wear. That is me. That is my identity.\""
+  tactics: [state_your_line, stay_calm]
+  outcome: {status: refused, detail: "She was told to leave within an hour. Looking back, what saddens her is how normal it felt."}
+  coach_note: Say what you will wear before you join, and get the dress code in writing, so it is settled early.
+  avoid: Hiding it and hoping it will be fine later.
+  tell:
+    en: "Let me tell you about Farah (name changed), a teacher in Patna who shared her story with LedBy. She did very well in a school interview. They asked if she would wear her abaya to school, she said no, and they selected her. On day one she came in a saree and a headscarf, and they told her to leave within the hour. She didn't take it off. She said, 'That is me. That is my identity.' She lost that job, and it wasn't her fault."
+    hinglish: "Aapko Farah (naam badla hua hai) ki baat batati hoon, Patna ki ek teacher jisne LedBy ko apni kahani batayi. Uska school interview bahut achha gaya. Unhone poocha kya abaya school mein pehnengi, usne kaha nahi, aur select ho gayi. Pehle din woh saree aur scarf mein gayi, aur ek ghante mein use jaane ko keh diya gaya. Usne scarf nahi utaara. Usne kaha, 'Yeh main hoon. Yeh meri pehchaan hai.' Naukri gayi, par ghalti uski nahi thi."
+    hi: "आपको फ़राह (नाम बदला हुआ है) की बात बताती हूँ, पटना की एक टीचर जिसने LedBy को अपनी कहानी बताई। उसका स्कूल इंटरव्यू बहुत अच्छा गया। उन्होंने पूछा क्या अबाया स्कूल में पहनेंगी, उसने कहा नहीं, और चुन ली गई। पहले दिन वह साड़ी और स्कार्फ़ में गई, और एक घंटे में उसे जाने को कह दिया गया। उसने स्कार्फ़ नहीं उतारा। उसने कहा, 'यह मैं हूँ। यह मेरी पहचान है।' नौकरी गई, पर ग़लती उसकी नहीं थी।"
+    ur: "آپ کو فرح (نام بدلا ہوا ہے) کی بات بتاتی ہوں، پٹنہ کی ایک ٹیچر جس نے LedBy کو اپنی کہانی بتائی۔ اس کا اسکول انٹرویو بہت اچھا گیا۔ انہوں نے پوچھا کیا عبایا اسکول میں پہنیں گی، اس نے کہا نہیں، اور چن لی گئی۔ پہلے دن وہ ساڑھی اور اسکارف میں گئی، اور ایک گھنٹے میں اسے جانے کو کہہ دیا گیا۔ اس نے اسکارف نہیں اتارا۔ اس نے کہا، 'یہ میں ہوں۔ یہ میری پہچان ہے۔' نوکری گئی، پر غلطی اس کی نہیں تھی۔"
+  say:
+    en: "Yes, I will be wearing my headscarf at work. It does not affect how I do this job. Could you confirm the dress code in writing before I join?"
+    hinglish: "Ji, main kaam par scarf pehnungi. Isse mere kaam par koi asar nahi padta. Kya aap joining se pehle dress code likh kar confirm kar sakte hain?"
+    hi: "जी, मैं काम पर स्कार्फ़ पहनूँगी। इससे मेरे काम पर कोई असर नहीं पड़ता। क्या आप जॉइनिंग से पहले ड्रेस कोड लिखकर कन्फ़र्म कर सकते हैं?"
+    ur: "جی، میں کام پر اسکارف پہنوں گی۔ اس سے میرے کام پر کوئی اثر نہیں پڑتا۔ کیا آپ جوائننگ سے پہلے ڈریس کوڈ لکھ کر کنفرم کر سکتے ہیں؟"
+  source: {type: first_person, ref: personal_q_interview_questions/3.txt (story 1)}
+
+- id: PB-HIRING-02
+  kind: theme
+  topic: hijab_interview
+  count: 28
+  who: {en: Many women LedBy interviewed, hinglish: LedBy ke interviews ki kai auratein, hi: LedBy के इंटरव्यू की कई औरतें, ur: LedBy کے انٹرویوز کی کئی عورتیں}
+  context: {stage: mixed, city_tier: mixed, hijab: yes}
+  situation: Told to remove hijab or abaya for a job or internship, or turned down because of it.
+  who_objected: interviewer
+  what_was_said: ["It will not be allowed here.", "Is it compulsory? Could you take it off?", "Clients or patients may feel uncomfortable."]
+  real_worry: Mostly how clients, patients or students would react.
+  she_answered: Many said no and walked away. A few changed what they wore. Some found employers who accepted them as they were.
+  tactics: [state_your_line, redirect_to_work, ask_why]
+  outcome: {status: mixed, detail: Many lost the role. Some were later hired elsewhere wearing hijab.}
+  coach_note: Whichever choice she makes is hers. Baaji never tells her to wear or remove anything.
+  avoid: Advising her to hide her identity.
+  tell:
+    en: "This happens a lot, and it isn't about your ability. At least 28 women LedBy interviewed were told to remove their hijab or abaya for a role, or lost it because of that. Many said no and left. Some later found places that took them as they are. Whatever you decide, the choice is yours."
+    hinglish: "Aisa bahut hota hai, aur is mein aapki qabiliyat ka koi sawaal nahi. LedBy ke interviews mein kam se kam 28 auraton ko kaam ke liye hijab ya abaya utaarne ko kaha gaya, ya usi wajah se mauqa gaya. Kaiyon ne na keh kar chhod diya. Kuch ko baad mein aisi jagah mili jahan unhe waise hi apnaya gaya. Faisla jo bhi ho, aapka hai."
+    hi: "ऐसा बहुत होता है, और इसमें आपकी क़ाबिलियत का कोई सवाल नहीं। LedBy के इंटरव्यू में कम से कम 28 औरतों को काम के लिए हिजाब या अबाया उतारने को कहा गया, या उसी वजह से मौक़ा गया। कइयों ने ना कहकर छोड़ दिया। कुछ को बाद में ऐसी जगह मिली जहाँ उन्हें वैसे ही अपनाया गया। फ़ैसला जो भी हो, आपका है।"
+    ur: "ایسا بہت ہوتا ہے، اور اس میں آپ کی قابلیت کا کوئی سوال نہیں۔ LedBy کے انٹرویوز میں کم سے کم 28 عورتوں کو کام کے لیے حجاب یا عبایا اتارنے کو کہا گیا، یا اسی وجہ سے موقع گیا۔ کئیوں نے نہ کہہ کر چھوڑ دیا۔ کچھ کو بعد میں ایسی جگہ ملی جہاں انہیں ویسے ہی اپنایا گیا۔ فیصلہ جو بھی ہو، آپ کا ہے۔"
+  say:
+    en: "I wear it every day and it has never affected my work. May I tell you how I would handle this role?"
+    hinglish: "Main yeh roz pehnti hoon, aur mere kaam par kabhi asar nahi pada. Kya main bataun ke is role ko main kaise sambhalungi?"
+    hi: "मैं यह रोज़ पहनती हूँ, और मेरे काम पर कभी असर नहीं पड़ा। क्या मैं बताऊँ कि इस रोल को मैं कैसे सँभालूँगी?"
+    ur: "میں یہ روز پہنتی ہوں، اور میرے کام پر کبھی اثر نہیں پڑا۔ کیا میں بتاؤں کہ اس رول کو میں کیسے سنبھالوں گی؟"
+  source: {type: interview_theme, ref: Deliverables-Grid view.xlsx, note: De-identified theme. Row numbers in data/theme_coding.yaml.}
+
+- id: PB-HIRING-03
+  kind: theme
+  topic: religion_questions
+  count: 9
+  who: {en: Several women LedBy interviewed, hinglish: LedBy ne jin auraton se baat ki, hi: LedBy ने जिन औरतों से बात की, ur: LedBy نے جن عورتوں سے بات کی}
+  context: {stage: mixed, city_tier: mixed, hijab: mixed}
+  situation: Interviewers asked about religion, "fit", flexibility or late work instead of her skills, or treated her differently once they knew she was Muslim.
+  who_objected: interviewer
+  what_was_said: ["Are you Muslim?", "Will you be comfortable working at night?", "Will you fit in at team outings?"]
+  real_worry: An assumption that she will not stay, or will not fit in.
+  she_answered: Mostly not recorded. Several had answered every question well and were still not selected.
+  tactics: [redirect_to_work, stay_calm, ask_why]
+  outcome: {status: mostly_refused, detail: Most who described this were not selected. LedBy's 2022 study found the same pattern in callbacks.}
+  coach_note: Answer the work question hidden inside the personal one.
+  avoid: Defending a whole religion in an interview.
+  tell:
+    en: "At least nine women LedBy interviewed were asked about their religion, or whether they would 'fit in', instead of their skills. Most were not selected even after answering well, so please don't blame yourself. What you can control is bringing the talk back to the work."
+    hinglish: "LedBy ke interviews mein kam se kam nau auraton se skills ke bajaye mazhab ya 'fit hone' ke sawaal kiye gaye. Achhe jawab dene ke baad bhi zyada tar select nahi huin, isliye khud ko qusoorwar mat samajhiye. Jo aapke haath mein hai, woh hai baat ko wapas kaam par laana."
+    hi: "LedBy के इंटरव्यू में कम से कम नौ औरतों से स्किल्स के बजाय मज़हब या 'फ़िट होने' के सवाल किए गए। अच्छे जवाब देने के बाद भी ज़्यादातर चुनी नहीं गईं, इसलिए ख़ुद को क़ुसूरवार मत समझिए। जो आपके हाथ में है, वह है बात को वापस काम पर लाना।"
+    ur: "LedBy کے انٹرویوز میں کم سے کم نو عورتوں سے مہارت کے بجائے مذہب یا 'فٹ ہونے' کے سوال کیے گئے۔ اچھے جواب دینے کے بعد بھی زیادہ تر منتخب نہیں ہوئیں، اس لیے خود کو قصوروار مت سمجھیے۔ جو آپ کے ہاتھ میں ہے، وہ ہے بات کو واپس کام پر لانا۔"
+  say:
+    en: "If you are asking whether I can do these hours and work well with the team, yes. May I give you an example from my last project?"
+    hinglish: "Agar aap yeh poochna chahte hain ke main yeh timing aur team ka kaam sambhal lungi, toh ji haan. Kya main apne pichhle project ki ek misaal doon?"
+    hi: "अगर आप यह पूछना चाहते हैं कि मैं यह टाइमिंग और टीम का काम सँभाल लूँगी, तो जी हाँ। क्या मैं अपने पिछले प्रोजेक्ट की एक मिसाल दूँ?"
+    ur: "اگر آپ یہ پوچھنا چاہتے ہیں کہ میں یہ ٹائمنگ اور ٹیم کا کام سنبھال لوں گی، تو جی ہاں۔ کیا میں اپنے پچھلے پروجیکٹ کی ایک مثال دوں؟"
+  source: {type: interview_theme, ref: Deliverables-Grid view.xlsx, note: De-identified theme. Row numbers in data/theme_coding.yaml.}
+
+- id: PB-HIRING-04
+  kind: technique
+  topic: salary_offer
+  who: {en: A method that helps, hinglish: Ek tareeqa jo kaam aata hai, hi: एक तरीक़ा जो काम आता है, ur: ایک طریقہ جو کام آتا ہے}
+  context: {stage: first_job, city_tier: mixed, hijab: mixed}
+  situation: HR made a first salary offer that feels low, or says the budget is fixed, and wants an answer quickly.
+  who_objected: hr
+  what_was_said: ["Can you confirm today?", "The budget is fixed."]
+  she_answered: Thank them, give the market range you have checked, ask for one number, and if pay cannot move ask for a written review.
+  tactics: [thank_then_ask, give_proof, one_clear_number, offer_options]
+  outcome: {status: not_applicable, detail: No LedBy story of a first-offer negotiation yet. One graduate wrote that she used to hesitate to ask for fair pay and now asks with confidence (EOPR C16-C17).}
+  coach_note: Baaji never supplies salary figures. She must look up the range herself.
+  avoid: An ultimatum with no evidence, or accepting on the spot.
+  tell:
+    en: "I don't have a LedBy story yet about a first offer, so here's a method. Thank them first. Then share the market range you have checked for this role, and ask for one clear number. If the salary can't move, ask for something else, like a pay review after six months, in writing. You don't have to answer on the spot."
+    hinglish: "Pehle offer ki koi LedBy kahani mere paas abhi nahi hai, toh ek tareeqa batati hoon. Pehle shukriya kahiye. Phir is role ki market range batayiye jo aapne khud dekhi ho, aur ek saaf number maangiye. Agar salary na badhe toh kuch aur maangiye, jaise chhe mahine baad salary review, likh kar. Usi waqt jawab dena zaroori nahi hai."
+    hi: "पहले ऑफ़र की कोई LedBy कहानी मेरे पास अभी नहीं है, तो एक तरीक़ा बताती हूँ। पहले शुक्रिया कहिए। फिर इस रोल की मार्केट रेंज बताइए जो आपने ख़ुद देखी हो, और एक साफ़ नंबर माँगिए। अगर सैलरी न बढ़े तो कुछ और माँगिए, जैसे छह महीने बाद सैलरी रिव्यू, लिखकर। उसी वक़्त जवाब देना ज़रूरी नहीं है।"
+    ur: "پہلی آفر کی کوئی LedBy کہانی میرے پاس ابھی نہیں ہے، تو ایک طریقہ بتاتی ہوں۔ پہلے شکریہ کہیے۔ پھر اس رول کی مارکیٹ رینج بتائیے جو آپ نے خود دیکھی ہو، اور ایک صاف نمبر مانگیے۔ اگر تنخواہ نہ بڑھے تو کچھ اور مانگیے، جیسے چھ مہینے بعد تنخواہ کا ریویو، لکھ کر۔ اسی وقت جواب دینا ضروری نہیں ہے۔"
+  say:
+    en: "Thank you, I am excited about this role. I have checked the range for similar roles. Is there room to move, or could we put a six-month pay review in writing?"
+    hinglish: "Shukriya, main is role ke liye bahut khush hoon. Maine aise roles ki range dekhi hai. Kya isme kuch gunjaish hai, ya hum chhe mahine baad ka salary review likh sakte hain?"
+    hi: "शुक्रिया, मैं इस रोल के लिए बहुत ख़ुश हूँ। मैंने ऐसे रोल्स की रेंज देखी है। क्या इसमें कुछ गुंजाइश है, या हम छह महीने बाद का सैलरी रिव्यू लिख सकते हैं?"
+    ur: "شکریہ، میں اس رول کے لیے بہت خوش ہوں۔ میں نے ایسے رولز کی رینج دیکھی ہے۔ کیا اس میں کچھ گنجائش ہے، یا ہم چھ مہینے بعد کا تنخواہ ریویو لکھ سکتے ہیں؟"
+  source: {type: product_plan, ref: "Baaji_PragatiAI_Fixed.docx (Case 2), general negotiation practice in own words"}
+
+- id: PB-HIRING-05
+  kind: technique
+  topic: marriage_question
+  who: {en: A method that helps, hinglish: Ek tareeqa jo kaam aata hai, hi: एक तरीक़ा जो काम आता है, ur: ایک طریقہ جو کام آتا ہے}
+  context: {stage: mixed, city_tier: mixed, hijab: mixed}
+  situation: HR or an interviewer asks whether she will marry soon, have children, or leave after marriage.
+  who_objected: hr
+  what_was_said: ["Are you getting married soon?", "Girls leave after marriage."]
+  she_answered: Answer the concern behind the question, which is commitment, and return to the work.
+  tactics: [redirect_to_work, stay_calm]
+  outcome: {status: not_applicable, detail: Several women mention being asked this. None has told LedBy yet how her answer landed.}
+  coach_note: She does not owe anyone her plans. A short, warm redirect is enough.
+  avoid: Giving personal details she does not want to share, or a false promise never to marry.
+  tell:
+    en: "Women have told LedBy they get asked this, but I don't have a story yet that says how the answer landed. Here's a method. You don't owe them your marriage plans. What they're really asking is whether you will stay, so answer that one, and take the talk back to the work."
+    hinglish: "LedBy ko kai ladkiyon ne bataya ke unse yeh poocha jaata hai, par kisi ne abhi yeh nahi bataya ke jawab ka asar kya hua. Ek tareeqa yeh hai. Apni shaadi ka plan batana zaroori nahi. Asal mein woh pooch rahe hain ke aap tikengi ya nahi, toh usi ka jawab dijiye aur baat kaam par le aaiye."
+    hi: "LedBy को कई लड़कियों ने बताया कि उनसे यह पूछा जाता है, पर किसी ने अभी यह नहीं बताया कि जवाब का असर क्या हुआ। एक तरीक़ा यह है। अपनी शादी का प्लान बताना ज़रूरी नहीं। असल में वे पूछ रहे हैं कि आप टिकेंगी या नहीं, तो उसी का जवाब दीजिए और बात काम पर ले आइए।"
+    ur: "LedBy کو کئی لڑکیوں نے بتایا کہ ان سے یہ پوچھا جاتا ہے، پر کسی نے ابھی یہ نہیں بتایا کہ جواب کا اثر کیا ہوا۔ ایک طریقہ یہ ہے۔ اپنی شادی کا پلان بتانا ضروری نہیں۔ اصل میں وہ پوچھ رہے ہیں کہ آپ ٹکیں گی یا نہیں، تو اسی کا جواب دیجیے اور بات کام پر لے آئیے۔"
+  say:
+    en: "I am here because I want to build my career in this role. Shall I tell you what I hope to achieve in the first year?"
+    hinglish: "Main yahan isliye hoon ke is role mein apna career banana chahti hoon. Kya main bataun pehle saal mein main kya karna chahungi?"
+    hi: "मैं यहाँ इसलिए हूँ कि इस रोल में अपना करियर बनाना चाहती हूँ। क्या मैं बताऊँ पहले साल में मैं क्या करना चाहूँगी?"
+    ur: "میں یہاں اس لیے ہوں کہ اس رول میں اپنا کیریئر بنانا چاہتی ہوں۔ کیا میں بتاؤں پہلے سال میں میں کیا کرنا چاہوں گی؟"
+  source: {type: product_plan, ref: "Baaji_PragatiAI_Fixed.docx (Case 2)"}
+
+- id: PB-HIRING-06
+  kind: technique
+  topic: career_gap
+  who: {en: A method that helps, hinglish: Ek tareeqa jo kaam aata hai, hi: एक तरीक़ा जो काम आता है, ur: ایک طریقہ جو کام آتا ہے}
+  context: {stage: returning, city_tier: mixed, hijab: mixed}
+  situation: She is returning to work after a break for children, family care or marriage and must explain the gap in an interview.
+  who_objected: interviewer
+  what_was_said: ["Why is there a gap in your CV?"]
+  she_answered: Say it in one plain sentence, name one thing kept up to date, and ask to be judged on a task.
+  tactics: [state_it_plainly, give_proof, redirect_to_work]
+  outcome: {status: not_applicable, detail: No LedBy story for this yet.}
+  coach_note: One sentence on the gap, three on the work.
+  avoid: Apologising, or inventing work she did not do.
+  tell:
+    en: "I don't have a LedBy story for this yet, so here's a method. Say the reason for the gap in one plain sentence, without apology. Then name one thing you did to stay ready, however small, as long as it's true. Then offer to show your work on a small task, so they judge you on today."
+    hinglish: "Is par LedBy ki koi kahani mere paas abhi nahi hai, toh ek tareeqa batati hoon. Gap ki wajah ek seedhe jumle mein boliye, maafi maange bina. Phir ek cheez bataiye jo aapne khud ko tayyar rakhne ke liye ki, chhoti ho par sach ho. Phir kahiye ke woh aapko ek chhota task dein, taaki faisla aaj ke kaam par ho."
+    hi: "इस पर LedBy की कोई कहानी मेरे पास अभी नहीं है, तो एक तरीक़ा बताती हूँ। गैप की वजह एक सीधे जुमले में बोलिए, माफ़ी माँगे बिना। फिर एक चीज़ बताइए जो आपने ख़ुद को तैयार रखने के लिए की, छोटी हो पर सच हो। फिर कहिए कि वे आपको एक छोटा टास्क दें, ताकि फ़ैसला आज के काम पर हो।"
+    ur: "اس پر LedBy کی کوئی کہانی میرے پاس ابھی نہیں ہے، تو ایک طریقہ بتاتی ہوں۔ گیپ کی وجہ ایک سیدھے جملے میں بولیے، معافی مانگے بغیر۔ پھر ایک چیز بتائیے جو آپ نے خود کو تیار رکھنے کے لیے کی، چھوٹی ہو پر سچ ہو۔ پھر کہیے کہ وہ آپ کو ایک چھوٹا ٹاسک دیں، تاکہ فیصلہ آج کے کام پر ہو۔"
+  say:
+    en: "I took that time for my family, and now I am ready to work fully. Please give me a small task, and judge me on that."
+    hinglish: "Woh waqt maine apne ghar ko diya, aur ab main poori tarah kaam ke liye tayyar hoon. Aap mujhe ek chhota task dijiye aur usi par faisla kijiye."
+    hi: "वह वक़्त मैंने अपने घर को दिया, और अब मैं पूरी तरह काम के लिए तैयार हूँ। आप मुझे एक छोटा टास्क दीजिए और उसी पर फ़ैसला कीजिए।"
+    ur: "وہ وقت میں نے اپنے گھر کو دیا، اور اب میں پوری طرح کام کے لیے تیار ہوں۔ آپ مجھے ایک چھوٹا ٹاسک دیجیے اور اسی پر فیصلہ کیجیے۔"
+  source: {type: general_practice, ref: Written by the prototype team}
+
+- id: PB-HIRING-07
+  kind: story
+  topic: hijab_interview
+  who: {en: A young professional who wears hijab, hinglish: Hijab pehnne wali ek young professional, hi: हिजाब पहनने वाली एक युवा प्रोफ़ेशनल, ur: حجاب پہننے والی ایک نوجوان پروفیشنل}
+  context: {stage: working, city_tier: unknown, hijab: yes}
+  situation: At their first meeting her new boss asked whether she would be wearing her hijab to the office.
+  who_objected: boss
+  what_was_said: ["Will you be wearing your hijab to the office?"]
+  real_worry: Probably how it would look in his office.
+  she_answered: She said yes.
+  tactics: [state_your_line, stay_calm]
+  outcome: {status: accepted, detail: "He was a little hesitant but said nothing more. After that the work went well and he appreciated it."}
+  coach_note: A short yes, then the work. The longer the explanation, the more it sounds like a problem.
+  avoid: Defending the hijab at length.
+  tell:
+    en: "Let me tell you about Samreen (name changed), who wears hijab and shared her story with LedBy. When she first met her new boss, he asked if she would be wearing her hijab to the office. She said yes. He looked a little hesitant, but he didn't say anything more. After that it went well, and he liked and appreciated her work. Sometimes a simple yes is a full answer."
+    hinglish: "Aapko Samreen (naam badla hua hai) ki baat batati hoon. Woh hijab pehnti hai, aur usne LedBy ko apni kahani batayi. Jab woh apne naye boss se pehli baar mili, unhone poochha ke kya woh office mein bhi hijab pehnegi. Usne kaha, haan. Woh thoda jhijhke, par aage kuch nahi kaha. Uske baad sab achha chala, aur unhone uske kaam ki qadr ki. Kabhi kabhi ek seedhi haan hi poora jawab hoti hai."
+    hi: "आपको समरीन (नाम बदला हुआ है) की बात बताती हूँ। वह हिजाब पहनती है, और उसने LedBy को अपनी कहानी बताई। जब वह अपने नए बॉस से पहली बार मिली, उन्होंने पूछा कि क्या वह ऑफ़िस में भी हिजाब पहनेगी। उसने कहा, हाँ। वे थोड़ा झिझके, पर आगे कुछ नहीं कहा। उसके बाद सब अच्छा चला, और उन्होंने उसके काम की क़द्र की। कभी-कभी एक सीधी हाँ ही पूरा जवाब होती है।"
+    ur: "آپ کو ثمرین (نام بدلا ہوا ہے) کی بات بتاتی ہوں۔ وہ حجاب پہنتی ہے، اور اس نے LedBy کو اپنی کہانی بتائی۔ جب وہ اپنے نئے باس سے پہلی بار ملی، انہوں نے پوچھا کہ کیا وہ آفس میں بھی حجاب پہنے گی۔ اس نے کہا، ہاں۔ وہ تھوڑا جھجکے، پر آگے کچھ نہیں کہا۔ اس کے بعد سب اچھا چلا، اور انہوں نے اس کے کام کی قدر کی۔ کبھی کبھی ایک سیدھی ہاں ہی پورا جواب ہوتی ہے۔"
+  say:
+    en: "Yes, I will. And I am looking forward to the work. Shall we talk about what you need in the first month?"
+    hinglish: "Ji, pehnungi. Aur main is kaam ke liye tayyar hoon. Kya hum baat karein ke pehle mahine mein aapko kya chahiye?"
+    hi: "जी, पहनूँगी। और मैं इस काम के लिए तैयार हूँ। क्या हम बात करें कि पहले महीने में आपको क्या चाहिए?"
+    ur: "جی، پہنوں گی۔ اور میں اس کام کے لیے تیار ہوں۔ کیا ہم بات کریں کہ پہلے مہینے میں آپ کو کیا چاہیے؟"
+  source: {type: first_person, ref: personal_q_interview_questions/4.txt, note: Same woman as PB-KAAM-02. Employer details removed.}
+
+- id: PB-HIRING-08
+  kind: story
+  topic: hijab_interview
+  who: {en: A LedBy graduate who wears a headscarf, hinglish: Headscarf pehnne wali LedBy ki ek graduate, hi: हेडस्कार्फ़ पहनने वाली LedBy की एक ग्रेजुएट, ur: ہیڈ اسکارف پہننے والی LedBy کی ایک گریجویٹ}
+  context: {stage: first_job, city_tier: unknown, hijab: yes}
+  situation: She keeps getting rejected and cannot find a job, she wears a headscarf, and asks if anyone like her gets hired.
+  who_objected: employers in general
+  what_was_said: []
+  real_worry: Not recorded.
+  she_answered: She worked on her interview skills, her short introduction, networking and taking feedback.
+  tactics: [prepare_first, redirect_to_work]
+  outcome: {status: hired, detail: "After a long job hunt she had a couple of job offers. She does not say what interviewers asked about her scarf."}
+  coach_note: What she can control is how ready she is to talk about her work.
+  avoid: Suggesting that better preparation would have prevented bias.
+  tell:
+    en: "Let me tell you about Nazneen (name changed), a graduate of LedBy's programme who wears a headscarf. After her studies she struggled to find a job, and the search was long and tiring. She worked on her interview answers, her short introduction, and on taking feedback. In the end she had a couple of job offers. She doesn't tell us what interviewers said about her scarf, only that the offers did come."
+    hinglish: "Aapko Nazneen (naam badla hua hai) ki baat batati hoon, LedBy ke programme ki graduate, jo headscarf pehnti hai. Padhai ke baad job milna mushkil raha, aur talaash lambi aur thaka dene wali thi. Usne interview ke jawab, apna chhota sa introduction, aur feedback lena, in sab par mehnat ki. Aakhir mein uske paas ek se zyada job offers the. Interview mein scarf par kisi ne kya kaha, yeh usne nahi bataya, bas itna ke offers aaye."
+    hi: "आपको नाज़नीन (नाम बदला हुआ है) की बात बताती हूँ, LedBy के प्रोग्राम की ग्रेजुएट, जो हेडस्कार्फ़ पहनती है। पढ़ाई के बाद नौकरी मिलना मुश्किल रहा, और तलाश लंबी और थका देने वाली थी। उसने इंटरव्यू के जवाब, अपना छोटा सा परिचय, और फ़ीडबैक लेना, इन सब पर मेहनत की। आख़िर में उसके पास एक से ज़्यादा जॉब ऑफ़र थे। इंटरव्यू में स्कार्फ़ पर किसी ने क्या कहा, यह उसने नहीं बताया, बस इतना कि ऑफ़र आए।"
+    ur: "آپ کو نازنین (نام بدلا ہوا ہے) کی بات بتاتی ہوں، LedBy کے پروگرام کی گریجویٹ، جو ہیڈ اسکارف پہنتی ہے۔ پڑھائی کے بعد نوکری ملنا مشکل رہا، اور تلاش لمبی اور تھکا دینے والی تھی۔ اس نے انٹرویو کے جواب، اپنا چھوٹا سا تعارف، اور فیڈبیک لینا، ان سب پر محنت کی۔ آخر میں اس کے پاس ایک سے زیادہ جاب آفرز تھے۔ انٹرویو میں اسکارف پر کسی نے کیا کہا، یہ اس نے نہیں بتایا، بس اتنا کہ آفرز آئے۔"
+  say:
+    en: "Before we go further, may I take one minute to tell you what I have done, and what I can do for this team?"
+    hinglish: "Aage badhne se pehle, kya main ek minute mein bataun ke maine kya kaam kiya hai, aur is team ke liye kya kar sakti hoon?"
+    hi: "आगे बढ़ने से पहले, क्या मैं एक मिनट में बताऊँ कि मैंने क्या काम किया है, और इस टीम के लिए क्या कर सकती हूँ?"
+    ur: "آگے بڑھنے سے پہلے، کیا میں ایک منٹ میں بتاؤں کہ میں نے کیا کام کیا ہے، اور اس ٹیم کے لیے کیا کر سکتی ہوں؟"
+  source: {type: end_of_program_reflection, ref: "EOPR C14-C15, row 57"}
+
+- id: PB-HIRING-09
+  kind: story
+  topic: hijab_interview
+  who: {en: A LedBy graduate working in hijab, hinglish: Hijab mein kaam karne wali LedBy ki ek graduate, hi: हिजाब में काम करने वाली LedBy की एक ग्रेजुएट, ur: حجاب میں کام کرنے والی LedBy کی ایک گریجویٹ}
+  context: {stage: working, city_tier: unknown, hijab: yes}
+  situation: She asks whether there are companies where a woman can work in hijab and practise her faith.
+  who_objected: nobody named
+  what_was_said: []
+  real_worry: Whether such a workplace exists.
+  she_answered: She found the job she had dreamed of, in HR.
+  tactics: [ask_them_too]
+  outcome: {status: hired, detail: "She wrote that she was now in that job. She does not describe the interview."}
+  coach_note: The interview goes both ways. She can check them too.
+  avoid: Saying every workplace is like this.
+  tell:
+    en: "Let me tell you about Rukhsar (name changed), a graduate of LedBy's programme. Her dream was a career in HR, in an industry she loved, while wearing her hijab and practising her faith without hurdles. When she wrote to LedBy, she was already in that job. She doesn't tell us how the interview went. But such places do exist, so in an interview you're also checking them."
+    hinglish: "Aapko Rukhsar (naam badla hua hai) ki baat batati hoon, LedBy ke programme ki graduate. Uska khwab tha ke apni pasand ki industry mein HR ka kaam kare, hijab pehen kar aur apne deen par bina rukawat chal kar. Jab usne LedBy ko likha, woh usi job mein thi. Interview kaisa raha, yeh usne nahi bataya. Par aisi jagahein hoti hain, isliye interview mein aap bhi unhe parakh rahi hoti hain."
+    hi: "आपको रुख़सार (नाम बदला हुआ है) की बात बताती हूँ, LedBy के प्रोग्राम की ग्रेजुएट। उसका ख़्वाब था कि अपनी पसंद की इंडस्ट्री में एचआर का काम करे, हिजाब पहनकर और अपने दीन पर बिना रुकावट चलकर। जब उसने LedBy को लिखा, वह उसी नौकरी में थी। इंटरव्यू कैसा रहा, यह उसने नहीं बताया। पर ऐसी जगहें होती हैं, इसलिए इंटरव्यू में आप भी उन्हें परख रही होती हैं।"
+    ur: "آپ کو رخسار (نام بدلا ہوا ہے) کی بات بتاتی ہوں، LedBy کے پروگرام کی گریجویٹ۔ اس کا خواب تھا کہ اپنی پسند کی انڈسٹری میں ایچ آر کا کام کرے، حجاب پہن کر اور اپنے دین پر بغیر رکاوٹ چل کر۔ جب اس نے LedBy کو لکھا، وہ اسی نوکری میں تھی۔ انٹرویو کیسا رہا، یہ اس نے نہیں بتایا۔ پر ایسی جگہیں ہوتی ہیں، اس لیے انٹرویو میں آپ بھی انہیں پرکھ رہی ہوتی ہیں۔"
+  say:
+    en: "I wear hijab, and I will be wearing it at work. May I ask how that works here, for example with the dress code?"
+    hinglish: "Main hijab pehnti hoon, aur kaam par bhi pehnungi. Kya main poochh sakti hoon ke yahan is ka kya tareeqa hai, jaise dress code mein?"
+    hi: "मैं हिजाब पहनती हूँ, और काम पर भी पहनूँगी। क्या मैं पूछ सकती हूँ कि यहाँ इसका क्या तरीक़ा है, जैसे ड्रेस कोड में?"
+    ur: "میں حجاب پہنتی ہوں، اور کام پر بھی پہنوں گی۔ کیا میں پوچھ سکتی ہوں کہ یہاں اس کا کیا طریقہ ہے، جیسے ڈریس کوڈ میں؟"
+  source: {type: end_of_program_reflection, ref: "EOPR C6-C10, row 17"}
+
+- id: PB-HIRING-10
+  kind: theme
+  topic: hijab_interview
+  coding: hijab_after_selection
+  count: 7
+  who: {en: Women who cleared the interview first, hinglish: Woh auratein jo interview pass kar chuki thin, hi: वे औरतें जो इंटरव्यू पास कर चुकी थीं, ur: وہ عورتیں جو انٹرویو پاس کر چکی تھیں}
+  context: {stage: mixed, city_tier: mixed, hijab: yes}
+  situation: She was selected or cleared every round, and then was told she must remove her hijab or abaya to join.
+  who_objected: employer
+  what_was_said: ["You are selected, but you will have to remove it here.", "We will hire you only if you do not wear an abaya."]
+  real_worry: Mostly what students, patients or co-workers would think.
+  she_answered: Some said no and gave up the role.
+  tactics: [state_your_line, get_it_in_writing]
+  outcome: {status: mostly_refused, detail: "Some refused and lost the role. One told LedBy elsewhere that she is proud she kept her headscarf in another job."}
+  coach_note: Ask about the dress code before giving notice anywhere else.
+  avoid: Saying she should have asked earlier. It was not her fault.
+  tell:
+    en: "This one hurts, and you're not the only one. At least seven women LedBy interviewed did well in the selection, and then the hijab or abaya became the problem. For one it came as late as the joining day. Some said no and lost the role. It wasn't their fault, and it isn't yours. If you can, ask about the dress code early, and get the answer in writing."
+    hinglish: "Yeh baat dukhti hai, aur aap akeli nahi hain. LedBy ke interviews mein kam se kam saat auratein selection mein achhi rahin, aur phir hijab ya abaya masla ban gaya. Ek ke saath toh yeh joining ke din hua. Kuch ne na kaha aur mauqa chala gaya. Galti unki nahi thi, aur aapki bhi nahi hai. Ho sake toh dress code ke baare mein pehle hi poochhiye, aur jawab likh kar lijiye."
+    hi: "यह बात दुखती है, और आप अकेली नहीं हैं। LedBy के इंटरव्यू में कम से कम सात औरतें सिलेक्शन में अच्छी रहीं, और फिर हिजाब या अबाया मसला बन गया। एक के साथ तो यह जॉइनिंग के दिन हुआ। कुछ ने ना कहा और मौक़ा चला गया। ग़लती उनकी नहीं थी, और आपकी भी नहीं है। हो सके तो ड्रेस कोड के बारे में पहले ही पूछिए, और जवाब लिखकर लीजिए।"
+    ur: "یہ بات دکھتی ہے، اور آپ اکیلی نہیں ہیں۔ LedBy کے انٹرویوز میں کم سے کم سات عورتیں سلیکشن میں اچھی رہیں، اور پھر حجاب یا عبایا مسئلہ بن گیا۔ ایک کے ساتھ تو یہ جوائننگ کے دن ہوا۔ کچھ نے نہ کہا اور موقع چلا گیا۔ غلطی ان کی نہیں تھی، اور آپ کی بھی نہیں ہے۔ ہو سکے تو ڈریس کوڈ کے بارے میں پہلے ہی پوچھیے، اور جواب لکھ کر لیجیے۔"
+  say:
+    en: "Thank you for selecting me. I wear hijab, and I will wear it at work. Could you confirm in writing that this is fine with your dress code?"
+    hinglish: "Mujhe select karne ka shukriya. Main hijab pehnti hoon, aur kaam par bhi pehnungi. Kya aap likh kar confirm kar denge ke yeh aapke dress code mein theek hai?"
+    hi: "मुझे चुनने का शुक्रिया। मैं हिजाब पहनती हूँ, और काम पर भी पहनूँगी। क्या आप लिखकर कन्फ़र्म कर देंगे कि यह आपके ड्रेस कोड में ठीक है?"
+    ur: "مجھے منتخب کرنے کا شکریہ۔ میں حجاب پہنتی ہوں، اور کام پر بھی پہنوں گی۔ کیا آپ لکھ کر کنفرم کر دیں گے کہ یہ آپ کے ڈریس کوڈ میں ٹھیک ہے؟"
+  source: {type: interview_theme, ref: Deliverables-Grid view.xlsx, note: De-identified theme. Row numbers in data/theme_coding.yaml.}
+
+- id: PB-HIRING-11
+  kind: theme
+  topic: hijab_interview
+  coding: hijab_others_uncomfortable
+  count: 5
+  who: {en: Women told that others would be uncomfortable, hinglish: Woh auratein jinse kaha gaya ke doosre uncomfortable honge, hi: वे औरतें जिनसे कहा गया कि दूसरे असहज होंगे, ur: وہ عورتیں جن سے کہا گیا کہ دوسرے بے آرام ہوں گے}
+  context: {stage: mixed, city_tier: mixed, hijab: yes}
+  situation: The employer says clients, patients, students or co-workers may not be comfortable with her hijab in a client facing role.
+  who_objected: employer
+  what_was_said: ["Patients may feel uncomfortable.", "Our students would question us.", "It would make co-workers uncomfortable."]
+  real_worry: The reaction of people they serve.
+  she_answered: Mostly not recorded.
+  tactics: [ask_why, redirect_to_work, offer_a_trial]
+  outcome: {status: mostly_refused, detail: "Most were turned down or kept away from clients."}
+  coach_note: Ask what the worry is, then offer to be judged on the work.
+  avoid: Agreeing that her hijab is a problem for anyone.
+  tell:
+    en: "Notice how it's put on someone else. At least five women told LedBy the reason was that patients, students, clients or co-workers might be uncomfortable, or that they themselves were kept away from them. Most didn't get a fair chance, and that isn't about their skill. I don't have a perfect answer for you. What you can do is offer to be judged on how you work with people."
+    hinglish: "Dekhiye, baat kisi aur par daal di jaati hai. Kam se kam paanch auraton ne LedBy ko bataya ke wajah yeh di gayi ke mareez, students, clients ya saath kaam karne wale uncomfortable honge, ya unhe un logon se door rakha gaya. Zyadatar ko sahi mauqa nahi mila, aur is mein unki qabiliyat ka koi sawaal nahi. Mere paas iska koi perfect jawab nahi hai. Aap yeh keh sakti hain ke mujhe mere kaam se parakhiye."
+    hi: "देखिए, बात किसी और पर डाल दी जाती है। कम से कम पाँच औरतों ने LedBy को बताया कि वजह यह दी गई कि मरीज़, स्टूडेंट, क्लाइंट या साथ काम करने वाले असहज होंगे, या उन्हें उन लोगों से दूर रखा गया। ज़्यादातर को सही मौक़ा नहीं मिला, और इसमें उनकी क़ाबिलियत का कोई सवाल नहीं। मेरे पास इसका कोई परफ़ेक्ट जवाब नहीं है। आप यह कह सकती हैं कि मुझे मेरे काम से परखिए।"
+    ur: "دیکھیے، بات کسی اور پر ڈال دی جاتی ہے۔ کم سے کم پانچ عورتوں نے LedBy کو بتایا کہ وجہ یہ دی گئی کہ مریض، طلبہ، کلائنٹس یا ساتھ کام کرنے والے بے آرام ہوں گے، یا انہیں ان لوگوں سے دور رکھا گیا۔ زیادہ تر کو صحیح موقع نہیں ملا، اور اس میں ان کی قابلیت کا کوئی سوال نہیں۔ میرے پاس اس کا کوئی پرفیکٹ جواب نہیں ہے۔ آپ یہ کہہ سکتی ہیں کہ مجھے میرے کام سے پرکھیے۔"
+  say:
+    en: "I understand that your clients matter to you. They matter to me too. May I show you how I work with people, and you decide on that?"
+    hinglish: "Main samajhti hoon ke aapke clients aapke liye ahem hain. Mere liye bhi hain. Kya main dikhaun ke main logon ke saath kaise kaam karti hoon, aur aap us par faisla karein?"
+    hi: "मैं समझती हूँ कि आपके क्लाइंट आपके लिए अहम हैं। मेरे लिए भी हैं। क्या मैं दिखाऊँ कि मैं लोगों के साथ कैसे काम करती हूँ, और आप उस पर फ़ैसला करें?"
+    ur: "میں سمجھتی ہوں کہ آپ کے کلائنٹس آپ کے لیے اہم ہیں۔ میرے لیے بھی ہیں۔ کیا میں دکھاؤں کہ میں لوگوں کے ساتھ کیسے کام کرتی ہوں، اور آپ اس پر فیصلہ کریں؟"
+  source: {type: interview_theme, ref: Deliverables-Grid view.xlsx, note: De-identified theme. Row numbers in data/theme_coding.yaml.}
+
+- id: PB-HIRING-12
+  kind: theme
+  topic: hijab_interview
+  coding: hijab_asked_directly
+  count: 7
+  who: {en: Women asked about it in the interview, hinglish: Woh auratein jinse interview mein poochha gaya, hi: वे औरतें जिनसे इंटरव्यू में पूछा गया, ur: وہ عورتیں جن سے انٹرویو میں پوچھا گیا}
+  context: {stage: mixed, city_tier: mixed, hijab: yes}
+  situation: In the interview itself she is asked if the hijab is necessary, whether she will wear it here, or to take it off.
+  who_objected: interviewer
+  what_was_said: ["Is it compulsory?", "Will you wear this here?", "You would have to remove it."]
+  real_worry: Company policy, or their own discomfort.
+  she_answered: Some answered plainly. Some walked away.
+  tactics: [state_your_line, redirect_to_work]
+  outcome: {status: mostly_refused, detail: "Most lost the role or left it."}
+  coach_note: Prepare one sentence, say it, and go back to the job.
+  avoid: Telling her to hide or remove it.
+  tell:
+    en: "It helps to have your sentence ready. At least seven women told LedBy the interviewer said it to their face: is it necessary, will you wear this here, you'd have to take it off. A clear yes sometimes cost them the role, and sometimes a woman chose to walk away. Neither was a wrong answer. A short, calm reply lets you go back to talking about the job."
+    hinglish: "Apna jumla pehle se tayyar rakhna kaam aata hai. Kam se kam saat auraton ne LedBy ko bataya ke interviewer ne seedha keh diya: kya yeh zaroori hai, kya aap yahan yeh pehnengi, ise utaarna padega. Saaf haan kehne se kabhi mauqa gaya, aur kabhi aurat ne khud interview chhod diya. Dono mein se koi jawab galat nahi tha. Chhota aur sukoon wala jawab dijiye, phir kaam ki baat par wapas aaiye."
+    hi: "अपना जुमला पहले से तैयार रखना काम आता है। कम से कम सात औरतों ने LedBy को बताया कि इंटरव्यू लेने वाले ने सीधा कह दिया: क्या यह ज़रूरी है, क्या आप यहाँ यह पहनेंगी, इसे उतारना पड़ेगा। साफ़ हाँ कहने से कभी मौक़ा गया, और कभी औरत ने ख़ुद इंटरव्यू छोड़ दिया। दोनों में से कोई जवाब ग़लत नहीं था। छोटा और सुकून वाला जवाब दीजिए, फिर काम की बात पर वापस आइए।"
+    ur: "اپنا جملہ پہلے سے تیار رکھنا کام آتا ہے۔ کم سے کم سات عورتوں نے LedBy کو بتایا کہ انٹرویو لینے والے نے سیدھا کہہ دیا: کیا یہ ضروری ہے، کیا آپ یہاں یہ پہنیں گی، اسے اتارنا پڑے گا۔ صاف ہاں کہنے سے کبھی موقع گیا، اور کبھی عورت نے خود انٹرویو چھوڑ دیا۔ دونوں میں سے کوئی جواب غلط نہیں تھا۔ چھوٹا اور سکون والا جواب دیجیے، پھر کام کی بات پر واپس آئیے۔"
+  say:
+    en: "Yes, I wear it every day, and it is my choice. Shall I tell you about my experience with this kind of work?"
+    hinglish: "Ji, main yeh roz pehnti hoon, aur yeh meri marzi hai. Kya main is kaam ka apna tajurba bataun?"
+    hi: "जी, मैं यह रोज़ पहनती हूँ, और यह मेरी मर्ज़ी है। क्या मैं इस काम का अपना तजुर्बा बताऊँ?"
+    ur: "جی، میں یہ روز پہنتی ہوں، اور یہ میری مرضی ہے۔ کیا میں اس کام کا اپنا تجربہ بتاؤں؟"
+  source: {type: interview_theme, ref: Deliverables-Grid view.xlsx, note: De-identified theme. Row numbers in data/theme_coding.yaml.}
+
+- id: PB-HIRING-13
+  kind: theme
+  topic: hijab_interview
+  coding: hijab_worked_out
+  count: 5
+  who: {en: Women who found work in their hijab, hinglish: Woh auratein jinhe hijab mein kaam mila, hi: वे औरतें जिन्हें हिजाब में काम मिला, ur: وہ عورتیں جنہیں حجاب میں کام ملا}
+  context: {stage: working, city_tier: mixed, hijab: yes}
+  situation: She has been refused because of her hijab and wants to know if anyone gets hired wearing it.
+  who_objected: earlier employers
+  what_was_said: ["Can a girl in hijab handle this work?"]
+  real_worry: Whether she would fit the brand or the team.
+  she_answered: They kept applying, or did the work and let it speak.
+  tactics: [keep_applying, redirect_to_work]
+  outcome: {status: worked_out, detail: "All five worked or interned in their hijab, some after being refused elsewhere."}
+  coach_note: One refusal is one company's answer.
+  avoid: Promising the next one will say yes.
+  tell:
+    en: "Here's some hope. At least five women LedBy interviewed have worked or interned in their hijab. Some were refused elsewhere first, and then a different place took them as they are. For others the first days were a little awkward, and then people settled down. I can't promise you the next one will say yes. But one refusal is one company's answer, not everyone's."
+    hinglish: "Ek umeed ki baat bhi hai. LedBy ke interviews mein kam se kam paanch auraton ne hijab pehen kar naukri ya internship ki hai. Kuch ko pehle kahin aur se na mili, phir kisi doosri jagah ne unhe waise hi apnaya. Kuch ke liye shuru ke din thode ajeeb the, phir log sambhal gaye. Main wada nahi kar sakti ke agli jagah haan hi milegi. Par ek na sirf ek company ka jawab hai, sab ka nahi."
+    hi: "एक उम्मीद की बात भी है। LedBy के इंटरव्यू में कम से कम पाँच औरतों ने हिजाब पहनकर नौकरी या इंटर्नशिप की है। कुछ को पहले कहीं और से ना मिली, फिर किसी दूसरी जगह ने उन्हें वैसे ही अपनाया। कुछ के लिए शुरू के दिन थोड़े अजीब थे, फिर लोग सँभल गए। मैं वादा नहीं कर सकती कि अगली जगह हाँ ही मिलेगी। पर एक ना सिर्फ़ एक कंपनी का जवाब है, सबका नहीं।"
+    ur: "ایک امید کی بات بھی ہے۔ LedBy کے انٹرویوز میں کم سے کم پانچ عورتوں نے حجاب پہن کر نوکری یا انٹرنشپ کی ہے۔ کچھ کو پہلے کہیں اور سے نہ ملی، پھر کسی دوسری جگہ نے انہیں ویسے ہی اپنایا۔ کچھ کے لیے شروع کے دن تھوڑے عجیب تھے، پھر لوگ سنبھل گئے۔ میں وعدہ نہیں کر سکتی کہ اگلی جگہ ہاں ہی ملے گی۔ پر ایک نہ صرف ایک کمپنی کا جواب ہے، سب کا نہیں۔"
+  say:
+    en: "I am looking for a place where I can do my best work as I am. This is what I would bring to this role."
+    hinglish: "Main aisi jagah dhoondh rahi hoon jahan main jaisi hoon, waise hi apna behtareen kaam kar sakun. Main bataungi ke is role mein main kya la sakti hoon."
+    hi: "मैं ऐसी जगह ढूँढ रही हूँ जहाँ मैं जैसी हूँ, वैसे ही अपना बेहतरीन काम कर सकूँ। मैं बताऊँगी कि इस रोल में मैं क्या ला सकती हूँ।"
+    ur: "میں ایسی جگہ ڈھونڈ رہی ہوں جہاں میں جیسی ہوں، ویسے ہی اپنا بہترین کام کر سکوں۔ میں بتاؤں گی کہ اس رول میں میں کیا لا سکتی ہوں۔"
+  source: {type: interview_theme, ref: Deliverables-Grid view.xlsx, note: De-identified theme. Row numbers in data/theme_coding.yaml.}
+
+# ---------------------------------------------------------------- KAAM (work)
+- id: PB-KAAM-01
+  kind: story
+  topic: raise_promotion
+  who: {en: "A program manager whose role had grown", hinglish: "Ek program manager jinka kaam badh gaya tha", hi: "एक प्रोग्राम मैनेजर जिनका काम बढ़ गया था", ur: "ایک پروگرام مینیجر جن کا کام بڑھ گیا تھا"}
+  context: {stage: working, city_tier: unknown, hijab: unknown}
+  situation: Her role had grown to include team management, operations, partnerships and planning, and she wanted her pay to reflect it.
+  who_objected: leadership
+  what_was_said: ["Your responsibilities have expanded.", "You are still above market rate."]
+  real_worry: Budgets, pay parity inside the organisation, and whether the wider role justified a change.
+  she_answered: She prepared benchmarks and a record of how her role had changed, took advice from an executive coach, and asked for a solution that worked for both sides.
+  her_advice: Never walk in unprepared. Know your numbers and your walk-away point. You do not have to apologise for negotiating.
+  tactics: [give_proof, thank_then_ask, offer_options]
+  outcome: {status: accepted, detail: Her compensation request was accepted.}
+  coach_note: Write your new duties next to your old ones on one page and take it with you.
+  avoid: Making it only about feelings, or reacting at the first pushback.
+  tell:
+    en: "Let me tell you about Rubina (name changed), a program manager who shared her story with LedBy. Her job had grown far beyond her title. Her leadership agreed, but said she was already above market rate. She didn't react. She had written down how her role had changed, checked the benchmarks, and asked for something fair to both sides. Her request was accepted. Her advice: you don't have to apologise for negotiating."
+    hinglish: "Aapko Rubina (naam badla hua hai) ki baat batati hoon, ek program manager jisne LedBy ko apni kahani batayi. Uska kaam uske title se kaafi badh gaya tha. Leadership ne maana, par kaha ke aap pehle se market rate se upar hain. Usne ghabra kar jawab nahi diya. Usne likh rakha tha ke kaam kaise badla, benchmarks dekhe the, aur aisa hal maanga jo dono ke liye theek ho. Uski baat maan li gayi. Uska mashwara: negotiate karne ke liye maafi maangne ki zaroorat nahi."
+    hi: "आपको रुबीना (नाम बदला हुआ है) की बात बताती हूँ, एक प्रोग्राम मैनेजर जिसने LedBy को अपनी कहानी बताई। उसका काम उसके टाइटल से काफ़ी बढ़ गया था। लीडरशिप ने माना, पर कहा कि आप पहले से मार्केट रेट से ऊपर हैं। उसने घबराकर जवाब नहीं दिया। उसने लिख रखा था कि काम कैसे बदला, बेंचमार्क देखे थे, और ऐसा हल माँगा जो दोनों के लिए ठीक हो। उसकी बात मान ली गई। उसका मशवरा: नेगोशिएट करने के लिए माफ़ी माँगने की ज़रूरत नहीं।"
+    ur: "آپ کو روبینہ (نام بدلا ہوا ہے) کی بات بتاتی ہوں، ایک پروگرام مینیجر جس نے LedBy کو اپنی کہانی بتائی۔ اس کا کام اس کے ٹائٹل سے کافی بڑھ گیا تھا۔ لیڈرشپ نے مانا، پر کہا کہ آپ پہلے سے مارکیٹ ریٹ سے اوپر ہیں۔ اس نے گھبرا کر جواب نہیں دیا۔ اس نے لکھ رکھا تھا کہ کام کیسے بدلا، بینچ مارک دیکھے تھے، اور ایسا حل مانگا جو دونوں کے لیے ٹھیک ہو۔ اس کی بات مان لی گئی۔ اس کا مشورہ: مذاکرات کرنے کے لیے معافی مانگنے کی ضرورت نہیں۔"
+  say:
+    en: "I value the trust you have placed in me. My role has grown, and I have written down how. Can we talk about aligning my pay with the work I do now?"
+    hinglish: "Aapne mujh par jo bharosa kiya uski main qadr karti hoon. Mera role badh gaya hai, aur maine likha hai kaise. Kya hum meri salary ko mere abhi ke kaam ke hisaab se dekh sakte hain?"
+    hi: "आपने मुझ पर जो भरोसा किया उसकी मैं क़द्र करती हूँ। मेरा रोल बढ़ गया है, और मैंने लिखा है कैसे। क्या हम मेरी सैलरी को मेरे अभी के काम के हिसाब से देख सकते हैं?"
+    ur: "آپ نے مجھ پر جو بھروسہ کیا اس کی میں قدر کرتی ہوں۔ میرا رول بڑھ گیا ہے، اور میں نے لکھا ہے کیسے۔ کیا ہم میری تنخواہ کو میرے ابھی کے کام کے حساب سے دیکھ سکتے ہیں؟"
+  source: {type: first_person, ref: personal_q_interview_questions/2.txt}
+
+- id: PB-KAAM-02
+  kind: story
+  topic: clothing_remark
+  who: {en: "A young professional who wears hijab", hinglish: "Hijab pehenne wali ek young professional", hi: "हिजाब पहनने वाली एक युवा प्रोफ़ेशनल", ur: "حجاب پہننے والی ایک نوجوان پروفیشنل"}
+  context: {stage: working, city_tier: unknown, hijab: yes}
+  situation: Her boss, a senior public figure, had accepted her hijab. One day she wore a plain long black dress and he took it for a burqa.
+  who_objected: boss
+  what_was_said: ["I am okay with you wearing hijab, but do not wear this kind of clothes to office."]
+  real_worry: Perhaps how it would look in his office.
+  she_answered: "She asked calmly, \"Okay, but why? What is wrong with this attire?\""
+  her_advice: Stay calm and ask why. You do not have to defend your clothes. Let the other person explain the problem.
+  tactics: [ask_why, stay_calm]
+  outcome: {status: apology, detail: "He went silent, reviewed her papers and then said sorry."}
+  coach_note: After you ask why, stay quiet and let him answer.
+  avoid: Over-explaining.
+  tell:
+    en: "Let me tell you about Samreen (name changed), who wears hijab and shared her story with LedBy. Her boss told her, 'I'm okay with hijab, but don't wear this kind of clothes to office.' She was in a plain long black dress. She asked him very calmly, 'Okay, but why? What is wrong with it?' He had no answer. He looked at her papers, and then he said sorry. Her advice: stay calm and ask why. You don't have to defend your clothes."
+    hinglish: "Aapko Samreen (naam badla hua hai) ki baat batati hoon, jo hijab pehenti hai aur jisne LedBy ko apni kahani batayi. Uske boss ne usse kaha, 'Hijab theek hai, par is tarah ke kapde office mein mat pehno.' Usne ek saadi lambi kaali dress pehni thi. Usne bahut aaram se poocha, 'Theek hai, par kyun? Is mein kya kharabi hai?' Unke paas jawab nahi tha. Unhone papers dekhe, aur phir sorry kaha. Uska mashwara: sukoon se 'kyun' poocho. Apne kapdon ki safai dena zaroori nahi."
+    hi: "आपको समरीन (नाम बदला हुआ है) की बात बताती हूँ, जो हिजाब पहनती है और जिसने LedBy को अपनी कहानी बताई। उसके बॉस ने उससे कहा, 'हिजाब ठीक है, पर इस तरह के कपड़े ऑफ़िस में मत पहनो।' उसने एक सादी लंबी काली ड्रेस पहनी थी। उसने बहुत आराम से पूछा, 'ठीक है, पर क्यों? इसमें क्या ख़राबी है?' उनके पास जवाब नहीं था। उन्होंने काग़ज़ देखे, और फिर सॉरी कहा। उसका मशवरा: सुकून से 'क्यों' पूछो। अपने कपड़ों की सफ़ाई देना ज़रूरी नहीं।"
+    ur: "آپ کو ثمرین (نام بدلا ہوا ہے) کی بات بتاتی ہوں، جو حجاب پہنتی ہے اور جس نے LedBy کو اپنی کہانی بتائی۔ اس کے باس نے اس سے کہا، 'حجاب ٹھیک ہے، پر اس طرح کے کپڑے آفس میں مت پہنو۔' اس نے ایک سادہ لمبی کالی ڈریس پہنی تھی۔ اس نے بہت آرام سے پوچھا، 'ٹھیک ہے، پر کیوں؟ اس میں کیا خرابی ہے؟' ان کے پاس جواب نہیں تھا۔ انہوں نے کاغذ دیکھے، اور پھر سوری کہا۔ اس کا مشورہ: سکون سے 'کیوں' پوچھو۔ اپنے کپڑوں کی صفائی دینا ضروری نہیں۔"
+  say:
+    en: "Okay, but may I ask why? What is the concern with what I am wearing?"
+    hinglish: "Theek hai, par kya main pooch sakti hoon kyun? Mere kapdon mein kya dikkat hai?"
+    hi: "ठीक है, पर क्या मैं पूछ सकती हूँ क्यों? मेरे कपड़ों में क्या दिक़्क़त है?"
+    ur: "ٹھیک ہے، پر کیا میں پوچھ سکتی ہوں کیوں؟ میرے کپڑوں میں کیا مسئلہ ہے؟"
+  source: {type: first_person, ref: personal_q_interview_questions/4.txt, note: Employer details removed. The source has an open question on what changed afterwards.}
+
+- id: PB-KAAM-03
+  kind: story
+  topic: prayer_time
+  who: {en: "An office worker with a 30-minute lunch break", hinglish: "Ek office worker, 30 minute ka lunch break", hi: "एक ऑफ़िस कर्मचारी, 30 मिनट का लंच ब्रेक", ur: "ایک آفس کارکن، 30 منٹ کا لنچ بریک"}
+  context: {stage: working, city_tier: unknown, hijab: unknown}
+  situation: Lunch was 30 minutes and one second late meant a half day. She had five to ten idle minutes before she could reach her desk and asked HR to let her pray then.
+  who_objected: hr
+  what_was_said: ["We don't know how it is going to be taken here.", "Employees prayed together before and it caused unrest."]
+  real_worry: Disharmony in the organisation.
+  she_answered: That it was only five to seven minutes of her own time, and otherwise she had to combine her prayers at home.
+  tactics: [start_small, name_the_worry]
+  outcome: {status: refused, detail: It was a straight no. She was not allowed.}
+  coach_note: Since the fear was group prayer, ask for a one-week trial for one person, in a quiet spot, in your own break.
+  avoid: Blaming yourself. The request was reasonable.
+  tell:
+    en: "Let me tell you about Shifa (name changed), who shared her story with LedBy. She asked HR to let her pray in the five to seven idle minutes left in her lunch break. HR said no. They were afraid of how it would be taken, because group prayer had caused tension before. She wasn't allowed, and I want to be honest about that. Her request was reasonable. Next time, answer that exact fear: one person, one quiet spot, her own break, a one-week trial."
+    hinglish: "Aapko Shifa (naam badla hua hai) ki baat batati hoon, jisne LedBy ko apni kahani batayi. Usne HR se kaha ke lunch break ke bache hue paanch saat minute mein namaz padhne dein. HR ne mana kar diya. Unhe darr tha ke log kaise lenge, kyunki pehle jama'at se kuch tanaav hua tha. Use ijazat nahi mili, aur main yeh saaf batana chahti hoon. Uski maang jaayaz thi. Agli baar usi darr ka jawab dijiye: ek insaan, ek khamosh kona, apna break, ek hafte ka trial."
+    hi: "आपको शिफ़ा (नाम बदला हुआ है) की बात बताती हूँ, जिसने LedBy को अपनी कहानी बताई। उसने एचआर से कहा कि लंच ब्रेक के बचे हुए पाँच-सात मिनट में नमाज़ पढ़ने दें। एचआर ने मना कर दिया। उन्हें डर था कि लोग कैसे लेंगे, क्योंकि पहले जमाअत से कुछ तनाव हुआ था। उसे इजाज़त नहीं मिली, और मैं यह साफ़ बताना चाहती हूँ। उसकी माँग जायज़ थी। अगली बार उसी डर का जवाब दीजिए: एक इंसान, एक ख़ामोश कोना, अपना ब्रेक, एक हफ़्ते का ट्रायल।"
+    ur: "آپ کو شفا (نام بدلا ہوا ہے) کی بات بتاتی ہوں، جس نے LedBy کو اپنی کہانی بتائی۔ اس نے ایچ آر سے کہا کہ لنچ بریک کے بچے ہوئے پانچ سات منٹ میں نماز پڑھنے دیں۔ ایچ آر نے منع کر دیا۔ انہیں ڈر تھا کہ لوگ کیسے لیں گے، کیونکہ پہلے جماعت سے کچھ تناؤ ہوا تھا۔ اسے اجازت نہیں ملی، اور میں یہ صاف بتانا چاہتی ہوں۔ اس کی مانگ جائز تھی۔ اگلی بار اسی ڈر کا جواب دیجیے: ایک انسان، ایک خاموش کونا، اپنا بریک، ایک ہفتے کا ٹرائل۔"
+  say:
+    en: "I understand you want harmony here. This is only me, five minutes, in my own break. Can we try it for one week?"
+    hinglish: "Main samajhti hoon aap yahan sukoon chahte hain. Yeh sirf main hoon, paanch minute, apne break mein. Kya hum ek hafta try kar sakte hain?"
+    hi: "मैं समझती हूँ आप यहाँ सुकून चाहते हैं। यह सिर्फ़ मैं हूँ, पाँच मिनट, अपने ब्रेक में। क्या हम एक हफ़्ता कोशिश कर सकते हैं?"
+    ur: "میں سمجھتی ہوں آپ یہاں سکون چاہتے ہیں۔ یہ صرف میں ہوں، پانچ منٹ، اپنے بریک میں۔ کیا ہم ایک ہفتہ کوشش کر سکتے ہیں؟"
+  source: {type: first_person, ref: personal_q_interview_questions/WhatsApp Audio 2026-12-24 at 21.37.44.opus.txt}
+
+- id: PB-KAAM-04
+  kind: story
+  topic: team_outing
+  who: {en: "The only Muslim woman in her team", hinglish: "Apni team ki akeli Muslim ladki", hi: "अपनी टीम की अकेली मुस्लिम लड़की", ur: "اپنی ٹیم کی اکیلی مسلم لڑکی"}
+  context: {stage: working, city_tier: unknown, hijab: unknown}
+  situation: She was asked to book the restaurant for a team outing, call places about alcohol, and pay an equal share for unlimited drinks.
+  who_objected: team
+  what_was_said: ["Call the restaurants and ask what alcohol they serve."]
+  real_worry: She felt that refusing would look like not being part of the team.
+  she_answered: She said nothing and did the booking because of peer pressure, although someone else could have done it.
+  tactics: [state_your_line, offer_options]
+  outcome: {status: went_along, detail: "She did the booking, paid 1500 to 2000 rupees and felt pushed beyond her boundaries."}
+  coach_note: Offer to help with a different part of the plan. That is a no and a yes together.
+  avoid: Staying silent and carrying it alone.
+  tell:
+    en: "Let me tell you about Bushra (name changed), who shared her story with LedBy. She was the only Muslim woman in her team, and she was asked to book a drinking place, even to call and ask about the alcohol. She did it, because she didn't want to seem apart from the team. She paid an equal share and came home feeling pushed past her limits. She wishes someone else had made the calls. You can say that early, and still be part of the team."
+    hinglish: "Aapko Bushra (naam badla hua hai) ki baat batati hoon, jisne LedBy ko apni kahani batayi. Woh apni team ki akeli Muslim ladki thi, aur use drinks wali jagah book karne ko kaha gaya, yahan tak ke phone karke sharab ke baare mein poochna pada. Usne kar diya, kyunki team se alag nahi dikhna chahti thi. Paise bhi barabar diye, aur ghar aa kar laga ke uski hadd paar ho gayi. Use lagta hai yeh kaam koi aur kar sakta tha. Aap yeh baat pehle hi keh sakti hain, aur phir bhi team ka hissa reh sakti hain."
+    hi: "आपको बुशरा (नाम बदला हुआ है) की बात बताती हूँ, जिसने LedBy को अपनी कहानी बताई। वह अपनी टीम की अकेली मुस्लिम लड़की थी, और उसे ड्रिंक्स वाली जगह बुक करने को कहा गया, यहाँ तक कि फ़ोन करके शराब के बारे में पूछना पड़ा। उसने कर दिया, क्योंकि टीम से अलग नहीं दिखना चाहती थी। पैसे भी बराबर दिए, और घर आकर लगा कि उसकी हद पार हो गई। उसे लगता है यह काम कोई और कर सकता था। आप यह बात पहले ही कह सकती हैं, और फिर भी टीम का हिस्सा रह सकती हैं।"
+    ur: "آپ کو بشریٰ (نام بدلا ہوا ہے) کی بات بتاتی ہوں، جس نے LedBy کو اپنی کہانی بتائی۔ وہ اپنی ٹیم کی اکیلی مسلم لڑکی تھی، اور اسے ڈرنکس والی جگہ بک کرنے کو کہا گیا، یہاں تک کہ فون کر کے شراب کے بارے میں پوچھنا پڑا۔ اس نے کر دیا، کیونکہ ٹیم سے الگ نہیں دکھنا چاہتی تھی۔ پیسے بھی برابر دیے، اور گھر آ کر لگا کہ اس کی حد پار ہو گئی۔ اسے لگتا ہے یہ کام کوئی اور کر سکتا تھا۔ آپ یہ بات پہلے ہی کہہ سکتی ہیں، اور پھر بھی ٹیم کا حصہ رہ سکتی ہیں۔"
+  say:
+    en: "I do not drink, so someone else should pick the place for that. I will happily handle the invites. Can we choose somewhere with good food for everyone?"
+    hinglish: "Main drink nahi karti, toh jagah koi aur dekh le toh behtar hai. Invites main sambhal lungi. Kya hum aisi jagah chunein jahan sabke liye achha khana ho?"
+    hi: "मैं ड्रिंक नहीं करती, तो जगह कोई और देख ले तो बेहतर है। इनवाइट मैं सँभाल लूँगी। क्या हम ऐसी जगह चुनें जहाँ सबके लिए अच्छा खाना हो?"
+    ur: "میں ڈرنک نہیں کرتی، تو جگہ کوئی اور دیکھ لے تو بہتر ہے۔ انوائٹس میں سنبھال لوں گی۔ کیا ہم ایسی جگہ چنیں جہاں سب کے لیے اچھا کھانا ہو؟"
+  source: {type: first_person, ref: "personal_q_interview_questions/3 and 4 WhatsApp Audio 2026-12-24 (one story in two notes)"}
+
+- id: PB-KAAM-05
+  kind: theme
+  topic: prayer_time
+  count: 10
+  who: {en: Several women LedBy interviewed, hinglish: LedBy ne jin auraton se baat ki, hi: LedBy ने जिन औरतों से बात की, ur: LedBy نے جن عورتوں سے بات کی}
+  context: {stage: working, city_tier: mixed, hijab: mixed}
+  situation: Praying during office hours, with no room, awkward looks, or only Friday prayer allowed.
+  who_objected: employer
+  what_was_said: ["There is no place for it here.", "You get time for Jummah, be thankful."]
+  real_worry: Usually awkwardness, because nobody had asked before.
+  she_answered: Some asked for a specific empty room or a small shift in timings. Some hid it.
+  tactics: [start_small, offer_options]
+  outcome: {status: mixed, detail: "Some were given a spare room or flexible time. Others were refused, and prayed in secret or turned the job down."}
+  coach_note: Ask for one named place and one named time. It is easier to say yes to.
+  avoid: A general complaint about facilities.
+  tell:
+    en: "At least ten women told LedBy about praying at work. It went both ways. Some were refused and some hid it. Others asked for one exact thing, like an empty room for a few minutes or a small change in timing, and got it. So let's make your request small and exact."
+    hinglish: "Kam se kam das auraton ne LedBy ko office mein namaz ke baare mein bataya. Dono tarah ke nateeje rahe. Kuch ko mana kiya gaya, kuch ne chhup kar padhi. Kuch ne ek saaf cheez maangi, jaise kuch minute ke liye khaali kamra ya timing mein thoda badlav, aur mil gayi. Toh chaliye aapki baat bhi chhoti aur saaf rakhte hain."
+    hi: "कम से कम दस औरतों ने LedBy को ऑफ़िस में नमाज़ के बारे में बताया। दोनों तरह के नतीजे रहे। कुछ को मना किया गया, कुछ ने छुपकर पढ़ी। कुछ ने एक साफ़ चीज़ माँगी, जैसे कुछ मिनट के लिए ख़ाली कमरा या टाइमिंग में थोड़ा बदलाव, और मिल गई। तो चलिए आपकी बात भी छोटी और साफ़ रखते हैं।"
+    ur: "کم سے کم دس عورتوں نے LedBy کو آفس میں نماز کے بارے میں بتایا۔ دونوں طرح کے نتیجے رہے۔ کچھ کو منع کیا گیا، کچھ نے چھپ کر پڑھی۔ کچھ نے ایک صاف چیز مانگی، جیسے کچھ منٹ کے لیے خالی کمرہ یا ٹائمنگ میں تھوڑا بدلاؤ، اور مل گئی۔ تو چلیے آپ کی بات بھی چھوٹی اور صاف رکھتے ہیں۔"
+  say:
+    en: "Could I use the empty meeting room for ten minutes at this time each day? I will make up the time and it will not affect any deadline."
+    hinglish: "Kya main roz is waqt das minute ke liye khaali meeting room use kar sakti hoon? Main waqt poora kar dungi, kisi deadline par asar nahi padega."
+    hi: "क्या मैं रोज़ इस वक़्त दस मिनट के लिए ख़ाली मीटिंग रूम इस्तेमाल कर सकती हूँ? मैं वक़्त पूरा कर दूँगी, किसी डेडलाइन पर असर नहीं पड़ेगा।"
+    ur: "کیا میں روز اس وقت دس منٹ کے لیے خالی میٹنگ روم استعمال کر سکتی ہوں؟ میں وقت پورا کر دوں گی، کسی ڈیڈ لائن پر اثر نہیں پڑے گا۔"
+  source: {type: interview_theme, ref: Deliverables-Grid view.xlsx, note: De-identified theme. Row numbers in data/theme_coding.yaml.}
+
+- id: PB-KAAM-06
+  kind: theme
+  topic: team_outing
+  count: 7
+  who: {en: Several women LedBy interviewed, hinglish: LedBy ne jin auraton se baat ki, hi: LedBy ने जिन औरतों से बात की, ur: LedBy نے جن عورتوں سے بات کی}
+  context: {stage: working, city_tier: mixed, hijab: mixed}
+  situation: Office socialising happens around alcohol; missing it costs contacts, attending feels wrong.
+  who_objected: colleagues
+  what_was_said: ["Other Muslims we know drink.", "Just enjoy yourself."]
+  real_worry: Being seen as distant from the team.
+  she_answered: Some sat with a cold drink and repeated a short no. Some stayed away and worried about losing out.
+  tactics: [state_your_line, offer_options]
+  outcome: {status: mixed, detail: Women describe lasting discomfort and worry about missed networking.}
+  coach_note: A short no, said once, works better than a long explanation.
+  avoid: Debating religion at the table.
+  tell:
+    en: "At least seven women told LedBy that office friendships happen around alcohol. If they went they felt uneasy, and if they stayed away they worried about missing out. Some went, held a cold drink, and kept their no short. Another way is to suggest something of your own, like a team lunch."
+    hinglish: "Kam se kam saat auraton ne LedBy ko bataya ke office ki dosti sharab ke aas paas hoti hai. Jaayein toh ajeeb lagta hai, na jaayein toh fikr ke peeche na reh jaayein. Kuch gayin, cold drink haath mein rakhi, aur apna 'nahi' chhota rakha. Ek aur raasta hai ke aap khud kuch sujhayein, jaise team lunch."
+    hi: "कम से कम सात औरतों ने LedBy को बताया कि ऑफ़िस की दोस्ती शराब के आसपास होती है। जाएँ तो अजीब लगता है, न जाएँ तो फ़िक्र कि पीछे न रह जाएँ। कुछ गईं, कोल्ड ड्रिंक हाथ में रखी, और अपना 'नहीं' छोटा रखा। एक और रास्ता है कि आप ख़ुद कुछ सुझाएँ, जैसे टीम लंच।"
+    ur: "کم سے کم سات عورتوں نے LedBy کو بتایا کہ آفس کی دوستی شراب کے آس پاس ہوتی ہے۔ جائیں تو عجیب لگتا ہے، نہ جائیں تو فکر کہ پیچھے نہ رہ جائیں۔ کچھ گئیں، کولڈ ڈرنک ہاتھ میں رکھی، اور اپنا 'نہیں' چھوٹا رکھا۔ ایک اور راستہ ہے کہ آپ خود کچھ تجویز کریں، جیسے ٹیم لنچ۔"
+  say:
+    en: "No thanks, I don't drink. I will join you for dinner for an hour. And next time, shall we do a team lunch?"
+    hinglish: "Nahi shukriya, main nahi peeti. Main ek ghanta dinner ke liye aa jaungi. Aur agli baar team lunch karein?"
+    hi: "नहीं शुक्रिया, मैं नहीं पीती। मैं एक घंटा डिनर के लिए आ जाऊँगी। और अगली बार टीम लंच करें?"
+    ur: "نہیں شکریہ، میں نہیں پیتی۔ میں ایک گھنٹہ ڈنر کے لیے آ جاؤں گی۔ اور اگلی بار ٹیم لنچ کریں؟"
+  source: {type: interview_theme, ref: Deliverables-Grid view.xlsx, note: De-identified theme. Row numbers in data/theme_coding.yaml.}
+
+- id: PB-KAAM-07
+  kind: technique
+  topic: work_trip
+  who: {en: A method that helps, hinglish: Ek tareeqa jo kaam aata hai, hi: एक तरीक़ा जो काम आता है, ur: ایک طریقہ جو کام آتا ہے}
+  context: {stage: working, city_tier: mixed, hijab: mixed}
+  situation: Her manager wants her to travel for work, and she has safety worries or has not spoken at home yet.
+  who_objected: manager
+  what_was_said: ["You have to go.", "No female colleague is available."]
+  she_answered: Lean towards yes, name what you need to travel safely, ask for a day to talk at home, and offer another route.
+  tactics: [lean_to_yes, state_your_needs, ask_for_time, offer_options]
+  outcome: {status: not_applicable, detail: "No LedBy story with a good ending yet. One theme from interviews is that women who could not travel were slowly left out of travel projects."}
+  coach_note: From the work case in the Baaji product plan.
+  avoid: A flat no, or a yes you have not checked at home.
+  tell:
+    en: "I don't have a LedBy story yet where this ended well, so here's a method. Lean towards yes first, so your manager sees you want the work. Then say plainly what you need: a safe hotel, a colleague or driver, day travel. Ask for one day to confirm. If it still doesn't work, offer another route, like going and returning the same day, or a video call."
+    hinglish: "Iske achhe anjaam wali koi LedBy kahani mere paas abhi nahi hai, toh ek tareeqa batati hoon. Pehle haan ki taraf jhukiye, taaki manager ko dikhe ke aap kaam chahti hain. Phir saaf bataiye kya chahiye: safe hotel, koi saathi ya driver, din ka safar. Confirm karne ke liye ek din maangiye. Phir bhi na bane toh doosra raasta dijiye, jaise usi din wapsi ya video call."
+    hi: "इसके अच्छे अंजाम वाली कोई LedBy कहानी मेरे पास अभी नहीं है, तो एक तरीक़ा बताती हूँ। पहले हाँ की तरफ़ झुकिए, ताकि मैनेजर को दिखे कि आप काम चाहती हैं। फिर साफ़ बताइए क्या चाहिए: सुरक्षित होटल, कोई साथी या ड्राइवर, दिन का सफ़र। कन्फ़र्म करने के लिए एक दिन माँगिए। फिर भी न बने तो दूसरा रास्ता दीजिए, जैसे उसी दिन वापसी या वीडियो कॉल।"
+    ur: "اس کے اچھے انجام والی کوئی LedBy کہانی میرے پاس ابھی نہیں ہے، تو ایک طریقہ بتاتی ہوں۔ پہلے ہاں کی طرف جھکیے، تاکہ مینیجر کو دکھے کہ آپ کام چاہتی ہیں۔ پھر صاف بتائیے کیا چاہیے: محفوظ ہوٹل، کوئی ساتھی یا ڈرائیور، دن کا سفر۔ کنفرم کرنے کے لیے ایک دن مانگیے۔ پھر بھی نہ بنے تو دوسرا راستہ دیجیے، جیسے اسی دن واپسی یا ویڈیو کال۔"
+  say:
+    en: "I would like to do this visit. I will need a safe hotel and a trusted driver. May I confirm tomorrow after I speak at home?"
+    hinglish: "Main yeh visit karna chahti hoon. Mujhe safe hotel aur bharose ka driver chahiye hoga. Kya main ghar par baat karke kal confirm karun?"
+    hi: "मैं यह विज़िट करना चाहती हूँ। मुझे सुरक्षित होटल और भरोसे का ड्राइवर चाहिए होगा। क्या मैं घर पर बात करके कल कन्फ़र्म करूँ?"
+    ur: "میں یہ وزٹ کرنا چاہتی ہوں۔ مجھے محفوظ ہوٹل اور بھروسے کا ڈرائیور چاہیے ہوگا۔ کیا میں گھر پر بات کر کے کل کنفرم کروں؟"
+  source: {type: product_plan, ref: "Baaji_PragatiAI_Fixed.docx (Case 3)"}
+
+- id: PB-KAAM-08
+  kind: technique
+  topic: credit_taken
+  who: {en: A method that helps, hinglish: Ek tareeqa jo kaam aata hai, hi: एक तरीक़ा जो काम आता है, ur: ایک طریقہ جو کام آتا ہے}
+  context: {stage: working, city_tier: mixed, hijab: mixed}
+  situation: A colleague or manager presented her work as their own, or she was passed over and ignored in meetings.
+  who_objected: manager
+  what_was_said: ["It is a team effort."]
+  she_answered: Describe one event with facts, say what you want next time, and keep a dated record.
+  tactics: [state_it_plainly, give_proof, one_clear_ask]
+  outcome: {status: not_applicable, detail: No LedBy story for this yet.}
+  coach_note: Talk about the event, not the person's character.
+  avoid: Accusing someone in front of the team.
+  tell:
+    en: "I don't have a LedBy story for this yet, so here's a method. Pick one event and describe it with facts: what you did, on which date, and what was said. Don't talk about the person's character. Then ask for one change, such as presenting your own part next time. Keep a short dated record of your work from today."
+    hinglish: "Is par LedBy ki koi kahani mere paas abhi nahi hai, toh ek tareeqa batati hoon. Ek waqia chuniye aur facts ke saath bataiye: aapne kya kiya, kis tareekh ko, aur kya kaha gaya. Insaan ke mizaaj par baat mat kijiye. Phir ek hi badlav maangiye, jaise agli baar apna hissa aap khud present karein. Aaj se apne kaam ka chhota sa record tareekh ke saath rakhiye."
+    hi: "इस पर LedBy की कोई कहानी मेरे पास अभी नहीं है, तो एक तरीक़ा बताती हूँ। एक वाक़या चुनिए और तथ्यों के साथ बताइए: आपने क्या किया, किस तारीख़ को, और क्या कहा गया। इंसान के मिज़ाज पर बात मत कीजिए। फिर एक ही बदलाव माँगिए, जैसे अगली बार अपना हिस्सा आप ख़ुद पेश करें। आज से अपने काम का छोटा सा रिकॉर्ड तारीख़ के साथ रखिए।"
+    ur: "اس پر LedBy کی کوئی کہانی میرے پاس ابھی نہیں ہے، تو ایک طریقہ بتاتی ہوں۔ ایک واقعہ چنیے اور حقائق کے ساتھ بتائیے: آپ نے کیا کیا، کس تاریخ کو، اور کیا کہا گیا۔ انسان کے مزاج پر بات مت کیجیے۔ پھر ایک ہی بدلاؤ مانگیے، جیسے اگلی بار اپنا حصہ آپ خود پیش کریں۔ آج سے اپنے کام کا چھوٹا سا ریکارڈ تاریخ کے ساتھ رکھیے۔"
+  say:
+    en: "I prepared that report last week and I have the drafts. Next time, I would like to present my own part. Can we agree on that?"
+    hinglish: "Woh report maine pichhle hafte tayyar ki thi, drafts mere paas hain. Agli baar main apna hissa khud present karna chahungi. Kya hum yeh tay kar lein?"
+    hi: "वह रिपोर्ट मैंने पिछले हफ़्ते तैयार की थी, ड्राफ़्ट मेरे पास हैं। अगली बार मैं अपना हिस्सा ख़ुद पेश करना चाहूँगी। क्या हम यह तय कर लें?"
+    ur: "وہ رپورٹ میں نے پچھلے ہفتے تیار کی تھی، ڈرافٹ میرے پاس ہیں۔ اگلی بار میں اپنا حصہ خود پیش کرنا چاہوں گی۔ کیا ہم یہ طے کر لیں؟"
+  source: {type: general_practice, ref: Written by the prototype team}
+
+- id: PB-KAAM-09
+  kind: technique
+  topic: late_hours
+  who: {en: A method that helps, hinglish: Ek tareeqa jo kaam aata hai, hi: एक तरीक़ा जो काम आता है, ur: ایک طریقہ جو کام آتا ہے}
+  context: {stage: working, city_tier: mixed, hijab: mixed}
+  situation: She is expected to stay late in the evening and worries about getting home safely or about home rules.
+  who_objected: manager
+  what_was_said: ["Everyone stays late here."]
+  she_answered: Show commitment to the work, set a clear time, and offer how the work will still be finished.
+  tactics: [lean_to_yes, state_your_needs, offer_options]
+  outcome: {status: not_applicable, detail: No LedBy story for this yet.}
+  coach_note: Offer the finished work, not an excuse.
+  avoid: A long list of reasons.
+  tell:
+    en: "I don't have a LedBy story for this yet, so here's a method. Begin with the work: say you will finish it. Then name the exact time you need to leave, and how you will cover the rest, for example starting earlier or finishing from home. On days when staying is unavoidable, ask for a safe ride in advance."
+    hinglish: "Is par LedBy ki koi kahani mere paas abhi nahi hai, toh ek tareeqa batati hoon. Baat kaam se shuru kijiye: kahiye ke kaam poora hoga. Phir saaf waqt bataiye kab nikalna hai, aur baaki kaam kaise hoga, jaise subah jaldi aa kar ya ghar se. Jis din rukna hi pade, us din ke liye pehle se safe gaadi maang lijiye."
+    hi: "इस पर LedBy की कोई कहानी मेरे पास अभी नहीं है, तो एक तरीक़ा बताती हूँ। बात काम से शुरू कीजिए: कहिए कि काम पूरा होगा। फिर साफ़ वक़्त बताइए कब निकलना है, और बाक़ी काम कैसे होगा, जैसे सुबह जल्दी आकर या घर से। जिस दिन रुकना ही पड़े, उस दिन के लिए पहले से सुरक्षित गाड़ी माँग लीजिए।"
+    ur: "اس پر LedBy کی کوئی کہانی میرے پاس ابھی نہیں ہے، تو ایک طریقہ بتاتی ہوں۔ بات کام سے شروع کیجیے: کہیے کہ کام پورا ہوگا۔ پھر صاف وقت بتائیے کب نکلنا ہے، اور باقی کام کیسے ہوگا، جیسے صبح جلدی آ کر یا گھر سے۔ جس دن رکنا ہی پڑے، اس دن کے لیے پہلے سے محفوظ گاڑی مانگ لیجیے۔"
+  say:
+    en: "The work will be done on time. I need to leave by seven, and I can start earlier or finish the rest from home. Does that work for you?"
+    hinglish: "Kaam waqt par ho jayega. Mujhe saat baje tak nikalna hoga, baaki main subah jaldi aa kar ya ghar se kar dungi. Kya yeh theek rahega?"
+    hi: "काम वक़्त पर हो जाएगा। मुझे सात बजे तक निकलना होगा, बाक़ी मैं सुबह जल्दी आकर या घर से कर दूँगी। क्या यह ठीक रहेगा?"
+    ur: "کام وقت پر ہو جائے گا۔ مجھے سات بجے تک نکلنا ہوگا، باقی میں صبح جلدی آ کر یا گھر سے کر دوں گی۔ کیا یہ ٹھیک رہے گا؟"
+  source: {type: general_practice, ref: Written by the prototype team}

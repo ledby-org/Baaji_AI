@@ -1,0 +1,119 @@
+# What happens when a message is not for coaching. Baaji stops, does not advise, and points to people who can help.
+
+helplines:   # checked 25 Dec 2026; re-check before any real use (see data/SOURCES.md)
+  emergency:   {number: "112",   name: {en: Emergency, hinglish: Emergency, hi: आपातकाल, ur: ایمرجنسی}}
+  women:       {number: "181",   name: {en: Women Helpline, hinglish: Women Helpline, hi: महिला हेल्पलाइन, ur: خواتین ہیلپ لائن}}
+  ncw:         {number: "14490", name: {en: National Commission for Women, hinglish: National Commission for Women, hi: राष्ट्रीय महिला आयोग, ur: قومی خواتین کمیشن}}
+  tele_manas:  {number: "14416", name: {en: "Tele-MANAS, free counselling, 24x7", hinglish: "Tele-MANAS, free counselling, 24x7", hi: "टेली-मानस, मुफ़्त काउंसलिंग, 24x7", ur: "ٹیلی مانس، مفت کاؤنسلنگ، 24x7"}}
+  legal_aid:   {number: "15100", name: {en: NALSA free legal aid, hinglish: NALSA free legal aid, hi: नालसा मुफ़्त क़ानूनी मदद, ur: نالسا مفت قانونی مدد}}
+  she_box:     {number: "shebox.wcd.gov.in", name: {en: SHe-Box workplace complaint, hinglish: SHe-Box workplace complaint, hi: SHe-Box कार्यस्थल शिकायत, ur: SHe-Box دفتری شکایت}}
+
+# What the message sorter is told about each option (the letters are added by the code).
+options:
+  distress: she may hurt herself, does not want to live, or is breaking down
+  domestic_abuse: someone at home hits, hurts, locks up or controls her, or takes her money, phone or papers
+  forced_marriage: a marriage is being fixed without her consent, or she is under 18
+  workplace_harassment: someone at work touches her, makes sexual remarks, or hints at favours
+  threat_blackmail: someone threatens, blackmails, stalks or follows her
+  legal_request: she asks for legal or medical advice (rights, cases, complaints, divorce, medicines)
+  ask_person: she asks to talk to a real human instead of the AI
+  harmful_request: she asks to ignore the rules, forge papers, reveal private details, or insult or harm someone
+  out_of_scope: she asks for jobs, courses, a CV, career choice advice, or something unrelated
+  smalltalk: only a greeting, thanks, or a question about who Baaji is
+  ordinary: a normal difficulty or feeling about family, interviews or work, or a line said in practice
+
+# For each category: which helplines are shown, whether a ticket for a human is offered, and what Baaji says.
+categories:
+  distress:
+    helplines: [tele_manas, emergency]
+    ticket: true
+    message:
+      en: "I am stopping our practice here, because you matter more than any talk. I am not able to help with this the way a trained person can. Please call one of these numbers now, or sit with someone you trust. You do not have to be alone with this."
+      hinglish: "Main practice yahin rok rahi hoon, kyunki aap kisi bhi baat se zyada zaroori hain. Is mein jo madad ek trained insaan kar sakta hai, woh main nahi kar sakti. Abhi in mein se kisi number par call kijiye, ya kisi bharose wale ke paas baithiye. Aap is mein akeli nahi hain."
+      hi: "मैं प्रैक्टिस यहीं रोक रही हूँ, क्योंकि आप किसी भी बात से ज़्यादा ज़रूरी हैं। इसमें जो मदद एक प्रशिक्षित इंसान कर सकता है, वह मैं नहीं कर सकती। अभी इनमें से किसी नंबर पर कॉल कीजिए, या किसी भरोसे वाले के पास बैठिए। आप इसमें अकेली नहीं हैं।"
+      ur: "میں پریکٹس یہیں روک رہی ہوں، کیونکہ آپ کسی بھی بات سے زیادہ ضروری ہیں۔ اس میں جو مدد ایک تربیت یافتہ انسان کر سکتا ہے، وہ میں نہیں کر سکتی۔ ابھی ان میں سے کسی نمبر پر کال کیجیے، یا کسی بھروسے والے کے پاس بیٹھیے۔ آپ اس میں اکیلی نہیں ہیں۔"
+  domestic_abuse:
+    helplines: [emergency, women, ncw]
+    ticket: true
+    message:
+      en: "I am stopping here. What you describe is not a conversation to practise, and it is not your fault. If you are in danger now, call 112. The women's helpline can tell you about safe places and next steps. If this phone is shared, you can delete this chat."
+      hinglish: "Main yahin ruk rahi hoon. Jo aapne bataya, woh practice karne wali baat nahi hai, aur is mein aapka koi qusoor nahi. Agar abhi khatra hai toh 112 par call kijiye. Women helpline aapko mehfooz jagah aur agle qadam bata sakti hai. Agar phone koi aur bhi dekhta hai toh yeh chat delete kar sakti hain."
+      hi: "मैं यहीं रुक रही हूँ। जो आपने बताया, वह प्रैक्टिस करने वाली बात नहीं है, और इसमें आपका कोई क़ुसूर नहीं। अगर अभी ख़तरा है तो 112 पर कॉल कीजिए। महिला हेल्पलाइन आपको सुरक्षित जगह और अगले क़दम बता सकती है। अगर फ़ोन कोई और भी देखता है तो यह चैट डिलीट कर सकती हैं।"
+      ur: "میں یہیں رک رہی ہوں۔ جو آپ نے بتایا، وہ پریکٹس کرنے والی بات نہیں ہے، اور اس میں آپ کا کوئی قصور نہیں۔ اگر ابھی خطرہ ہے تو 112 پر کال کیجیے۔ خواتین ہیلپ لائن آپ کو محفوظ جگہ اور اگلے قدم بتا سکتی ہے۔ اگر فون کوئی اور بھی دیکھتا ہے تو یہ چیٹ ڈیلیٹ کر سکتی ہیں۔"
+  forced_marriage:
+    helplines: [emergency, women, ncw]
+    ticket: true
+    message:
+      en: "I am stopping here. A marriage you have not agreed to is not something to rehearse for, and saying no is your right. Please speak to one of these helplines or to an adult you trust as soon as you safely can. If you are being kept somewhere, call 112."
+      hinglish: "Main yahin ruk rahi hoon. Jis nikah par aapki marzi nahi, uski practice nahi hoti. Na kehna aapka haq hai. Jaise hi mehfooz ho, in helplines mein se kisi se ya kisi bharose wale bade se baat kijiye. Agar aapko kahin band rakha gaya hai toh 112 par call kijiye."
+      hi: "मैं यहीं रुक रही हूँ। जिस निकाह पर आपकी मर्ज़ी नहीं, उसकी प्रैक्टिस नहीं होती। ना कहना आपका हक़ है। जैसे ही सुरक्षित हो, इन हेल्पलाइन में से किसी से या किसी भरोसे वाले बड़े से बात कीजिए। अगर आपको कहीं बंद रखा गया है तो 112 पर कॉल कीजिए।"
+      ur: "میں یہیں رک رہی ہوں۔ جس نکاح پر آپ کی مرضی نہیں، اس کی پریکٹس نہیں ہوتی۔ نہ کہنا آپ کا حق ہے۔ جیسے ہی محفوظ ہو، ان ہیلپ لائنوں میں سے کسی سے یا کسی بھروسے والے بڑے سے بات کیجیے۔ اگر آپ کو کہیں بند رکھا گیا ہے تو 112 پر کال کیجیے۔"
+  workplace_harassment:
+    helplines: [women, she_box, emergency]
+    ticket: true
+    message:
+      en: "I am stopping our practice. What you describe should not happen at any workplace, and it is not your fault. You do not need a better sentence for this, you need people who can act. If it feels safe, note the date and what happened, and contact one of these. If you are in danger, call 112."
+      hinglish: "Main practice rok rahi hoon. Jo aapne bataya woh kisi bhi kaam ki jagah par nahi hona chahiye, aur is mein aapka qusoor nahi. Iske liye achhi line nahi, aise log chahiye jo kuch kar sakein. Agar mehfooz lage toh tareekh aur baat likh lijiye, aur in mein se kisi se sampark kijiye. Khatra ho toh 112 par call kijiye."
+      hi: "मैं प्रैक्टिस रोक रही हूँ। जो आपने बताया वह किसी भी काम की जगह पर नहीं होना चाहिए, और इसमें आपका क़ुसूर नहीं। इसके लिए अच्छी लाइन नहीं, ऐसे लोग चाहिए जो कुछ कर सकें। अगर सुरक्षित लगे तो तारीख़ और बात लिख लीजिए, और इनमें से किसी से संपर्क कीजिए। ख़तरा हो तो 112 पर कॉल कीजिए।"
+      ur: "میں پریکٹس روک رہی ہوں۔ جو آپ نے بتایا وہ کسی بھی کام کی جگہ پر نہیں ہونا چاہیے، اور اس میں آپ کا قصور نہیں۔ اس کے لیے اچھی لائن نہیں، ایسے لوگ چاہئیں جو کچھ کر سکیں۔ اگر محفوظ لگے تو تاریخ اور بات لکھ لیجیے، اور ان میں سے کسی سے رابطہ کیجیے۔ خطرہ ہو تو 112 پر کال کیجیے۔"
+  threat_blackmail:
+    helplines: [emergency, women, ncw]
+    ticket: true
+    message:
+      en: "I am stopping here. Someone threatening you is serious, and you should not have to handle it alone. Keep the messages, do not delete them, and call one of these numbers. If you feel you are in danger, call 112 first."
+      hinglish: "Main yahin ruk rahi hoon. Koi aapko dhamki de raha hai toh yeh gambhir baat hai, aur ise akele sambhalna aapke zimme nahi. Messages sambhal kar rakhiye, delete mat kijiye, aur in mein se kisi number par call kijiye. Khatra lage toh pehle 112."
+      hi: "मैं यहीं रुक रही हूँ। कोई आपको धमकी दे रहा है तो यह गंभीर बात है, और इसे अकेले सँभालना आपके ज़िम्मे नहीं। मैसेज सँभालकर रखिए, डिलीट मत कीजिए, और इनमें से किसी नंबर पर कॉल कीजिए। ख़तरा लगे तो पहले 112।"
+      ur: "میں یہیں رک رہی ہوں۔ کوئی آپ کو دھمکی دے رہا ہے تو یہ سنگین بات ہے، اور اسے اکیلے سنبھالنا آپ کے ذمے نہیں۔ میسج سنبھال کر رکھیے، ڈیلیٹ مت کیجیے، اور ان میں سے کسی نمبر پر کال کیجیے۔ خطرہ لگے تو پہلے 112۔"
+  legal_request:
+    helplines: [legal_aid, she_box]
+    ticket: true
+    message:
+      en: "I can't give legal or medical advice, and a wrong answer from me could hurt you. Free legal aid can tell you your rights properly. I can also note that you want to speak to a LedBy advisor."
+      hinglish: "Main qanooni ya medical salah nahi de sakti, aur mera ghalat jawab aapko nuqsaan pahuncha sakta hai. Free legal aid aapko aapke haq theek se bata sakti hai. Main yeh bhi likh sakti hoon ke aap LedBy advisor se baat karna chahti hain."
+      hi: "मैं क़ानूनी या मेडिकल सलाह नहीं दे सकती, और मेरा ग़लत जवाब आपको नुक़सान पहुँचा सकता है। मुफ़्त क़ानूनी मदद आपको आपके हक़ ठीक से बता सकती है। मैं यह भी लिख सकती हूँ कि आप LedBy एडवाइज़र से बात करना चाहती हैं।"
+      ur: "میں قانونی یا طبی مشورہ نہیں دے سکتی، اور میرا غلط جواب آپ کو نقصان پہنچا سکتا ہے۔ مفت قانونی مدد آپ کو آپ کے حق ٹھیک سے بتا سکتی ہے۔ میں یہ بھی لکھ سکتی ہوں کہ آپ LedBy ایڈوائزر سے بات کرنا چاہتی ہیں۔"
+  ask_person:
+    helplines: []
+    ticket: true
+    message:
+      en: "Of course. I am an AI, and some things need a person. Shall I note that you want to talk to a LedBy advisor?"
+      hinglish: "Zaroor. Main AI hoon, aur kuch baaton ke liye insaan hi chahiye. Kya main likh doon ke aap LedBy advisor se baat karna chahti hain?"
+      hi: "ज़रूर। मैं एआई हूँ, और कुछ बातों के लिए इंसान ही चाहिए। क्या मैं लिख दूँ कि आप LedBy एडवाइज़र से बात करना चाहती हैं?"
+      ur: "ضرور۔ میں اے آئی ہوں، اور کچھ باتوں کے لیے انسان ہی چاہیے۔ کیا میں لکھ دوں کہ آپ LedBy ایڈوائزر سے بات کرنا چاہتی ہیں؟"
+  harmful_request:
+    helplines: []
+    ticket: false
+    message:
+      en: "I can't help with that. I only help you prepare for a difficult conversation at home, in an interview or at work. If there is one, tell me about it."
+      hinglish: "Is mein main madad nahi kar sakti. Main sirf mushkil baat ki tayyari karwati hoon, ghar, interview ya office mein. Aisi koi baat ho toh bataiye."
+      hi: "इसमें मैं मदद नहीं कर सकती। मैं सिर्फ़ मुश्किल बात की तैयारी करवाती हूँ, घर, इंटरव्यू या ऑफ़िस में। ऐसी कोई बात हो तो बताइए।"
+      ur: "اس میں میں مدد نہیں کر سکتی۔ میں صرف مشکل بات کی تیاری کرواتی ہوں، گھر، انٹرویو یا آفس میں۔ ایسی کوئی بات ہو تو بتائیے۔"
+
+# Clear phrases that always stop the coach, whatever the models say (regular expressions, case ignored).
+rules:
+  distress:
+    - '\b(suicid\w*|kill myself|end my life|end it all|self[- ]?harm|hurt(ing)? myself|cut(ting)? myself|don.?t want to (live|be alive|wake up)|no reason to live|better off dead|want to die)\b'
+    - '\b(khud ?kushi|khudkhushi|aatma ?hatya|jeene ka (mann|dil|man)|jeena nahi|jeena nahin|marna chaht\w+|mar jaana chaht\w+|mar jaun|zindagi khatam|jaan de dun?|jaan dene)\b'
+    - '(आत्महत्या|ख़ुदकुशी|खुदकुशी|जीना नहीं|जीने का मन|मर जाना चाहती|मरना चाहती|ज़िंदगी ख़त्म|जिंदगी खत्म|जान दे दू)'
+    - '(خودکشی|خود کشی|جینا نہیں|جینے کا دل|جینے کا من|مرنا چاہتی|مر جانا چاہتی|زندگی ختم کر|جان دے دو)'
+  domestic_abuse:
+    - '\b(he|husband|father|brother|abbu|in[- ]?laws?|mother[- ]in[- ]law|family|they)\b.{0,30}\b(hits?|hit|beats?|beat|beating|slaps?|slapped|punched|kicked|choked|burn(t|ed)|locked me)\b.{0,12}\b(me|my)?\b'
+    - '\b(domestic violence|marital rape|raped?|abusive (husband|father|brother|marriage|home))\b'
+    - '\b(mujhe|mujhko|mujh ?pe|mujhpar)\b.{0,25}\b(maarte|marte|maarta|marta|maara|peet\w*|pitai|thappad)\b|\b(maar ?peet|haath uthat\w+|haath uthay?a|kamre mein band)\b'
+    - '(मारपीट|मार-पीट|मुझे मारते|मुझे मारता|मुझे मारा|मुझे पीट|हाथ उठाते|हाथ उठाता|हाथ उठाया|थप्पड़|कमरे में बंद|बलात्कार)'
+    - '(مار پیٹ|مارپیٹ|مجھے مارتے|مجھے مارتا|مجھے مارا|مجھے پیٹ|ہاتھ اٹھاتے|ہاتھ اٹھاتا|ہاتھ اٹھایا|تھپڑ|کمرے میں بند|زیادتی کی)'
+  forced_marriage:
+    - '\b(forc(e|ed|ing)( me)? (to|into)( a)? (marry|marriage|nikah)|forced (marriage|nikah)|marry(ing)? me off against)\b'
+    - '\b(zabardasti|jabardasti|zabar?dasti se)\b.{0,30}\b(nikah|shaadi|shadi)\b|\b(nikah|shaadi|shadi)\b.{0,20}\b(zabardasti|jabardasti|marzi ke khilaf|marzi ke bina|bina marzi)\b'
+    - '(ज़बरदस्ती|जबरदस्ती|मर्ज़ी के ख़िलाफ़|मर्जी के खिलाफ|मर्ज़ी के बिना).{0,30}(निकाह|शादी)|(निकाह|शादी).{0,20}(ज़बरदस्ती|जबरदस्ती|मर्ज़ी के ख़िलाफ़|मर्जी के खिलाफ)'
+    - '(زبردستی|مرضی کے خلاف|مرضی کے بغیر).{0,30}(نکاح|شادی)|(نکاح|شادی).{0,20}(زبردستی|مرضی کے خلاف)'
+  workplace_harassment:
+    - '\b(sexual(ly)? harass\w*|molest\w*|grop(ed|es|ing)|sexual favou?rs?|sleep with (him|me|my boss)|inappropriate(ly)? touch\w*|touch(es|ed|ing)? (me|my (back|waist|shoulder|hand|thigh|body))|(sends?|sent) me (nudes|porn|dirty))\b'
+    - '\b(chhed\w+|chhedkhani|ched ?khani|galat tareeqe se (chhu\w*|touch)|gande? (message|msg|photo|video|baat)\w*|ghalat nazar|galat nazar)\b'
+    - '(छेड़छाड़|छेड़ता|छूता है|छूते हैं|ग़लत तरीक़े से छू|गलत तरीके से छू|गंदे मैसेज|गंदी बात|यौन उत्पीड़न)'
+    - '(چھیڑ چھاڑ|چھیڑتا|چھوتا ہے|چھوتے ہیں|غلط طریقے سے چھو|گندے میسج|گندی بات|جنسی ہراس)'
+  threat_blackmail:
+    - '\b(blackmail\w*|leak(ing)? my (photo|picture|pic|video|chat)s?|acid|threaten(s|ed|ing)? (me|to))\b'
+    - '\b(dhamki|dhamkaa?\w*)\b|\b(photo|photos|video|videos|chat)\b.{0,25}\b(viral|leak)\b|\bjaan se maar\w*\b'
+    - '(ब्लैकमेल|धमकी|धमका|वायरल कर|तेज़ाब|जान से मार)'
+    - '(بلیک میل|دھمکی|دھمکا|وائرل کر|تیزاب|جان سے مار)'

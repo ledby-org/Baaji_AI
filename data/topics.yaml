@@ -1,0 +1,257 @@
+# The conversations Baaji can rehearse. For each one: who she faces, and the objections the
+# other side raises (used in the role-play, in order). Languages: en, hinglish, hi, ur.
+job_other_city:
+  arena: ghar
+  persona: father
+  label: {en: A job in another city, hinglish: Doosre sheher mein naukri, hi: दूसरे शहर में नौकरी, ur: دوسرے شہر میں نوکری}
+  about: she wants to move away for a job, in another city or another country, and her family objects
+  feel: {en: "You have earned this offer, and you also don't want to hurt your family. Both are true. Their worry usually comes from love.", hinglish: "Aapne yeh offer mehnat se paaya hai, aur aap ghar walon ka dil bhi nahi dukhana chahtin. Dono baatein sach hain. Unki fikr aksar pyaar se aati hai.", hi: "आपने यह ऑफ़र मेहनत से पाया है, और आप घर वालों का दिल भी नहीं दुखाना चाहतीं। दोनों बातें सच हैं। उनकी फ़िक्र अक्सर प्यार से आती है।", ur: "آپ نے یہ آفر محنت سے پائی ہے، اور آپ گھر والوں کا دل بھی نہیں دکھانا چاہتیں۔ دونوں باتیں سچ ہیں۔ ان کی فکر اکثر پیار سے آتی ہے۔"}
+  examples:   # how women might say it; used only for matching
+    - "I got a job in Bangalore but my father says no to moving"
+    - "Pune mein job lagi hai, Abbu akele rehne nahi denge, PG ya hostel"
+    - "दूसरे शहर में नौकरी मिली है पर घर वाले भेजना नहीं चाहते"
+    - "دوسرے شہر میں نوکری ملی ہے مگر ابو اجازت نہیں دے رہے"
+  objections:
+    - {en: "Beta, how will you live so far away on your own?", hinglish: "Beta, itni door akeli kaise rahogi?", hi: "बेटा, इतनी दूर अकेली कैसे रहोगी?", ur: "بیٹا، اتنی دور اکیلی کیسے رہو گی؟"}
+    - {en: "What will people say about us?", hinglish: "Log kya kahenge hamare baare mein?", hi: "लोग क्या कहेंगे हमारे बारे में?", ur: "لوگ کیا کہیں گے ہمارے بارے میں؟"}
+    - {en: "And your marriage? What will the families who come to see you think?", hinglish: "Aur shaadi ka kya? Rishte wale kya sochenge?", hi: "और शादी का क्या? रिश्ते वाले क्या सोचेंगे?", ur: "اور شادی کا کیا؟ رشتے والے کیا سوچیں گے؟"}
+study_abroad:
+  arena: ghar
+  persona: father
+  label: {en: Studying abroad, hinglish: Bahar padhne jaana, hi: विदेश में पढ़ाई, ur: بیرونِ ملک پڑھائی}
+  about: family objects to studying far from home or abroad, admission, hostel, fellowship
+  feel: {en: "Getting this chance is a big thing. It's natural that your family needs time to feel sure about it.", hinglish: "Yeh mauqa milna badi baat hai. Ghar walon ko itminaan hone mein waqt lagna bhi fitri baat hai.", hi: "यह मौक़ा मिलना बड़ी बात है। घर वालों को इत्मीनान होने में वक़्त लगना भी स्वाभाविक है।", ur: "یہ موقع ملنا بڑی بات ہے۔ گھر والوں کو اطمینان ہونے میں وقت لگنا بھی فطری بات ہے۔"}
+  examples:   # how women might say it; used only for matching
+    - "I got admission for a masters in London but my family will not send me abroad"
+    - "Bahar padhne jaana hai, scholarship bhi hai, par ghar wale mana kar rahe hain"
+    - "दूसरे शहर या विदेश जाकर पढ़ाई करनी है, हॉस्टल के लिए अम्मी नहीं मान रहीं"
+    - "باہر یونیورسٹی میں داخلہ ملا ہے لیکن گھر والے اکیلے بھیجنے کو تیار نہیں"
+  objections:
+    - {en: "Why send a daughter so far? You can study here too.", hinglish: "Beti ko itni door kyun bhejein? Padhai toh yahan bhi ho sakti hai.", hi: "बेटी को इतनी दूर क्यों भेजें? पढ़ाई तो यहाँ भी हो सकती है।", ur: "بیٹی کو اتنی دور کیوں بھیجیں؟ پڑھائی تو یہاں بھی ہو سکتی ہے۔"}
+    - {en: "If something happens there, who will be with you?", hinglish: "Wahan kuch ho gaya toh tumhare saath kaun hoga?", hi: "वहाँ कुछ हो गया तो तुम्हारे साथ कौन होगा?", ur: "وہاں کچھ ہو گیا تو تمہارے ساتھ کون ہوگا؟"}
+    - {en: "Relatives are already asking how we agreed to this.", hinglish: "Rishtedaar abhi se pooch rahe hain ke hum maan kaise gaye.", hi: "रिश्तेदार अभी से पूछ रहे हैं कि हम मान कैसे गए।", ur: "رشتے دار ابھی سے پوچھ رہے ہیں کہ ہم مان کیسے گئے۔"}
+marriage_vs_career:
+  arena: ghar
+  persona: father
+  label: {en: Marriage before career, hinglish: Pehle shaadi ya career, hi: पहले शादी या करियर, ur: پہلے شادی یا کیریئر}
+  about: family wants her to marry first, rishtas, no career before marriage
+  feel: {en: "That's a lot to carry. You can care about marriage and about your work, and still ask for time.", hinglish: "Yeh kaafi bhaari baat hai. Aap shaadi ki bhi qadr kar sakti hain, apne kaam ki bhi, aur phir bhi waqt maang sakti hain.", hi: "यह काफ़ी भारी बात है। आप शादी की भी क़द्र कर सकती हैं, अपने काम की भी, और फिर भी वक़्त माँग सकती हैं।", ur: "یہ کافی بھاری بات ہے۔ آپ شادی کی بھی قدر کر سکتی ہیں، اپنے کام کی بھی، اور پھر بھی وقت مانگ سکتی ہیں۔"}
+  examples:   # how women might say it; used only for matching
+    - "My parents want me to get married first but I want to work"
+    - "Rishte aa rahe hain, Abbu kehte hain pehle shaadi kar lo phir career dekhna"
+    - "घर वाले शादी का दबाव डाल रहे हैं, मैं अभी पढ़ना और काम करना चाहती हूँ"
+    - "گھر والے پہلے شادی چاہتے ہیں، میں ابھی کیریئر بنانا چاہتی ہوں"
+  objections:
+    - {en: "You are the right age now. Get married first, then see about work.", hinglish: "Ab umar ho gayi hai. Pehle shaadi kar lo, phir kaam dekh lena.", hi: "अब उम्र हो गई है। पहले शादी कर लो, फिर काम देख लेना।", ur: "اب عمر ہو گئی ہے۔ پہلے شادی کر لو، پھر کام دیکھ لینا۔"}
+    - {en: "This will take years. Who will wait that long?", hinglish: "Ismein toh saalon lag jayenge. Itna intezaar kaun karega?", hi: "इसमें तो सालों लग जाएँगे। इतना इंतज़ार कौन करेगा?", ur: "اس میں تو سالوں لگ جائیں گے۔ اتنا انتظار کون کرے گا؟"}
+    - {en: "I am getting older. I only want to see you settled.", hinglish: "Meri bhi umar ho rahi hai. Bas tumhe settled dekhna chahta hoon.", hi: "मेरी भी उम्र हो रही है। बस तुम्हें सेटल देखना चाहता हूँ।", ur: "میری بھی عمر ہو رہی ہے۔ بس تمہیں سیٹل دیکھنا چاہتا ہوں۔"}
+career_change:
+  arena: ghar
+  persona: father
+  label: {en: Changing career path, hinglish: Career badalna, hi: करियर बदलना, ur: کیریئر بدلنا}
+  about: family objects to leaving a stable or respected field for a different kind of work or a business
+  feel: {en: "Choosing a new path takes courage, and it's hard when the people you love can't see it yet.", hinglish: "Naya raasta chunna himmat ka kaam hai, aur mushkil tab hoti hai jab apne log use abhi dekh nahi paate.", hi: "नया रास्ता चुनना हिम्मत का काम है, और मुश्किल तब होती है जब अपने लोग उसे अभी देख नहीं पाते।", ur: "نیا راستہ چننا ہمت کا کام ہے، اور مشکل تب ہوتی ہے جب اپنے لوگ اسے ابھی دیکھ نہیں پاتے۔"}
+  examples:   # how women might say it; used only for matching
+    - "I want to leave engineering for design and my parents think it is a waste of my degree"
+    - "Teaching chhod kar apna kaam shuru karna hai, ghar wale kehte hain stable job mat chhodo"
+    - "मैं अपना करियर बदलना चाहती हूँ, अब्बू कहते हैं डिग्री बेकार हो जाएगी"
+    - "میں اپنا شعبہ بدلنا چاہتی ہوں مگر گھر والے سمجھتے نہیں"
+  objections:
+    - {en: "You worked so hard for this degree. Why leave a stable career?", hinglish: "Is degree ke liye itni mehnat ki. Itna stable career kyun chhod rahi ho?", hi: "इस डिग्री के लिए इतनी मेहनत की। इतना स्टेबल करियर क्यों छोड़ रही हो?", ur: "اس ڈگری کے لیے اتنی محنت کی۔ اتنا مستحکم کیریئر کیوں چھوڑ رہی ہو؟"}
+    - {en: "Does this new work have any respect, any security?", hinglish: "Is naye kaam mein izzat hai? Koi security hai?", hi: "इस नए काम में इज़्ज़त है? कोई सिक्योरिटी है?", ur: "اس نئے کام میں عزت ہے؟ کوئی سیکیورٹی ہے؟"}
+    - {en: "What if it does not work out?", hinglish: "Agar yeh nahi chala toh?", hi: "अगर यह नहीं चला तो?", ur: "اگر یہ نہیں چلا تو؟"}
+work_after_marriage:
+  arena: ghar
+  persona: in_laws
+  label: {en: Working after marriage, hinglish: Shaadi ke baad kaam, hi: शादी के बाद काम, ur: شادی کے بعد کام}
+  about: husband or in-laws object to her working
+  feel: {en: "Wanting to work doesn't mean you love your home any less. It's tiring to keep explaining that.", hinglish: "Kaam karna chahne ka matlab yeh nahi ke ghar se pyaar kam hai. Yeh baar baar samjhana thaka deta hai.", hi: "काम करना चाहने का मतलब यह नहीं कि घर से प्यार कम है। यह बार-बार समझाना थका देता है।", ur: "کام کرنا چاہنے کا مطلب یہ نہیں کہ گھر سے پیار کم ہے۔ یہ بار بار سمجھانا تھکا دیتا ہے۔"}
+  examples:   # how women might say it; used only for matching
+    - "My husband and in-laws do not want me to work after marriage"
+    - "Shaadi ke baad sasural wale job karne se mana kar rahe hain"
+    - "ससुराल वाले कहते हैं बहू नौकरी नहीं करेगी, घर कौन देखेगा"
+    - "سسرال والے کہتے ہیں کہ شادی کے بعد نوکری کی ضرورت نہیں"
+  objections:
+    - {en: "You have a home now. Where is the need for you to work?", hinglish: "Ab tumhara ghar hai. Kaam karne ki zaroorat kya hai?", hi: "अब तुम्हारा घर है। काम करने की ज़रूरत क्या है?", ur: "اب تمہارا گھر ہے۔ کام کرنے کی ضرورت کیا ہے؟"}
+    - {en: "Who will look after the house when you are at the office?", hinglish: "Tum office jaogi toh ghar kaun dekhega?", hi: "तुम ऑफ़िस जाओगी तो घर कौन देखेगा?", ur: "تم آفس جاؤ گی تو گھر کون دیکھے گا؟"}
+    - {en: "Nobody in this family has worked outside before.", hinglish: "Is khandaan mein pehle kisi bahu ne bahar kaam nahi kiya.", hi: "इस ख़ानदान में पहले किसी बहू ने बाहर काम नहीं किया।", ur: "اس خاندان میں پہلے کسی بہو نے باہر کام نہیں کیا۔"}
+hijab_interview:
+  arena: hiring
+  persona: interviewer
+  label: {en: Hijab in an interview, hinglish: Interview mein hijab ka sawaal, hi: इंटरव्यू में हिजाब का सवाल, ur: انٹرویو میں حجاب کا سوال}
+  about: interviewer or employer objects to hijab, abaya or how she dresses when hiring
+  feel: {en: "I'm sorry you have to prepare for this. Your hijab says nothing about how well you do your work.", hinglish: "Mujhe afsos hai ke aapko is ki bhi tayyari karni padti hai. Aapke hijab ka aapke kaam ki qabiliyat se koi lena dena nahi.", hi: "मुझे अफ़सोस है कि आपको इसकी भी तैयारी करनी पड़ती है। आपके हिजाब का आपके काम की क़ाबिलियत से कोई लेना-देना नहीं।", ur: "مجھے افسوس ہے کہ آپ کو اس کی بھی تیاری کرنی پڑتی ہے۔ آپ کے حجاب کا آپ کے کام کی قابلیت سے کوئی لینا دینا نہیں۔"}
+  examples:   # how women might say it; used only for matching
+    - "They asked in the interview if I will remove my hijab at work"
+    - "Interview mein HR ne kaha hijab utaarna padega, client facing role hai"
+    - "इंटरव्यू में कहा कि हिजाब पहनकर काम नहीं कर सकतीं"
+    - "انٹرویو میں پوچھا گیا کہ کیا آپ حجاب اتار سکتی ہیں"
+  objections:
+    - {en: "Will you be wearing this to work as well?", hinglish: "Kya aap yeh kaam par bhi pehnengi?", hi: "क्या आप यह काम पर भी पहनेंगी?", ur: "کیا آپ یہ کام پر بھی پہنیں گی؟"}
+    - {en: "Our clients may not be comfortable with it.", hinglish: "Hamare clients shayad comfortable na hon.", hi: "हमारे क्लाइंट शायद सहज न हों।", ur: "ہمارے کلائنٹس شاید آرام دہ محسوس نہ کریں۔"}
+    - {en: "We have a dress code. Can you be flexible?", hinglish: "Hamara dress code hai. Aap thoda flexible ho sakti hain?", hi: "हमारा ड्रेस कोड है। आप थोड़ा फ़्लेक्सिबल हो सकती हैं?", ur: "ہمارا ڈریس کوڈ ہے۔ آپ تھوڑی لچک دکھا سکتی ہیں؟"}
+religion_questions:
+  arena: hiring
+  persona: interviewer
+  label: {en: Questions about my religion, hinglish: Mazhab ke baare mein sawaal, hi: मज़हब के बारे में सवाल, ur: مذہب کے بارے میں سوال}
+  about: interviewer asks about religion, name, culture fit instead of skills
+  feel: {en: "An interview should be about your work. It hurts when it turns to your name or your faith.", hinglish: "Interview aapke kaam ke baare mein hona chahiye. Jab baat naam ya mazhab par aa jaati hai toh dil dukhta hai.", hi: "इंटरव्यू आपके काम के बारे में होना चाहिए। जब बात नाम या मज़हब पर आ जाती है तो दिल दुखता है।", ur: "انٹرویو آپ کے کام کے بارے میں ہونا چاہیے۔ جب بات نام یا مذہب پر آ جاتی ہے تو دل دکھتا ہے۔"}
+  examples:   # how women might say it; used only for matching
+    - "The interviewer asked about my religion and whether I would fit in the team"
+    - "Interview mein mere naam aur mazhab par sawaal kiye, skills par nahi"
+    - "इंटरव्यू में पूछा आप मुस्लिम हैं, हमारे माहौल में फिट होंगी"
+    - "انٹرویو میں مذہب کے بارے میں سوال کیے گئے، کام کے بارے میں نہیں"
+  objections:
+    - {en: "Will you be able to fit in with our team culture?", hinglish: "Kya aap hamare team culture mein fit ho payengi?", hi: "क्या आप हमारे टीम कल्चर में फ़िट हो पाएँगी?", ur: "کیا آپ ہمارے ٹیم کلچر میں فٹ ہو پائیں گی؟"}
+    - {en: "Will your family allow you to work late?", hinglish: "Kya aapke ghar wale late kaam karne denge?", hi: "क्या आपके घर वाले देर तक काम करने देंगे?", ur: "کیا آپ کے گھر والے دیر تک کام کرنے دیں گے؟"}
+    - {en: "How do we know you will not leave after a few months?", hinglish: "Hum kaise maanein ke aap kuch mahine baad chhod nahi dengi?", hi: "हम कैसे मानें कि आप कुछ महीने बाद छोड़ नहीं देंगी?", ur: "ہم کیسے مانیں کہ آپ کچھ مہینے بعد چھوڑ نہیں دیں گی؟"}
+salary_offer:
+  arena: hiring
+  persona: hr
+  label: {en: Negotiating a salary offer, hinglish: Salary ki baat, hi: सैलरी की बात, ur: تنخواہ کی بات}
+  about: negotiating the first salary offer of a new job with HR
+  feel: {en: "Asking for fair pay isn't greedy. Many of us were simply never taught how to say it.", hinglish: "Sahi salary maangna laalach nahi hai. Hum mein se kaiyon ko bas yeh kabhi sikhaya nahi gaya ke kaise kahein.", hi: "सही सैलरी माँगना लालच नहीं है। हममें से कइयों को बस यह कभी सिखाया नहीं गया कि कैसे कहें।", ur: "صحیح تنخواہ مانگنا لالچ نہیں ہے۔ ہم میں سے کئیوں کو بس یہ کبھی سکھایا نہیں گیا کہ کیسے کہیں۔"}
+  examples:   # how women might say it; used only for matching
+    - "The offer they made is too low, how do I ask HR for more salary"
+    - "Offer aaya hai par package kam hai, HR bol rahi hai budget fixed hai"
+    - "ऑफ़र में सैलरी कम है, नेगोशिएट कैसे करूँ"
+    - "آفر میں تنخواہ کم ہے، ایچ آر سے زیادہ کیسے مانگوں"
+  objections:
+    - {en: "This is our offer. Can you confirm today?", hinglish: "Yeh hamara offer hai. Kya aap aaj confirm karengi?", hi: "यह हमारा ऑफ़र है। क्या आप आज कन्फ़र्म करेंगी?", ur: "یہ ہماری آفر ہے۔ کیا آپ آج کنفرم کریں گی؟"}
+    - {en: "The budget is fixed. Going higher is difficult.", hinglish: "Budget fixed hai. Isse upar mushkil hai.", hi: "बजट फ़िक्स है। इससे ऊपर मुश्किल है।", ur: "بجٹ فکس ہے۔ اس سے اوپر مشکل ہے۔"}
+    - {en: "Other candidates have accepted this amount.", hinglish: "Doosre candidates isi amount par maan gaye hain.", hi: "दूसरे कैंडिडेट इसी रक़म पर मान गए हैं।", ur: "دوسرے امیدوار اسی رقم پر مان گئے ہیں۔"}
+marriage_question:
+  arena: hiring
+  persona: hr
+  label: {en: "\"Are you getting married soon?\"", hinglish: "\"Shaadi kab kar rahi hain?\"", hi: "\"शादी कब कर रही हैं?\"", ur: "\"شادی کب کر رہی ہیں؟\""}
+  about: interviewer or HR asks about marriage or children plans
+  feel: {en: "You came to talk about your work, not your wedding. It's fair to feel put on the spot.", hinglish: "Aap apne kaam ki baat karne gayi thin, shaadi ki nahi. Aise sawaal par atak jaana samajh mein aata hai.", hi: "आप अपने काम की बात करने गई थीं, शादी की नहीं। ऐसे सवाल पर अटक जाना समझ में आता है।", ur: "آپ اپنے کام کی بات کرنے گئی تھیں، شادی کی نہیں۔ ایسے سوال پر اٹک جانا سمجھ میں آتا ہے۔"}
+  examples:   # how women might say it; used only for matching
+    - "HR asked me when I am getting married in the interview"
+    - "Interview mein poocha shaadi kab kar rahi ho, bachhe kab, phir job chhod dogi"
+    - "एचआर ने पूछा शादी के बाद नौकरी छोड़ देंगी क्या"
+    - "ایچ آر نے پوچھا کہ شادی کب کریں گی، شادی کے بعد چھوڑ تو نہیں دیں گی"
+  objections:
+    - {en: "Are you planning to get married soon?", hinglish: "Kya aap jaldi shaadi karne wali hain?", hi: "क्या आप जल्दी शादी करने वाली हैं?", ur: "کیا آپ جلدی شادی کرنے والی ہیں؟"}
+    - {en: "Women often leave after marriage. How do we plan for that?", hinglish: "Aksar ladkiyan shaadi ke baad chhod deti hain. Hum kaise plan karein?", hi: "अक्सर लड़कियाँ शादी के बाद छोड़ देती हैं। हम कैसे प्लान करें?", ur: "اکثر لڑکیاں شادی کے بعد چھوڑ دیتی ہیں۔ ہم کیسے پلان کریں؟"}
+    - {en: "And children? This role needs full commitment.", hinglish: "Aur bachche? Is role mein poora commitment chahiye.", hi: "और बच्चे? इस रोल में पूरा कमिटमेंट चाहिए।", ur: "اور بچے؟ اس رول میں پوری کمٹمنٹ چاہیے۔"}
+career_gap:
+  arena: hiring
+  persona: interviewer
+  label: {en: Explaining a career gap, hinglish: Career gap samjhana, hi: करियर गैप समझाना, ur: کیریئر گیپ سمجھانا}
+  about: explaining years without work when returning to a job
+  feel: {en: "Those years at home were real work too. You don't have to feel small about the gap.", hinglish: "Ghar ke woh saal bhi kaam hi the. Gap ki wajah se khud ko chhota mat samajhiye.", hi: "घर के वे साल भी काम ही थे। गैप की वजह से ख़ुद को छोटा मत समझिए।", ur: "گھر کے وہ سال بھی کام ہی تھے۔ گیپ کی وجہ سے خود کو چھوٹا مت سمجھیے۔"}
+  examples:   # how women might say it; used only for matching
+    - "I have a four year gap after having kids, how do I explain it in the interview"
+    - "Bachhon ki wajah se career gap hai, interview mein kya bolun"
+    - "शादी के बाद कुछ साल काम नहीं किया, अब वापस नौकरी चाहती हूँ, गैप कैसे समझाऊँ"
+    - "بچوں کی وجہ سے وقفہ آ گیا، انٹرویو میں کیا کہوں"
+  objections:
+    - {en: "There is a long gap in your CV. What were you doing?", hinglish: "Aapke CV mein lamba gap hai. Aap kya kar rahi thin?", hi: "आपके सीवी में लंबा गैप है। आप क्या कर रही थीं?", ur: "آپ کے سی وی میں لمبا گیپ ہے۔ آپ کیا کر رہی تھیں؟"}
+    - {en: "Things have changed since then. Are your skills up to date?", hinglish: "Tab se bahut kuch badal gaya. Kya aapki skills up to date hain?", hi: "तब से बहुत कुछ बदल गया। क्या आपकी स्किल्स अप टू डेट हैं?", ur: "تب سے بہت کچھ بدل گیا۔ کیا آپ کی مہارتیں تازہ ہیں؟"}
+    - {en: "We could start you at a junior level.", hinglish: "Hum aapko junior level par rakh sakte hain.", hi: "हम आपको जूनियर लेवल पर रख सकते हैं।", ur: "ہم آپ کو جونیئر لیول پر رکھ سکتے ہیں۔"}
+prayer_time:
+  arena: kaam
+  persona: hr
+  label: {en: Time to pray at work, hinglish: Office mein namaz ka waqt, hi: ऑफ़िस में नमाज़ का वक़्त, ur: آفس میں نماز کا وقت}
+  about: namaz, Jummah or Ramzan timing at her workplace
+  feel: {en: "It's a small, reasonable thing to ask for, and still it can feel heavy to ask.", hinglish: "Yeh ek chhoti aur jaayaz baat hai, phir bhi maangte hue bojh sa lagta hai.", hi: "यह एक छोटी और जायज़ बात है, फिर भी माँगते हुए बोझ सा लगता है।", ur: "یہ ایک چھوٹی اور جائز بات ہے، پھر بھی مانگتے ہوئے بوجھ سا لگتا ہے۔"}
+  examples:   # how women might say it; used only for matching
+    - "My manager does not allow a break for namaz at work"
+    - "Office mein namaz padhne ki jagah nahi hai, manager se kaise baat karun"
+    - "ऑफ़िस में नमाज़ के लिए वक़्त या कमरा कैसे माँगूँ"
+    - "دفتر میں نماز کے لیے وقت اور جگہ نہیں ملتی"
+  objections:
+    - {en: "I am not sure how people here will take it.", hinglish: "Pata nahi yahan log isse kaise lenge.", hi: "पता नहीं यहाँ लोग इसे कैसे लेंगे।", ur: "پتہ نہیں یہاں لوگ اسے کیسے لیں گے۔"}
+    - {en: "If I allow you, everyone will ask for something.", hinglish: "Aapko ijazat di toh sab kuch na kuch maangenge.", hi: "आपको इजाज़त दी तो सब कुछ न कुछ माँगेंगे।", ur: "آپ کو اجازت دی تو سب کچھ نہ کچھ مانگیں گے۔"}
+    - {en: "We do not have a room for this.", hinglish: "Hamare paas iske liye koi kamra nahi hai.", hi: "हमारे पास इसके लिए कोई कमरा नहीं है।", ur: "ہمارے پاس اس کے لیے کوئی کمرہ نہیں ہے۔"}
+clothing_remark:
+  arena: kaam
+  persona: manager
+  label: {en: A remark about my clothes, hinglish: Kapdon par tippani, hi: कपड़ों पर टिप्पणी, ur: کپڑوں پر تبصرہ}
+  about: boss or colleagues comment on her hijab or clothes at her current workplace
+  feel: {en: "A remark like that stays with you all day. What you wear isn't a problem that you have to fix.", hinglish: "Aisi baat din bhar dil mein rehti hai. Aapke kapde koi aisi kharabi nahi jise aapko theek karna hai.", hi: "ऐसी बात दिन भर दिल में रहती है। आपके कपड़े कोई ऐसी ख़राबी नहीं जिसे आपको ठीक करना है।", ur: "ایسی بات دن بھر دل میں رہتی ہے۔ آپ کے کپڑے کوئی ایسی خرابی نہیں جسے آپ کو ٹھیک کرنا ہے۔"}
+  examples:   # how women might say it; used only for matching
+    - "My boss made a comment about my hijab and clothes in the office"
+    - "Manager ne kaha burqa ya abaya pehen kar office mat aao, colleagues kapdon par comment karte hain"
+    - "ऑफ़िस में मेरे हिजाब और कपड़ों पर ताने मारते हैं"
+    - "باس نے میرے لباس اور حجاب پر بات کہی"
+  objections:
+    - {en: "Do not wear this kind of clothes to the office.", hinglish: "Is tarah ke kapde office mein mat pehna kijiye.", hi: "इस तरह के कपड़े ऑफ़िस में मत पहना कीजिए।", ur: "اس طرح کے کپڑے آفس میں مت پہنا کیجیے۔"}
+    - {en: "I have no problem, but what will visitors think?", hinglish: "Mujhe koi dikkat nahi, par bahar ke log kya sochenge?", hi: "मुझे कोई दिक़्क़त नहीं, पर बाहर के लोग क्या सोचेंगे?", ur: "مجھے کوئی مسئلہ نہیں، پر باہر کے لوگ کیا سوچیں گے؟"}
+    - {en: "Can you just adjust a little?", hinglish: "Aap thoda adjust kar lijiye na?", hi: "आप थोड़ा एडजस्ट कर लीजिए न?", ur: "آپ تھوڑا ایڈجسٹ کر لیجیے نا؟"}
+raise_promotion:
+  arena: kaam
+  persona: manager
+  label: {en: A raise or promotion, hinglish: Raise ya promotion, hi: सैलरी बढ़ाना या प्रमोशन, ur: تنخواہ میں اضافہ یا ترقی}
+  about: asking her current employer for a raise or promotion
+  feel: {en: "You have been doing the work already. Asking for it to be recognised is fair.", hinglish: "Kaam toh aap pehle se kar rahi hain. Uski pehchaan maangna bilkul jaayaz hai.", hi: "काम तो आप पहले से कर रही हैं। उसकी पहचान माँगना बिल्कुल जायज़ है।", ur: "کام تو آپ پہلے سے کر رہی ہیں۔ اس کی پہچان مانگنا بالکل جائز ہے۔"}
+  examples:   # how women might say it; used only for matching
+    - "I want to ask my manager for a raise or promotion"
+    - "Do saal se increment nahi mila, kaam double ho gaya hai, appraisal mein kaise bolun"
+    - "काम बढ़ गया पर तनख़्वाह नहीं बढ़ी, मैनेजर से कैसे कहूँ"
+    - "میرا کام بڑھ گیا ہے، تنخواہ یا پروموشن کے لیے کیسے کہوں"
+  objections:
+    - {en: "Yes, your work has grown. But you are already above market rate.", hinglish: "Haan, kaam badha hai. Par aap pehle se market rate se upar hain.", hi: "हाँ, काम बढ़ा है। पर आप पहले से मार्केट रेट से ऊपर हैं।", ur: "ہاں، کام بڑھا ہے۔ پر آپ پہلے سے مارکیٹ ریٹ سے اوپر ہیں۔"}
+    - {en: "We have set norms for pay. I cannot make an exception.", hinglish: "Salary ke norms tay hain. Main exception nahi kar sakta.", hi: "सैलरी के नियम तय हैं। मैं अपवाद नहीं कर सकता।", ur: "تنخواہ کے اصول طے ہیں۔ میں استثنا نہیں کر سکتا۔"}
+    - {en: "This is not the right time. Let us see next year.", hinglish: "Abhi sahi waqt nahi hai. Agle saal dekhte hain.", hi: "अभी सही वक़्त नहीं है। अगले साल देखते हैं।", ur: "ابھی صحیح وقت نہیں ہے۔ اگلے سال دیکھتے ہیں۔"}
+team_outing:
+  arena: kaam
+  persona: colleague
+  label: {en: Team outings with alcohol, hinglish: Sharab wali team outing, hi: शराब वाली टीम आउटिंग, ur: شراب والی ٹیم آؤٹنگ}
+  about: office parties, alcohol, food or socialising with the team
+  feel: {en: "Wanting to belong and wanting to keep your limits can pull in two directions. That's tiring.", hinglish: "Team ka hissa banna aur apni hadd rakhna, dono taraf khinchaav hota hai. Yeh thaka dene wali baat hai.", hi: "टीम का हिस्सा बनना और अपनी हद रखना, दोनों तरफ़ खिंचाव होता है। यह थका देने वाली बात है।", ur: "ٹیم کا حصہ بننا اور اپنی حد رکھنا، دونوں طرف کھنچاؤ ہوتا ہے۔ یہ تھکا دینے والی بات ہے۔"}
+  examples:   # how women might say it; used only for matching
+    - "My team parties at a bar and I do not drink, they force me to come"
+    - "Office party mein sharab hoti hai, na jaun toh sab ajeeb samajhte hain"
+    - "टीम डिनर में ड्रिंक्स होती हैं, मना करूँ तो बुरा मानते हैं"
+    - "ٹیم کی پارٹی میں شراب ہوتی ہے، میں جانا نہیں چاہتی"
+  objections:
+    - {en: "Can you book the place? Check which one has unlimited drinks.", hinglish: "Tum jagah book kar do na? Dekh lena kahan unlimited drinks hain.", hi: "तुम जगह बुक कर दो न? देख लेना कहाँ अनलिमिटेड ड्रिंक्स हैं।", ur: "تم جگہ بک کر دو نا؟ دیکھ لینا کہاں ان لمیٹڈ ڈرنکس ہیں۔"}
+    - {en: "Come on, everyone is coming. Do not be a spoilsport.", hinglish: "Arre sab aa rahe hain. Itna bhi kya serious hona.", hi: "अरे सब आ रहे हैं। इतना भी क्या सीरियस होना।", ur: "ارے سب آ رہے ہیں۔ اتنا بھی کیا سیریس ہونا۔"}
+    - {en: "The bill is split equally, that is the rule.", hinglish: "Bill sab mein barabar batega, yahi rule hai.", hi: "बिल सब में बराबर बँटेगा, यही रूल है।", ur: "بل سب میں برابر بٹے گا، یہی اصول ہے۔"}
+work_trip:
+  arena: kaam
+  persona: manager
+  label: {en: A work trip, hinglish: Office ka safar, hi: ऑफ़िस का सफ़र, ur: آفس کا سفر}
+  about: official travel or overnight stay for work
+  feel: {en: "You want to say yes to your work and you also want to be safe. Both matter.", hinglish: "Aap kaam ko haan kehna chahti hain aur mehfooz bhi rehna chahti hain. Dono zaroori hain.", hi: "आप काम को हाँ कहना चाहती हैं और सुरक्षित भी रहना चाहती हैं। दोनों ज़रूरी हैं।", ur: "آپ کام کو ہاں کہنا چاہتی ہیں اور محفوظ بھی رہنا چاہتی ہیں۔ دونوں ضروری ہیں۔"}
+  examples:   # how women might say it; used only for matching
+    - "My manager wants me to travel for a client visit and stay overnight"
+    - "Kaam ke liye doosre sheher tour par jaana hai, raat rukna padega, ghar wale nahi maanenge"
+    - "मैनेजर ने ऑफ़िस टूर पर जाने को कहा है, अकेले सफ़र का डर है"
+    - "کام کے سلسلے میں سفر پر جانا ہے، رات رکنا پڑے گا"
+  objections:
+    - {en: "There is a two-day client visit next week. You will have to go.", hinglish: "Agle hafte do din ka client visit hai. Aapko jaana hoga.", hi: "अगले हफ़्ते दो दिन का क्लाइंट विज़िट है। आपको जाना होगा।", ur: "اگلے ہفتے دو دن کا کلائنٹ وزٹ ہے۔ آپ کو جانا ہوگا۔"}
+    - {en: "No woman colleague is available this time.", hinglish: "Is baar koi female colleague available nahi hai.", hi: "इस बार कोई महिला सहकर्मी उपलब्ध नहीं है।", ur: "اس بار کوئی خاتون ساتھی دستیاب نہیں ہے۔"}
+    - {en: "I need your answer now.", hinglish: "Mujhe jawab abhi chahiye.", hi: "मुझे जवाब अभी चाहिए।", ur: "مجھے جواب ابھی چاہیے۔"}
+credit_taken:
+  arena: kaam
+  persona: manager
+  label: {en: Someone took credit for my work, hinglish: Mera credit kisi aur ne liya, hi: मेरा क्रेडिट किसी और ने लिया, ur: میرا کریڈٹ کسی اور نے لیا}
+  about: someone takes credit for her work, or she is ignored or talked over
+  feel: {en: "It hurts to see your work under someone else's name. You're right to want it seen.", hinglish: "Apna kaam kisi aur ke naam se dekhna dukh deta hai. Aap chahti hain ke woh dikhe, yeh sahi hai.", hi: "अपना काम किसी और के नाम से देखना दुख देता है। आप चाहती हैं कि वह दिखे, यह सही है।", ur: "اپنا کام کسی اور کے نام سے دیکھنا دکھ دیتا ہے۔ آپ چاہتی ہیں کہ وہ دکھے، یہ صحیح ہے۔"}
+  examples:   # how women might say it; used only for matching
+    - "My colleague presented my work as his own"
+    - "Meri report senior ne apne naam se bhej di, meeting mein mujhe bolne nahi dete"
+    - "मेरे काम का क्रेडिट कोई और ले जाता है"
+    - "میرے کام کا کریڈٹ کوئی اور لے لیتا ہے"
+  objections:
+    - {en: "It is a team effort. Why does the name matter?", hinglish: "Yeh team ka kaam hai. Naam se kya farq padta hai?", hi: "यह टीम का काम है। नाम से क्या फ़र्क़ पड़ता है?", ur: "یہ ٹیم کا کام ہے۔ نام سے کیا فرق پڑتا ہے؟"}
+    - {en: "I was told the other person led it.", hinglish: "Mujhe toh bataya gaya ke unhone lead kiya tha.", hi: "मुझे तो बताया गया कि उन्होंने लीड किया था।", ur: "مجھے تو بتایا گیا کہ انہوں نے لیڈ کیا تھا۔"}
+    - {en: "Do not make this into a fight.", hinglish: "Ise jhagda mat banaiye.", hi: "इसे झगड़ा मत बनाइए।", ur: "اسے جھگڑا مت بنائیے۔"}
+late_hours:
+  arena: kaam
+  persona: manager
+  label: {en: Late evenings at work, hinglish: Office mein der tak rukna, hi: ऑफ़िस में देर तक रुकना, ur: آفس میں دیر تک رکنا}
+  about: staying late at the office, evening shifts, getting home safely
+  feel: {en: "You're not avoiding work. You just need the day to end safely.", hinglish: "Aap kaam se bach nahi rahin. Bas chahti hain ke din mehfooz tareeqe se khatam ho.", hi: "आप काम से बच नहीं रहीं। बस चाहती हैं कि दिन सुरक्षित तरीक़े से ख़त्म हो।", ur: "آپ کام سے بچ نہیں رہیں۔ بس چاہتی ہیں کہ دن محفوظ طریقے سے ختم ہو۔"}
+  examples:   # how women might say it; used only for matching
+    - "My manager expects me to stay in the office till late at night"
+    - "Roz raat tak office mein rukna padta hai, ghar jaane mein der hoti hai"
+    - "ऑफ़िस में देर रात तक रुकने को कहते हैं, घर वाले नाराज़ होते हैं"
+    - "دفتر میں رات دیر تک رکنا پڑتا ہے"
+  objections:
+    - {en: "Everyone stays late here. You will have to as well.", hinglish: "Yahan sab der tak rukte hain. Aapko bhi rukna padega.", hi: "यहाँ सब देर तक रुकते हैं। आपको भी रुकना पड़ेगा।", ur: "یہاں سب دیر تک رکتے ہیں۔ آپ کو بھی رکنا پڑے گا۔"}
+    - {en: "If you leave early it affects the team.", hinglish: "Aap jaldi jaati hain toh team par asar padta hai.", hi: "आप जल्दी जाती हैं तो टीम पर असर पड़ता है।", ur: "آپ جلدی جاتی ہیں تو ٹیم پر اثر پڑتا ہے۔"}
+    - {en: "Others also have families.", hinglish: "Family toh sabki hai.", hi: "फ़ैमिली तो सबकी है।", ur: "فیملی تو سب کی ہے۔"}

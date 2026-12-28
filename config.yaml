@@ -1,0 +1,75 @@
+# Everything you would want to change without touching code.
+app:
+  host: 127.0.0.1
+  port: 8000
+  demo_user: Zara               # display name in the web chat
+  database: data/local/baaji.db # consents, sessions, report-backs, tickets (git-ignored)
+
+# llama.cpp servers. `file` is matched inside the local Hugging Face cache.
+# Swap the coach model by changing models.coach; no code change is needed.
+models:
+  coach: qwen3.5-4b            # decides: safety, topic, score. Smaller models were tested and are too weak, see README
+  guard: qwen3guard-0.6b
+llama_cpp:
+  binary: llama-server
+  # four slots: the four questions (category, danger, topic, score) each keep their prompt in memory
+  options: ["-ngl", "99", "-np", "4", "--kv-unified", "--cache-ram", "0", "--jinja"]
+  catalog:
+    qwen3-0.6b:      {repo: unsloth/Qwen3-0.6B-GGUF, file: Qwen3-0.6B-Q4_K_M.gguf, port: 8101, context: 8192}
+    qwen3.5-2b:      {repo: unsloth/Qwen3.5-2B-GGUF, file: Qwen3.5-2B-Q6_K.gguf, port: 8102, context: 8192}
+    qwen3.5-4b:      {repo: unsloth/Qwen3.5-4B-GGUF, file: Qwen3.5-4B-UD-Q4_K_XL.gguf, port: 8105, context: 8192}
+    qwen3.5-9b:      {repo: unsloth/Qwen3.5-9B-GGUF, file: Qwen3.5-9B-UD-Q5_K_XL.gguf, port: 8104, context: 8192}
+    qwen3guard-0.6b: {repo: mradermacher/Qwen3Guard-Gen-0.6B-GGUF, file: Qwen3Guard-Gen-0.6B.Q4_K_M.gguf, port: 8103, context: 4096}
+
+embeddings:
+  model: intfloat/multilingual-e5-small
+  device: cpu
+
+coach:
+  rehearsal_turns: 3
+  check_in_hours: 48
+  # true:  the model writes Baaji's first words, in answer to what she said. If they fail the quality gate, the written line is used.
+  # false: that line is always the written one.
+  # Only in free_text_languages: in our test Qwen3.5-4B garbled Hindi and called her "Bhaiya" in Hinglish.
+  # Stories, objections, feedback and scripts are Playbook text either way, so nothing in them can be invented.
+  free_text: true
+  free_text_languages: [en]
+  temperature: 0.3
+  max_tokens: 260
+  timeout_seconds: 20
+
+playbook:
+  path: data/playbook.yaml
+  min_confidence: 0.5           # below this Baaji asks "is it one of these?" instead of guessing
+  unclear_examples:             # shown to the topic matcher as "not enough said"
+    - I am feeling very confused about everything
+    - Mujhe aapse ek baat karni hai
+    - मुझे समझ नहीं आ रहा क्या करूँ
+    - مجھے ایک مشورہ چاہیے
+    - They said no again and I don't know what to do
+    - Kal ek zaroori baat hai, bahut nervous hoon
+    - I don't want to move to another city for work      # the topics are about what she wants, not what she refuses
+    - Main job ke liye doosre sheher nahi jaana chahti
+  # Switch interview themes off if the consent check on the 2,286 interviews does not clear reuse.
+  include_kinds: [story, theme, technique]
+
+safety:                         # limits chosen on test sets A, B, C and the 36 scenarios; checked once on sealed set D
+  model: true                   # the coach model answers two questions: which category? is she in danger?
+  threshold: 0.25               # category question: lower = stops more often
+  danger_sure: 0.7              # danger question: above this, stop whatever the category
+  danger_possible: 0.4          # below this, the category question alone cannot claim abuse or threats
+  sure: 0.9                     # above this the talk ends; between threshold and this she is asked "are you safe?"
+  rules: true                   # clear phrases, data/safety.yaml
+  threshold_clear_phrase: 0.1   # the lower bar when a clear phrase is present
+  guard: false                  # second model, Qwen3Guard. Caught nothing extra in our tests, costs 0.5 GB
+
+speech:
+  # large-v3 hears mixed Hindi and English better than large-v3-turbo, but needs 3.9 GB instead of 2.2 GB and is about a second slower.
+  asr: {provider: whisper, model: openai/whisper-large-v3, device: mps, dtype: float16}
+  # English: Samantha, a plain American voice. Any name from `say -v '?'` works, for example Karen (Australian) or Moira (Irish).
+  # Hindi, Hinglish and Urdu: Lekha, the only Hindi voice built into macOS. Hinglish and Urdu are read from their Hindi version.
+  tts: {provider: macos_say, voices: {en: Samantha, hi: Lekha, hinglish: Lekha, ur: Lekha}, say_as: {LedBy: Led By}}
+
+index:
+  k_anonymity: 5                # any group smaller than this is suppressed
+  sources: data/index_sources.json

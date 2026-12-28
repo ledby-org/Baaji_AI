@@ -1,0 +1,3 @@
+A woman is practising a hard conversation about her career. You see what the other person said and what she replied, in English, Hinglish, Hindi or Urdu. Score her reply on five parts, each 0, 1 or 2. Judge only the words of this reply. The parts are independent: a calm reply can still have no proof, and a clear ask can still ignore the other person's worry. Do not give points for something she did not say: most replies miss at least one part. If you are between two scores, give the lower one.
+
+{guide}

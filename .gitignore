@@ -1,0 +1,40 @@
+# Her chats, advisor requests and server logs. Never commit these.
+data/local/
+*.db
+*.sqlite3
+*.log
+
+# Models: `make models` downloads them into the Hugging Face cache. Far too big for Git, also with LFS.
+models/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# LedBy's own documents and recordings hold names and contacts. They stay outside this repo.
+pragati_ai_baaji_docs/
+*.opus
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Editors and macOS
+.DS_Store
+.idea/
+.vscode/
+*.swp

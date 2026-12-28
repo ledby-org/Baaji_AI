@@ -1,0 +1,225 @@
+{
+ "headline": [
+  {
+   "label": "LedBy interview records",
+   "value": "2,333",
+   "note": "some women appear more than once"
+  },
+  {
+   "label": "said they faced discrimination",
+   "value": "48%",
+   "note": "656 of 1,359 who answered"
+  },
+  {
+   "label": "callbacks for a Muslim name, against 20.8% for a Hindu name",
+   "value": "10.3%",
+   "note": "LedBy Hiring Bias study, 2022"
+  }
+ ],
+ "sections": [
+  {
+   "id": "challenges",
+   "title": "What holds women back",
+   "unit": "women",
+   "note": "1,368 women chose their challenges in LedBy interviews; each could choose several.",
+   "rows": [
+    {
+     "label": "Financial issues",
+     "n": 434
+    },
+    {
+     "label": "Lack of mentorship",
+     "n": 423
+    },
+    {
+     "label": "Family or home responsibilities",
+     "n": 389
+    },
+    {
+     "label": "Lack of network",
+     "n": 352
+    },
+    {
+     "label": "Lack of information",
+     "n": 266
+    },
+    {
+     "label": "Lack of opportunities",
+     "n": 263
+    },
+    {
+     "label": "Lack of experience",
+     "n": 252
+    },
+    {
+     "label": "Lack of confidence",
+     "n": 242
+    },
+    {
+     "label": "Health issues",
+     "n": 178
+    }
+   ],
+   "hidden": 0
+  },
+  {
+   "id": "themes",
+   "title": "Conversations that go wrong",
+   "unit": "women",
+   "note": "Counted by reading open answers. Minimum counts: many women were never asked about these.",
+   "rows": [
+    {
+     "label": "Told to remove hijab or abaya for a role",
+     "n": 28
+    },
+    {
+     "label": "Marriage pressure against career",
+     "n": 14
+    },
+    {
+     "label": "Family would not agree to distance",
+     "n": 12
+    },
+    {
+     "label": "Praying during office hours",
+     "n": 10
+    },
+    {
+     "label": "Religion or \"fit\" raised in an interview",
+     "n": 9
+    },
+    {
+     "label": "Husband or in-laws against work",
+     "n": 7
+    },
+    {
+     "label": "Office life built around alcohol",
+     "n": 7
+    }
+   ],
+   "hidden": 0
+  },
+  {
+   "id": "graduates",
+   "title": "Still unsure after the programme",
+   "unit": "%",
+   "note": "Share of 2026 graduates who rated themselves 3 or less out of 5.",
+   "rows": [
+    {
+     "label": "Handling conflict",
+     "n": 34,
+     "of": 249,
+     "percent": 14
+    },
+    {
+     "label": "Interviews",
+     "n": 34,
+     "of": 249,
+     "percent": 14
+    },
+    {
+     "label": "Convincing family",
+     "n": 42,
+     "of": 249,
+     "percent": 17
+    },
+    {
+     "label": "Searching and applying",
+     "n": 41,
+     "of": 249,
+     "percent": 16
+    }
+   ],
+   "hidden": 0
+  },
+  {
+   "id": "states",
+   "title": "Where these women live",
+   "unit": "women",
+   "note": "Women interviewed, by home state as written in the form.",
+   "rows": [
+    {
+     "label": "Uttar Pradesh",
+     "n": 633
+    },
+    {
+     "label": "Delhi",
+     "n": 522
+    },
+    {
+     "label": "Kerala",
+     "n": 264
+    },
+    {
+     "label": "Maharashtra",
+     "n": 237
+    },
+    {
+     "label": "Jammu and Kashmir",
+     "n": 132
+    },
+    {
+     "label": "Telangana",
+     "n": 94
+    },
+    {
+     "label": "Karnataka",
+     "n": 76
+    },
+    {
+     "label": "West Bengal",
+     "n": 68
+    },
+    {
+     "label": "Bihar",
+     "n": 55
+    },
+    {
+     "label": "Jharkhand",
+     "n": 43
+    },
+    {
+     "label": "Uttarakhand",
+     "n": 33
+    },
+    {
+     "label": "Madhya Pradesh",
+     "n": 31
+    },
+    {
+     "label": "Haryana",
+     "n": 26
+    },
+    {
+     "label": "Rajasthan",
+     "n": 23
+    },
+    {
+     "label": "Tamil Nadu",
+     "n": 22
+    },
+    {
+     "label": "Andhra Pradesh",
+     "n": 20
+    },
+    {
+     "label": "Assam",
+     "n": 16
+    },
+    {
+     "label": "Gujarat",
+     "n": 14
+    },
+    {
+     "label": "Odisha",
+     "n": 6
+    },
+    {
+     "label": "Punjab",
+     "n": 6
+    }
+   ],
+   "hidden": 7
+  }
+ ]
+}

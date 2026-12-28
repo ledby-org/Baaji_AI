@@ -1,0 +1,45 @@
+# SAMPLE people shown when a woman asks to talk to a LedBy advisor or alumna. Nobody here is real.
+# The names were checked against LedBy's documents, so that none belongs to a woman in them.
+# whatsapp: starts with 910. No Indian mobile number does (they start with 6 to 9), so a greeting cannot reach a stranger.
+# linkedin: the last part of linkedin.com/in/... These profiles do not exist.
+# Before real use: put in people who agreed to be contacted, and change `contacts_intro` in phrases.yaml.
+- id: lubna
+  role: advisor
+  name: {en: Lubna Qadri, hinglish: Lubna Qadri, hi: लुबना क़ादरी, ur: لبنیٰ قادری}
+  about:
+    en: "Career advisor. Family talks about work, and jobs in another city."
+    hinglish: "Career advisor. Kaam ke baare mein ghar walon se baat, aur doosre sheher ki job."
+    hi: "करियर एडवाइज़र। काम के बारे में घर वालों से बात, और दूसरे शहर की नौकरी।"
+    ur: "کیریئر ایڈوائزر۔ کام کے بارے میں گھر والوں سے بات، اور دوسرے شہر کی نوکری۔"
+  whatsapp: "910000000001"
+  linkedin: baaji-demo-sample-lubna-qadri
+- id: sameena
+  role: advisor
+  name: {en: Sameena Jafri, hinglish: Sameena Jafri, hi: समीना जाफ़री, ur: ثمینہ جعفری}
+  about:
+    en: "Workplace advisor. Salary, promotion, and hard talks with a manager."
+    hinglish: "Workplace advisor. Salary, promotion, aur manager se mushkil baatein."
+    hi: "वर्कप्लेस एडवाइज़र। सैलरी, प्रमोशन, और मैनेजर से मुश्किल बातें।"
+    ur: "ورک پلیس ایڈوائزر۔ تنخواہ، پروموشن، اور مینیجر سے مشکل باتیں۔"
+  whatsapp: "910000000002"
+  linkedin: baaji-demo-sample-sameena-jafri
+- id: nausheen
+  role: alumna
+  name: {en: Nausheen Rizvi, hinglish: Nausheen Rizvi, hi: नौशीन रिज़वी, ur: نوشین رضوی}
+  about:
+    en: "Data analyst in Bengaluru. Moved away from home for her first job."
+    hinglish: "Bengaluru mein data analyst. Pehli job ke liye ghar se door gayin."
+    hi: "बेंगलुरु में डेटा एनालिस्ट। पहली नौकरी के लिए घर से दूर गईं।"
+    ur: "بنگلورو میں ڈیٹا اینالسٹ۔ پہلی نوکری کے لیے گھر سے دور گئیں۔"
+  whatsapp: "910000000003"
+  linkedin: baaji-demo-sample-nausheen-rizvi
+- id: afreen
+  role: alumna
+  name: {en: Afreen Mirza, hinglish: Afreen Mirza, hi: आफ़रीन मिर्ज़ा, ur: آفرین مرزا}
+  about:
+    en: "HR executive in Lucknow. Interviews, and questions about hijab at work."
+    hinglish: "Lucknow mein HR executive. Interview, aur kaam par hijab ke sawaal."
+    hi: "लखनऊ में एचआर एग्ज़ीक्यूटिव। इंटरव्यू, और काम पर हिजाब के सवाल।"
+    ur: "لکھنؤ میں ایچ آر ایگزیکٹو۔ انٹرویو، اور کام پر حجاب کے سوال۔"
+  whatsapp: "910000000004"
+  linkedin: baaji-demo-sample-afreen-mirza

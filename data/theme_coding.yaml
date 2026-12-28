@@ -1,0 +1,19 @@
+# Which interviews support each theme, so LedBy staff can check the coding.
+# Numbers are row positions in Deliverables-Grid view.xlsx (first data row = 0). No names, no quotes.
+# Found by keyword search, then read one by one. These are minimum counts, not estimates of how common it is.
+hijab_interview: {label: Told to remove hijab or abaya for a role, rows: [260,329,674,751,769,866,952,959,1031,1101,1112,1375,1380,1425,1426,1546,1550,1631,1649,1660,1722,1893,2025,2074,2107,2140,2279,2293]}
+marriage_vs_career: {label: Marriage pressure against career, rows: [24,61,103,163,380,440,614,706,712,808,878,1240,1345,2057]}
+study_abroad: {label: Family would not agree to distance, rows: [117,189,206,427,440,477,639,712,818,901,923,1484]}
+prayer_time: {label: Praying during office hours, rows: [310,631,672,844,1141,1421,1769,2074,2238,2253]}
+religion_questions: {label: Religion or "fit" raised in an interview, rows: [242,257,1228,1305,1334,1618,1832,1992,2293]}
+work_after_marriage: {label: Husband or in-laws against work, rows: [242,461,603,923,1242,1380,1568]}
+team_outing: {label: Office life built around alcohol, rows: [414,1675,1819,1842,1993,2138,2293]}
+# Narrower patterns inside two topics. An entry names its row list with coding:. Rows can appear in more than one list.
+hijab_after_selection: {label: Did well in selection and then the hijab or abaya became the problem, rows: [260,468,959,1425,1550,1631,1660]}
+hijab_others_uncomfortable: {label: "Told that patients, students, clients or co-workers would be uncomfortable, or kept away from them", rows: [260,468,1893,2107,2279]}
+hijab_asked_directly: {label: "Asked in the interview if it is necessary, or told to remove it", rows: [329,751,769,1649,1722,2025,2176]}
+hijab_worked_out: {label: Worked or interned in hijab, rows: [830,840,1425,2074,2280]}
+city_yes: {label: Family was against another city for study and she still went, rows: [340,698,1570,1618,2284]}
+city_no: {label: Family against a job or living far away or not expected to agree easily, rows: [440,546,901,1053,1176,1330]}
+city_living_away: {label: Has lived and worked away from home, rows: [311,497,908,1239,1417,1618,1925]}
+city_room: {label: Finding a room was hard as a Muslim woman or in hijab, rows: [311,364,702,908,1061,1467,1618,2316]}
