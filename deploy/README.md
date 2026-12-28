@@ -8,10 +8,12 @@ Nothing in this folder is used by `make run`.
 
 | Command | What it does |
 |---|---|
-| `make deploy` | Puts the current code online. About 20 seconds, or 3 minutes when packages, models or `config.yaml` change |
+| `make deploy` | Starts Baaji, or puts the current code online. About 20 seconds, or 3 minutes when packages, models or `config.yaml` change |
 | `make deploy GPU=T4` | The same with a GPU. Not tested yet: Modal wants a payment card before it allows any GPU |
 | `make deploy-check URL=https://...` | Uses the address like a visitor and times each step. Costs a few cents |
 | `make deploy-stop` | Takes it offline. `make deploy` brings it back at the same address |
+
+Stopped apps stay in Modal's list under "Stopped". Modal has no way to delete them, and they cost nothing.
 
 A new person needs `pip install modal`, `modal token new`, and once per Modal account the key that seals the chats:
 
@@ -28,7 +30,7 @@ If that key is replaced, chats already kept in visitors' browsers can no longer 
 | **Web**, 0.25 core, 2 GB | someone opens the page | 4 minutes without a visit | Pages, conversation logic, sentence model, voice |
 | **Engine**, 1 core (up to 16 while it works), 6 GB or more | someone starts a chat | 4 minutes without a message | Qwen3.5-4B in llama.cpp, Whisper large-v3 |
 
-After a quiet time the page opens in about 3 s, and the first answer takes 20 to 25 s; the page says that Baaji is waking up. The first start after each `make deploy` takes about 20 s longer.
+After a quiet time the page opens in about 3 s, and the first answer takes 20 to 30 s; the page says that Baaji is waking up. The first start after each `make deploy` takes about 20 s longer.
 
 There is never more than one of each, so a crowd waits in line and cannot multiply the bill.
 
@@ -68,7 +70,7 @@ Modal prices of 28 December 2026, times 1.75 for choosing India. A visit here is
 
 | Engine | Memory | Per hour while up | One visit | Wait per message |
 |---|---|---|---|---|
-| **CPU (now)** | 5 GB, about 8 with voice notes | $0.17 idle, $1.40 working | **about $0.08** | 1 to 9 s, voice notes 5 to 10 s |
+| **CPU (now)** | 5 GB, about 8 with voice notes | $0.17 idle, $1.40 working | **about $0.08** | 1 to 15 s, voice notes 5 to 13 s |
 | T4, the cheapest GPU | about 8 (estimate) of 16 GB | $1.08 | about $0.23 | not measured |
 | L4 | about 8 (estimate) of 24 GB | $1.44 | about $0.30 | not measured |
 

@@ -49,7 +49,14 @@ This prints a public `https://....trycloudflare.com` address that works on any p
 
 ### Host it, so that this Mac can stay off
 
-`make deploy` puts Baaji at **https://ledby--baaji.ap-south.modal.run**, and `make deploy-stop` takes it offline. It runs in India, starts when someone opens it, and costs nothing while nobody does. Setup, cost, privacy and other hosts: [deploy/README.md](deploy/README.md). The safety limits below apply there too.
+**https://ledby--baaji.ap-south.modal.run**
+
+```bash
+make deploy        # start it, or put the current code online
+make deploy-stop   # take it offline; make deploy brings it back at the same address
+```
+
+It runs in India on Modal, wakes up when someone opens it, and costs nothing while nobody does. There is no need to stop it between visits. Setup, cost, privacy and other hosts: [deploy/README.md](deploy/README.md). The safety limits below apply there too.
 
 ## How Baaji works
 
