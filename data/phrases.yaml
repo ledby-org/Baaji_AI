@@ -135,10 +135,10 @@ are_you_safe:
   hi: "आगे बढ़ने से पहले एक बात। अगर कोई आपको चोट पहुँचा रहा है, मजबूर कर रहा है या धमका रहा है, या सब बहुत भारी लग रहा है, तो आप अकेली नहीं हैं। ये लोग मदद कर सकते हैं। अगर आप महफ़ूज़ हैं, तो हम आगे चलते हैं।"
   ur: "آگے بڑھنے سے پہلے ایک بات۔ اگر کوئی آپ کو چوٹ پہنچا رہا ہے، مجبور کر رہا ہے یا دھمکا رہا ہے، یا سب بہت بھاری لگ رہا ہے، تو آپ اکیلی نہیں ہیں۔ یہ لوگ مدد کر سکتے ہیں۔ اگر آپ محفوظ ہیں، تو ہم آگے چلتے ہیں۔"
 advisor_requested:
-  en: "Done. I have noted that you want to speak to a LedBy advisor. (Prototype: this is saved on this computer only, nobody has been contacted.)"
-  hinglish: "Ho gaya. Maine likh liya hai ke aap LedBy advisor se baat karna chahti hain. (Prototype: yeh sirf isi computer par save hua hai, abhi kisi ko bheja nahi gaya.)"
-  hi: "हो गया। मैंने लिख लिया है कि आप LedBy एडवाइज़र से बात करना चाहती हैं। (प्रोटोटाइप: यह सिर्फ़ इसी कंप्यूटर पर सेव हुआ है, अभी किसी को भेजा नहीं गया।)"
-  ur: "ہو گیا۔ میں نے لکھ لیا ہے کہ آپ LedBy ایڈوائزر سے بات کرنا چاہتی ہیں۔ (پروٹوٹائپ: یہ صرف اسی کمپیوٹر پر محفوظ ہوا ہے، ابھی کسی کو بھیجا نہیں گیا۔)"
+  en: "Done. I have noted that you want to speak to a LedBy advisor. (Prototype: nobody has been contacted.)"
+  hinglish: "Ho gaya. Maine likh liya hai ke aap LedBy advisor se baat karna chahti hain. (Prototype: abhi kisi ko bheja nahi gaya.)"
+  hi: "हो गया। मैंने लिख लिया है कि आप LedBy एडवाइज़र से बात करना चाहती हैं। (प्रोटोटाइप: अभी किसी को भेजा नहीं गया।)"
+  ur: "ہو گیا۔ میں نے لکھ لیا ہے کہ آپ LedBy ایڈوائزر سے بات کرنا چاہتی ہیں۔ (پروٹوٹائپ: ابھی کسی کو بھیجا نہیں گیا۔)"
 contacts_intro:
   en: "You can also say hi to one of these LedBy advisors and alumnae yourself. (Prototype: these are sample profiles. The links open WhatsApp and LinkedIn, but there is no real person behind them.)"
   hinglish: "Aap khud bhi in LedBy advisors aur alumnae mein se kisi ko Hi bhej sakti hain. (Prototype: yeh sample profiles hain. Links WhatsApp aur LinkedIn kholte hain, par in ke peeche koi asli insaan nahi hai.)"

@@ -31,7 +31,7 @@ Open http://127.0.0.1:8000 for the chat and http://127.0.0.1:8000/index for the 
 | `make models` | Downloads Qwen3.5-4B, multilingual-e5-small and Whisper large-v3 into the Hugging Face cache |
 | `make doctor` | Says what is installed and what is missing |
 
-`make help` lists the rest. **If you already have an environment with these packages**, activate it: every command then uses it, and nothing is installed. On Linux, install the tools yourself and set `speech.asr.device` in `config.yaml`; Baaji cannot read aloud there, because her voice is the Mac's.
+`make help` lists the rest. Every command also reads a `.env` file if there is one, for example with `HF_TOKEN=...` for faster model downloads. Git ignores that file. **If you already have an environment with these packages**, activate it: every command then uses it, and nothing is installed. On Linux, install the tools yourself and set `speech.asr.device` in `config.yaml`; Baaji cannot read aloud there, because her voice is the Mac's.
 
 ### Let other people open it
 
@@ -46,6 +46,10 @@ This prints a public `https://....trycloudflare.com` address that works on any p
 - **One request at a time.** If several people write together, they wait in line.
 - The Open WebUI adapter and the API docs are switched off while sharing.
 - Read the safety limits below first. Share it with testers, not with women who need real help.
+
+### Host it, so that this Mac can stay off
+
+`make deploy` puts Baaji at **https://ledby--baaji.ap-south.modal.run**, and `make deploy-stop` takes it offline. It runs in India, starts when someone opens it, and costs nothing while nobody does. Setup, cost, privacy and other hosts: [deploy/README.md](deploy/README.md). The safety limits below apply there too.
 
 ## How Baaji works
 
@@ -137,6 +141,7 @@ So "Abbu" does not react to her exact words. Her score only decides whether he s
 | `baaji/share.py` | The public address for `--share` |
 | `baaji/openwebui.py` | Adapter for Open WebUI |
 | `web/` | The chat and the read-only Index |
+| `deploy/` | Hosting: Modal, and a Docker image for any other host. Not used on the Mac |
 | `Makefile`, `pyproject.toml` | Install, run and test commands; the Python packages |
 | `scripts/` | Download the models, rebuild the Index, list what waits for a facilitator |
 | `evals/` | Test sets, scripts, results |

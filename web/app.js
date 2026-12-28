@@ -283,6 +283,7 @@ const settings = await call("/api/config").then((r) => r.json());
 $("name").value = settings.name;
 state.checkInHours = settings.check_in_hours;
 $("shared-notice").hidden = !settings.shared;
+if (settings.where) $("shared-where").textContent = settings.where;   // a server says where it keeps things, see deploy/
 $("local-notice").hidden = settings.shared;
 const [latest] = await listChats();
 if (latest) openChat(latest.id);   // she has been here before: back to her last chat

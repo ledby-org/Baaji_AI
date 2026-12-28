@@ -24,10 +24,10 @@ from .writer import Writer
 MAX_AUDIO = 8_000_000   # bytes, several minutes of a phone recording
 
 
-def build_coach(config, store=None):
+def build_coach(config, store=None, llm=None):
     """Every part is a small class; swap one by passing another object with the same methods."""
     embedder = Embedder(config)
-    llm, guard = LLM(config, config["models"]["coach"]), LLM(config, config["models"]["guard"]) if config["safety"]["guard"] else None
+    llm, guard = llm or LLM(config, config["models"]["coach"]), LLM(config, config["models"]["guard"]) if config["safety"]["guard"] else None
     playbook = Playbook(config, embedder)
     return Coach(config, store or Store(config),
                  safety=Safety(config, llm, embedder, guard),
@@ -81,7 +81,7 @@ def create_app(config=None, coach=None):
 
     @app.get("/api/config", dependencies=[Depends(visitor)])
     def settings():
-        return {"name": "" if shared else config["app"]["demo_user"], "shared": shared, "coach_model": config["models"]["coach"],
+        return {"name": "" if shared else config["app"]["demo_user"], "shared": shared, "where": config["app"].get("where"), "coach_model": config["models"]["coach"],
                 "free_text": config["coach"]["free_text"], "check_in_hours": config["coach"]["check_in_hours"]}
 
     @app.get("/api/sessions")

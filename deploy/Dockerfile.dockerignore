@@ -1,0 +1,20 @@
+# Only what is listed here is ever uploaded. Above all, data/local (her chats on this computer) stays out.
+*
+!config.yaml
+!baaji/**
+!prompts/**
+!web/**
+!data/**
+!scripts/download_models.py
+!deploy/**
+data/local
+data/local/**
+**/__pycache__
+**/__pycache__/**
+**/*.pyc
+**/*.db
+**/*.log
+**/.DS_Store
+**/*.md
+**/.env
+**/.env.*

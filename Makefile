@@ -12,6 +12,10 @@ SHELL := /bin/bash
 .DEFAULT_GOAL := help
 .NOTPARALLEL:
 
+# Every command below gets the variables in .env (HF_TOKEN=..., never in Git). Read by bash, so quotes and `export` in it are fine.
+ENV_NAMES := $(shell [ -f .env ] && sed -nE 's/^[[:space:]]*(export[[:space:]]+)?([A-Za-z_][A-Za-z0-9_]*)=.*/\2/p' .env)
+$(foreach name,$(ENV_NAMES),$(eval export $(name) := $$(shell set -a; . ./.env; printf '%s' "$$$$$(name)")))
+
 # Looked up each time: `make setup` may have installed Poetry a moment ago, in a folder that is not on the PATH yet.
 POETRY = $(or $(shell command -v poetry 2>/dev/null),$(HOME)/.local/bin/poetry)
 PY = $(if $(VIRTUAL_ENV),,$(POETRY) run )python
@@ -19,7 +23,8 @@ SET ?= d
 SPLIT = $(if $(SECONDS_PER_RUN),--seconds $(SECONDS_PER_RUN))
 
 .PHONY: help setup system poetry deps lfs models models-evals doctor run share review index \
-	test lint check eval-safety eval-topics eval-scorer eval-speech eval-latency eval-report clean
+	test lint check eval-safety eval-topics eval-scorer eval-speech eval-latency eval-report clean \
+	deploy deploy-check deploy-stop
 
 help: ## Show this help
 	@awk 'BEGIN {FS = ":.*?## "} \
@@ -85,6 +90,17 @@ review: ## Shared stories and advisor requests waiting for a facilitator
 index: ## Rebuild the Index counts: make index DOCS=/path/to/ledby/docs
 	@[ -n "$(DOCS)" ] || { echo "Say where LedBy's documents are: make index DOCS=/path/to/docs"; exit 1; }
 	$(PY) scripts/build_index.py "$(DOCS)"
+
+##@ Host it on the internet (read deploy/README.md first)
+deploy: ## Put this version on Modal, India only: make deploy, or make deploy GPU=T4
+	BAAJI_GPU=$(GPU) $(PY) -m modal deploy deploy/modal_app.py
+
+deploy-check: ## Try every step on the public address: make deploy-check URL=https://...
+	@[ -n "$(URL)" ] || { echo "Say which address: make deploy-check URL=https://..."; exit 1; }
+	$(PY) deploy/check.py "$(URL)"
+
+deploy-stop: ## Take it off the internet (make deploy brings it back at the same address)
+	$(PY) -m modal app stop baaji
 
 ##@ Test
 test: ## Unit tests with fake models (under 20 seconds)
