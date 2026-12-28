@@ -79,6 +79,7 @@ body:not(.english-on) .english{display:none}
 .contact-cards li{display:flex;flex-direction:column;gap:6px;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fdfafb}
 .contact-cards b{color:var(--plum)}
 .contact-cards .tags{margin:0}
+.contact-cards .match{color:var(--sage);font-weight:600;font-size:15px}
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
 .links a{min-height:40px;display:inline-flex;align-items:center;padding:0 14px;border-radius:20px;border:1px solid var(--plum-2);color:var(--plum-2);font-size:15px;font-weight:600;text-decoration:none}
 .links a:hover{background:#f3e9ef}

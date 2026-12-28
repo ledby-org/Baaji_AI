@@ -97,7 +97,7 @@ def as_markdown(reply):
         elif m["kind"] == "safety":
             parts.append(m["text"] + "".join(f"\n- **{h['number']}** {h['name']}" for h in meta["helplines"]))
         elif m["kind"] == "contacts":
-            parts.append(m["text"] + "".join(f"\n- **{c['name']}** ({', '.join(c['tags'])}): {c['about']} "
+            parts.append(m["text"] + "".join(f"\n- **{c['name']}** ({', '.join(filter(None, [*c['tags'], c.get('match')]))}): {c['about']} "
                                              + " · ".join(f"[{link['label']}]({link['url']})" for link in c["links"]) for c in meta["contacts"]))
         else:
             parts.append(m["text"])

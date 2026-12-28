@@ -84,3 +84,12 @@ def test_sample_contacts_cannot_reach_anyone():
     assert {c["role"] for c in CONTACTS} == {"advisor", "alumna"}
     for contact in CONTACTS:
         assert re.fullmatch(r"910\d{9}", contact["whatsapp"]) and contact["linkedin"].startswith("baaji-demo-sample-"), contact["id"]
+
+
+def test_every_topic_has_two_or_three_contacts():
+    for topic in TOPICS:
+        roles = [c["role"] for c in CONTACTS if topic in c["topics"]]
+        assert len(roles) in (2, 3) and set(roles) == {"advisor", "alumna"}, topic
+    assert all(set(c["topics"]) <= set(TOPICS) for c in CONTACTS)
+    assert {c["role"] for c in CONTACTS[:2]} == {"advisor", "alumna"}   # shown when the chat has no topic yet
+    assert len({c["whatsapp"] for c in CONTACTS}) == len({c["linkedin"] for c in CONTACTS}) == len(CONTACTS)

@@ -268,3 +268,27 @@ def test_asking_for_an_alumna_is_never_off_topic(coach, monkeypatch):
     monkeypatch.setattr(coach.safety, "check", lambda text: Verdict("out_of_scope", "category", 0.1, 0.0, sure=False))
     assert [c["id"] for c in coach.reply(begin(coach), "I want to connect with a LedBy alumna on LinkedIn")["choices"]] == ["advisor"]
     assert coach.reply(begin(coach), "Which laptop should I buy?")["choices"] == []
+
+
+def contacts_after(coach, session):
+    return coach.choose(session, "advisor")["messages"][1]["meta"]["contacts"]
+
+
+def test_contacts_match_the_topic_of_the_chat(coach, monkeypatch):
+    normal = coach.safety.check
+    for topic, info in coach.playbook.topics.items():
+        session = begin(coach)
+        coach.reply(session, "Mujhe kuch samajh nahi aa raha hai")
+        saved = coach.store.load_session(session)
+        coach.store.save_session(session, {**saved, "choices": [{"id": f"topic:{topic}", "label": "x"}]})
+        coach.choose(session, f"topic:{topic}")
+        monkeypatch.setattr(coach.safety, "check", lambda text: Verdict("ask_person", "category", 0.95, 0.0, sure=True))
+        coach.reply(session, "Kisi se baat karni hai")
+        cards = contacts_after(coach, session)
+        assert len(cards) in (2, 3) and all(info["label"]["hinglish"] in c["match"] for c in cards), topic
+        monkeypatch.setattr(coach.safety, "check", normal)
+
+
+def test_without_a_topic_two_general_contacts_are_shown(coach, monkeypatch):
+    cards = contacts_after(coach, ask_for_a_person(coach, monkeypatch))
+    assert len(cards) == 2 and all(c["match"] is None for c in cards)

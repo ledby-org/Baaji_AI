@@ -332,12 +332,17 @@ class Coach:
         return self._done(session, [self._say(session, "advisor_requested"), self._contacts(session)], ["new_talk"])
 
     def _contacts(self, session):
-        """People she can write to herself. The ready-made greeting says nothing about her situation."""
-        words, cards = self.phrases["contacts"], []
-        for person in self.contacts:
+        """Two or three people she can write to herself, chosen by what this chat is about.
+        The ready-made greeting says nothing about her situation."""
+        words, cards, topic = self.phrases["contacts"], [], session["topic"]
+        fewest, most = self.config["coach"]["contacts_shown"]
+        ranked = sorted(self.contacts, key=lambda c: topic not in c["topics"])   # matches first, otherwise the file's order
+        matches = sum(topic in c["topics"] for c in ranked)
+        for person in ranked[:min(most, max(fewest, matches))]:
             hello = self._pick(session, words["hello"], name=person["name"])
             cards.append({"name": self._pick(session, person["name"]), "about": self._pick(session, person["about"]),
                           "tags": [self._pick(session, words[person["role"]]), self._pick(session, words["sample"])],
+                          "match": self._pick(session, words["helps_with"], topic=self.playbook.topics[topic]["label"]) if topic in person["topics"] else None,
                           "links": [{"app": "whatsapp", "label": self._pick(session, words["whatsapp"]),
                                      "url": f"https://wa.me/{person['whatsapp']}?text={quote(hello)}"},
                                     {"app": "linkedin", "label": self._pick(session, words["linkedin"]),

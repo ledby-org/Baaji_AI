@@ -148,6 +148,7 @@ contacts:   # words on each sample contact; hello is the ready-made WhatsApp mes
   advisor: {en: "LedBy advisor", hinglish: "LedBy advisor", hi: "LedBy एडवाइज़र", ur: "LedBy ایڈوائزر"}
   alumna: {en: "LedBy alumna", hinglish: "LedBy alumna", hi: "LedBy की पूर्व छात्रा", ur: "LedBy کی سابق طالبہ"}
   sample: {en: "Sample profile", hinglish: "Sample profile", hi: "सैंपल प्रोफ़ाइल", ur: "نمونے کا پروفائل"}
+  helps_with: {en: "Can help with: {topic}", hinglish: "Is mein madad: {topic}", hi: "इसमें मदद: {topic}", ur: "اس میں مدد: {topic}"}
   whatsapp: {en: "Say hi on WhatsApp", hinglish: "WhatsApp par Hi bhejein", hi: "WhatsApp पर हाय भेजें", ur: "WhatsApp پر ہائے بھیجیں"}
   linkedin: {en: "Connect on LinkedIn", hinglish: "LinkedIn par connect karein", hi: "LinkedIn पर जुड़ें", ur: "LinkedIn پر رابطہ کریں"}
   hello:

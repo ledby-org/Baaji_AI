@@ -70,9 +70,9 @@ This prints a public `https://....trycloudflare.com` address that works on any p
 If she asks for a LedBy advisor or alumna, or says she is still stuck at the check-in, Baaji offers **Talk to a LedBy advisor**. Pressing it, or answering "yes" when she asked for a person, does two things:
 
 1. The request is saved on this computer for a facilitator (`make review`).
-2. Four contacts appear, two advisors and two alumnae. **Say hi on WhatsApp** opens WhatsApp with a short greeting ready to send. **Connect on LinkedIn** opens a profile address. The greeting never mentions what she told Baaji.
+2. Two or three contacts appear, at least one advisor and one alumna, **chosen by the topic of the chat**. After a talk about a job in another city she sees Lubna, who advises on family talks, and Nausheen, who moved away herself. If the chat has no topic yet, she sees one general advisor and one alumna. **Say hi on WhatsApp** opens WhatsApp with a short greeting ready to send. **Connect on LinkedIn** opens a profile address. The greeting never mentions what she told Baaji.
 
-**The contacts are samples.** The people, numbers and profiles in `data/contacts.yaml` are invented, and every card says so. WhatsApp and LinkedIn open, but nobody is behind the links. This is the only place in Baaji where contacts are shown.
+**The contacts are samples.** The people, numbers and profiles in `data/contacts.yaml` are invented, and every card says so. WhatsApp and LinkedIn open, but nobody is behind the links. This is the only place in Baaji where contacts are shown. They are never the women in the stories, whose names were changed to protect them.
 
 ### How a message finds its way (routing)
 
@@ -103,7 +103,7 @@ Nothing is trained or fine-tuned. Everything runs on this computer.
 | `data/safety_examples.yaml` | 537 labelled messages | Written by an AI model |
 | `data/reply_examples.yaml` | 45 scored practice replies | Written by an AI model |
 | `data/safety.yaml`, `phrases.yaml`, `rubric.yaml` | Helplines, Baaji's own sentences, the two rubrics | Written for the prototype |
-| `data/contacts.yaml` | 4 sample LedBy advisors and alumnae | Invented. Replace them with people who agreed to be contacted |
+| `data/contacts.yaml` | 7 sample LedBy advisors and alumnae, each with the topics she can help with | Invented. Replace them with people who agreed to be contacted |
 | `data/index_sources.json` | Counts for the Index | LedBy's interview sheet, reflections and hiring study |
 | `evals/sets/` | 42 conversations, 80 replies, 380 safety messages | Written by an AI model. Used only for testing |
 | `data/local/baaji.db` | Her chats, check-ins and advisor requests | Made while the app runs. Stored only on this computer |
@@ -173,7 +173,7 @@ Open WebUI works as a plain text and voice front end, but not for consent, butto
 
 - **Another model:** add it to `llama_cpp.catalog` and set `models.coach`.
 - **A new story:** add an entry to `data/playbook.yaml`, then run `make test`. No code change. The safety check uses the "you could say" lines as examples of ordinary messages, so repeat the safety test too (see "Run the tests" in `evals/README.md`).
-- **A new conversation:** add a topic to `data/topics.yaml` and at least one Playbook entry.
+- **A new conversation:** add a topic to `data/topics.yaml` and at least one Playbook entry, and add the topic to two or three people in `data/contacts.yaml`.
 - **Real advisors:** replace the entries in `data/contacts.yaml` with people who agreed, then change `contacts_intro` in `data/phrases.yaml`, which says they are samples. A test stops real numbers until you change it too, on purpose.
 - **Another speech model:** add a class in `baaji/speech.py` and name it in `config.yaml`.
 

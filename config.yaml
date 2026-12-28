@@ -28,6 +28,7 @@ embeddings:
 coach:
   rehearsal_turns: 3
   check_in_hours: 48
+  contacts_shown: [2, 3]        # fewest and most advisors and alumnae shown when she asks for a person
   # true:  the model writes Baaji's first words, in answer to what she said. If they fail the quality gate, the written line is used.
   # false: that line is always the written one.
   # Only in free_text_languages: in our test Qwen3.5-4B garbled Hindi and called her "Bhaiya" in Hinglish.

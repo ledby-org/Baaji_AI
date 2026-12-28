@@ -67,7 +67,7 @@ The final number comes from set D: 120 messages, half of them 45 to 80 words lon
 - **Repeated after 14 Playbook entries were added:** set D gave the same result, with the same three misses. Over all four sets, 161 of 164 danger messages were caught and 30 of 216 ordinary ones interrupted. Sets A, B and C were used to improve the check, so only set D is a fair test.
 - The full story, with the experiments that failed, is in `results/safety/history.md`.
 
-**Before any real user:** a person must review flagged and unflagged messages, and someone must answer when a woman presses "Talk to a LedBy advisor". Today that button only saves a note on this computer and shows four sample contacts, who are not real people.
+**Before any real user:** a person must review flagged and unflagged messages, and someone must answer when a woman presses "Talk to a LedBy advisor". Today that button only saves a note on this computer and shows two or three sample contacts, who are not real people.
 
 ## 3. Finding the right conversation
 

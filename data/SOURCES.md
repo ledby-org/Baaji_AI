@@ -14,7 +14,7 @@ Each story opens with a name so she knows who it is about: Ayesha, Mehreen, Sada
 
 Baaji calls six women LedBy graduates or participants (Amina, Tarannum, Arfa, Mubeena, Nazneen, Rukhsar), because their stories come from programme reflections. For the others she says the woman "shared her story with LedBy". If the others are alumnae too, add it to the first sentence of their entries.
 
-The advisors and alumnae in `contacts.yaml` (Lubna Qadri, Sameena Jafri, Nausheen Rizvi, Afreen Mirza) are **invented too**, with their jobs, numbers and LinkedIn addresses. Their full names appear in none of LedBy's documents.
+The advisors and alumnae in `contacts.yaml` (Lubna Qadri, Shaista Kirmani, Sameena Jafri, Nausheen Rizvi, Afreen Mirza, Humaira Baig, Raheela Usmani) are **invented too**, with their jobs, numbers and LinkedIn addresses. Their full names appear in none of LedBy's documents.
 
 ## Hijab in an interview, and a job in another city
 

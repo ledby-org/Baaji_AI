@@ -43,6 +43,7 @@ const extras = {   // what each kind of message shows besides its text
   contacts: (m) => ({ after: el("ul", { className: "contact-cards" }, ...m.meta.contacts.map((c) => el("li", {},
     el("b", { textContent: c.name, dir: "auto" }),
     el("div", { className: "tags" }, ...c.tags.map((t) => el("span", { textContent: t }))),
+    c.match ? el("p", { className: "match", textContent: c.match, dir: "auto" }) : null,
     paragraph(c.about),
     el("div", { className: "links" }, ...c.links.map((l) =>
       el("a", { className: l.app, textContent: l.label, href: l.url, target: "_blank", rel: "noopener noreferrer", ariaLabel: `${l.label}: ${c.name}` })))))) }),
