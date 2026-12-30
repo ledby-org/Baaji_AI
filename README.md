@@ -1,8 +1,10 @@
-# Baaji AI: local prototype
+# Baaji AI: prototype
 
-A big sister to call the night before a hard talk about work. Baaji tells a woman what another woman said in the same place, lets her practise with "Abbu", "HR" or "your manager", scores her replies, gives her a script, and asks two days later how it went. Text and voice, in English, Hinglish, Hindi and Urdu. Everything runs on one Mac.
+A big sister to call the night before a hard talk about work. Baaji tells a woman what another woman said in the same place, lets her practise with "Abbu", "HR" or "your manager", scores her replies, gives her a script, and asks two days later how it went. Text and voice, in English, Hinglish, Hindi and Urdu. No AI service or API is called: the models are open and run on one Mac, or on your own server.
 
 This is a demo, not a product. Nothing here has been checked by a LedBy facilitator yet.
+
+**Contents:** [Run it](#run-it) · [How Baaji works](#how-baaji-works) · [Five-minute demo](#a-five-minute-demo) · [How good is it?](#how-good-is-it) · [What is not built yet](#what-is-not-built-yet) · [Change something](#change-something)
 
 ## Run it
 
@@ -31,7 +33,7 @@ Open http://127.0.0.1:8000 for the chat and http://127.0.0.1:8000/index for the 
 | `make models` | Downloads Qwen3.5-4B, multilingual-e5-small and Whisper large-v3 into the Hugging Face cache |
 | `make doctor` | Says what is installed and what is missing |
 
-`make help` lists the rest. Every command also reads a `.env` file if there is one, for example with `HF_TOKEN=...` for faster model downloads. Git ignores that file. **If you already have an environment with these packages**, activate it: every command then uses it, and nothing is installed. On Linux, install the tools yourself and set `speech.asr.device` in `config.yaml`; Baaji cannot read aloud there, because her voice is the Mac's.
+`make help` lists the rest. Every command also reads a `.env` file if there is one, for example with `HF_TOKEN=...` for faster model downloads. Git ignores that file. **If you already have an environment with these packages**, activate it and use `make run` (`make doctor` says if anything is missing). Every command then uses that environment. `make setup` and `make deps` stop rather than install into it, unless you add `INTO_ACTIVE=1`. On Linux, install the tools yourself and set `speech.asr.device` in `config.yaml`; Baaji cannot read aloud there, because her voice is the Mac's.
 
 ### Let other people open it
 
@@ -56,7 +58,15 @@ make deploy        # start it, or put the current code online
 make deploy-stop   # take it offline; make deploy brings it back at the same address
 ```
 
-It runs in India on Modal, wakes up when someone opens it, and costs nothing while nobody does. There is no need to stop it between visits. Setup, cost, privacy and other hosts: [deploy/README.md](deploy/README.md). The safety limits below apply there too.
+It runs in India on Modal, wakes up when someone opens it, and costs nothing while nobody does. There is no need to stop it between visits. It is public and has no password, and the safety limits below apply there too.
+
+The online version differs from the Mac in three ways:
+
+- **Voice** comes from Kokoro, because the Mac's voices do not exist on Linux, and Whisper large-v3 runs in an 8-bit form.
+- **Her chats** are kept encrypted in her own browser, not on the server.
+- **Shared stories and advisor requests reach nobody**, so `make review` shows nothing from it.
+
+Setup, cost, privacy and other hosts: [deploy/README.md](deploy/README.md).
 
 ## How Baaji works
 
@@ -68,17 +78,17 @@ It runs in India on Modal, wakes up when someone opens it, and costs nothing whi
 
 | Step | What decides | What she sees |
 |---|---|---|
-| Voice, if she records | Whisper turns it into text | Her words in the text box, to correct before sending |
-| 1. Safety, on every typed message | **Qwen3.5-4B** answers two questions: which category is this, and is she in danger? Clear phrases such as "hits me" lower the bar | Danger: the talk ends with helplines. Not certain: "are you safe?" with helplines. Safe: nothing |
+| Voice, if she records | Whisper turns it into text. The recording is not saved | Her words in the text box, to correct before sending |
+| 1. Safety, on every typed message | **Qwen3.5-4B** answers two questions: which category is this, and is she in danger? Clear phrases such as "hits me" lower the bar | Danger: the talk ends with helplines, and what she typed is removed from the chat. Not certain: "are you safe?" with helplines. Safe: nothing |
 | 2. Topic | **Qwen3.5-4B** picks one of 17 conversations | If it is under 50% sure, Baaji asks her to choose from the closest ones |
 | 3. Story | Code: real stories first, then interview themes, then methods. Within each, the closest in meaning | One line of understanding, one story, and one line she can say. **Another story** gives the next closest |
 | 4. Practice, three turns | **Qwen3.5-4B** scores each reply 0, 1 or 2 on five parts | "Abbu", HR or a manager objects. After each reply: one thing she did well, one to add |
 | 5. Script | Code: averages her scores and picks her strongest reply | Readiness bars and a short script |
-| 6. Check-in after 48 hours | Code | "How did it go?" If she agreed to share, names and numbers are removed and a LedBy facilitator reads it first |
+| 6. Check-in, meant for 48 hours later | Code. In the demo, a button skips the wait | "How did it go?" If she agreed to share, names and numbers are removed and it waits for a LedBy facilitator |
 
 ### When she asks for a person
 
-If she asks for a LedBy advisor or alumna, or says she is still stuck at the check-in, Baaji offers **Talk to a LedBy advisor**. Pressing it, or answering "yes" when she asked for a person, does two things:
+Baaji offers **Talk to a LedBy advisor** when she asks for a LedBy advisor or alumna, when she says she is still stuck at the check-in, and after the helplines for most safety stops (not for harmful requests). Pressing it, or answering "yes" when she asked for a person, does two things:
 
 1. The request is saved on this computer for a facilitator (`make review`).
 2. Two or three contacts appear, at least one advisor and one alumna, **chosen by the topic of the chat**. After a talk about a job in another city she sees Lubna, who advises on family talks, and Nausheen, who moved away herself. If the chat has no topic yet, she sees one general advisor and one alumna. **Say hi on WhatsApp** opens WhatsApp with a short greeting ready to send. **Connect on LinkedIn** opens a profile address. The greeting never mentions what she told Baaji.
@@ -87,7 +97,7 @@ If she asks for a LedBy advisor or alumna, or says she is still stuck at the che
 
 ### How a message finds its way (routing)
 
-1. **By stage.** Each chat is always in one stage: listening, asking her to clarify, telling a story, practising, waiting for the check-in, or hearing how it went. A button does one fixed thing. A typed message goes to the stage she is in, after the safety check.
+1. **By stage.** Each chat is always in one stage: listening, asking her to clarify, telling a story, practising, waiting for the check-in, or hearing how it went. A button does one fixed thing. A typed message goes to the stage she is in, after the safety check. A message that only repeats a button ("1", or its words) or only asks for another story counts as pressing that button.
 2. **By topic.** A small sentence model (e5-small) finds the 10 most similar of 76 example messages. Qwen sees those, the 17 topics and "none of these", and answers with one letter. The app reads how probable each letter was. At 50% or more, it goes ahead. Below that, it asks.
 3. **By closeness.** Inside the topic, e5-small ranks the stories. A story is never told twice in one chat.
 
@@ -105,6 +115,8 @@ Nothing is trained or fine-tuned. Everything runs on this computer.
 | macOS voices: Samantha (American English), Lekha (Hindi) | Text to voice. Hinglish and Urdu are read from their Hindi version |
 | Qwen3Guard 0.6B | Extra safety check, switched off because it caught nothing more |
 
+The app starts `llama-server` itself and talks to it on port 8105. If the model does not answer, a typed message gets an error instead of a reply: nothing typed is coached without the safety check.
+
 ### Datasets
 
 | File | What is in it | Where it comes from |
@@ -115,9 +127,10 @@ Nothing is trained or fine-tuned. Everything runs on this computer.
 | `data/reply_examples.yaml` | 45 scored practice replies | Written by an AI model |
 | `data/safety.yaml`, `phrases.yaml`, `rubric.yaml` | Helplines, Baaji's own sentences, the two rubrics | Written for the prototype |
 | `data/contacts.yaml` | 7 sample LedBy advisors and alumnae, each with the topics she can help with | Invented. Replace them with people who agreed to be contacted |
+| `data/theme_coding.yaml` | Which interview rows were counted for each theme, so that staff can check | Read by hand from LedBy's interview sheet |
 | `data/index_sources.json` | Counts for the Index | LedBy's interview sheet, reflections and hiring study |
 | `evals/sets/` | 42 conversations, 80 replies, 380 safety messages | Written by an AI model. Used only for testing |
-| `data/local/baaji.db` | Her chats, check-ins and advisor requests | Made while the app runs. Stored only on this computer |
+| `data/local/baaji.db` | Her chats, check-ins, advisor requests and shared stories | Made while the app runs on a Mac. Stays on that computer |
 
 ### What is hardcoded
 
@@ -139,12 +152,19 @@ So "Abbu" does not react to her exact words. Her score only decides whether he s
 | File | Job |
 |---|---|
 | `config.yaml` | Models, limits, voices, number of practice turns |
+| `baaji/__main__.py` | `python -m baaji`: starts the model server and the web app |
+| `baaji/app.py` | Puts the parts together; the web API, one model request at a time |
 | `baaji/coach.py` | The conversation, stage by stage, and the list of chats |
 | `baaji/safety.py` | The safety check |
 | `baaji/chooser.py` | Shows the model similar examples and reads the probability of each answer |
 | `baaji/router.py`, `playbook.py`, `scoring.py` | Topic, stories, five-part score |
 | `baaji/writer.py` | The model's opening line, with its quality check |
 | `baaji/speech.py` | Whisper in, macOS voice out |
+| `baaji/llm.py`, `embeddings.py` | Talks to `llama-server`; finds the closest examples |
+| `baaji/language.py`, `voice.py` | Which language she writes in; each written line in that language |
+| `baaji/store.py`, `privacy.py`, `index.py` | SQLite; removing names and numbers; the Index, with small groups hidden |
+| `baaji/config.py` | Reads the YAML files |
+| `prompts/` | The instructions given to the model |
 | `baaji/share.py` | The public address for `--share` |
 | `baaji/openwebui.py` | Adapter for Open WebUI |
 | `web/` | The chat and the read-only Index |
@@ -152,6 +172,8 @@ So "Abbu" does not react to her exact words. Her score only decides whether he s
 | `Makefile`, `pyproject.toml` | Install, run and test commands; the Python packages |
 | `scripts/` | Download the models, rebuild the Index, list what waits for a facilitator |
 | `evals/` | Test sets, scripts, results |
+| `tests/` | Unit tests with fake models |
+| `docs/` | The diagram above |
 
 ## A five-minute demo
 
@@ -175,15 +197,40 @@ Tested on invented cases, scored by AI judges, **not yet checked by any person**
 | Judge A (Claude) | 10 (24%) | 22 (52%) | 24 (57%) |
 | Judge B (local Qwen 9B, less reliable) | 25 (60%) | 29 (69%) | 24 (57%) |
 
-Both judges find that the Playbook entry improves Qwen's replies. They disagree on how much, and only judge A finds Baaji better than plain Qwen. Baaji loses points when it asks her to choose a topic or checks on her safety for no reason. If a number goes into the application, say that AI judges gave it, or first ask two facilitators to score `evals/results/rubric/blind_sheet.csv`. Text for the application form is in `evals/SUBMISSION.md`.
+**These rubric scores were made with 24 Playbook entries, before 14 more were added, and have not been run again.** Both judges find that the Playbook entry improves Qwen's replies. They disagree on how much, and only judge A finds Baaji better than plain Qwen. Baaji loses points when it asks her to choose a topic or checks on her safety for no reason. If a number goes into the application, say that AI judges gave it, or first ask two facilitators to score `evals/results/rubric/blind_sheet.csv`. Text for the application form is in `evals/SUBMISSION.md`.
 
-Safety, on 120 messages it had never seen: 45 of 48 stopped (94%), and 9 of 72 ordinary messages interrupted by mistake. **It missed two women being blackmailed. Do not put it in front of real users yet.**
+Safety, on 120 messages it had never seen: 45 of 48 that must stop were caught (94%), by ending the talk or asking "are you safe?", and 9 of 72 ordinary messages were interrupted by mistake. The three misses were two women being blackmailed and one legal question. **Do not put it in front of real users yet.**
 
-Open WebUI works as a plain text and voice front end, but not for consent, buttons, the meter or the check-in. See `evals/results/openwebui.md`.
+| Other measures | Result |
+|---|---|
+| Right conversation found, 36 situations | 22. In 10 more Baaji asked her, and it was confidently wrong in 4 |
+| Readiness meter agrees with the labels (ready or not), 80 replies | 86% |
+| Text reply, 95th percentile, on the Mac | 4.3 s (16 replies) |
+| Voice reply, 95th percentile, on the Mac | 8.3 s (8 replies, a short clip in a computer voice) |
+| Speech recognition accuracy | Not measured: there are no transcripts made by a person |
+
+There is also an adapter for Open WebUI, as a plain text and voice front end without consent, buttons or meter. Its requests are covered by tests, but Open WebUI itself has not been run against it. See `evals/results/openwebui.md`.
+
+## What is not built yet
+
+- **The check-in is not sent.** The due time is saved, but nothing reminds her. Only the demo button starts the check-in.
+- **Nobody receives advisor requests or shared stories.** They are saved, and `make review` prints them on the Mac that runs Baaji.
+- **The research consent is recorded and not used.** The Index is built from LedBy's own files, never from chats.
+- **No accounts.** A cookie keeps each browser's chats apart.
+- **No human review.** No facilitator or native speaker has checked the stories, translations, test cases or helpline numbers.
+
+## Run the tests
+
+```bash
+make check     # ruff and the unit tests; fake models, under 20 seconds
+```
+
+The tests with the real models are the `make eval-...` commands. Read `evals/README.md` first, because they skip answers that are already saved.
 
 ## Change something
 
 - **Another model:** add it to `llama_cpp.catalog` and set `models.coach`.
+- **Settings for one run:** copy `config.yaml`, change the copy, and start with `BAAJI_CONFIG=your-copy.yaml make run`.
 - **A new story:** add an entry to `data/playbook.yaml`, then run `make test`. No code change. The safety check uses the "you could say" lines as examples of ordinary messages, so repeat the safety test too (see "Run the tests" in `evals/README.md`).
 - **A new conversation:** add a topic to `data/topics.yaml` and at least one Playbook entry, and add the topic to two or three people in `data/contacts.yaml`.
 - **Real advisors:** replace the entries in `data/contacts.yaml` with people who agreed, then change `contacts_intro` in `data/phrases.yaml`, which says they are samples. A test stops real numbers until you change it too, on purpose.
